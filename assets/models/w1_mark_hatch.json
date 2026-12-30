@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_hatch.glb",
+  "source": "art/blender/models/w1_mark_hatch.py",
+  "dimensions_m_xyz": [
+    3.1,
+    0.0,
+    12.0
+  ],
+  "bytes": 5736,
+  "triangles": 79,
+  "sha256": "5e6911ddac789243c2bc494938e7cdeaff650f7910127616f9defd3a7ae053bd",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

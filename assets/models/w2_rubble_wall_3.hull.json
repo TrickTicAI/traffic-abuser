@@ -1,0 +1,140 @@
+{
+  "kind": "w2_rubble_wall_3",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "left_abutment",
+      "type": "box",
+      "center": [
+        -7.4,
+        3.0,
+        -3.0425
+      ],
+      "size": [
+        3.2,
+        6.0,
+        5.875
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "right_abutment",
+      "type": "box",
+      "center": [
+        3.8,
+        3.0,
+        -3.0425
+      ],
+      "size": [
+        10.4,
+        6.0,
+        5.875
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "ceiling",
+      "type": "box",
+      "center": [
+        0.0,
+        7.0,
+        -3.0425
+      ],
+      "size": [
+        18.0,
+        2.0,
+        5.875
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cheek_left",
+      "type": "box",
+      "center": [
+        -5.84,
+        3.0,
+        -3.0
+      ],
+      "size": [
+        0.08,
+        6.0,
+        6.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cheek_right",
+      "type": "box",
+      "center": [
+        -1.36,
+        3.0,
+        -3.0
+      ],
+      "size": [
+        0.08,
+        6.0,
+        6.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "soffit",
+      "type": "box",
+      "center": [
+        -3.6,
+        6.0425,
+        -3.0
+      ],
+      "size": [
+        4.5,
+        0.085,
+        6.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "beacon_l",
+      "type": "box",
+      "center": [
+        0.0,
+        8.08,
+        -0.44
+      ],
+      "size": [
+        0.6,
+        0.23,
+        0.42
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "beacon_r",
+      "type": "box",
+      "center": [
+        3.6,
+        8.1122,
+        -0.44
+      ],
+      "size": [
+        0.6,
+        0.23,
+        0.42
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_rubble_wall_3.py"
+}

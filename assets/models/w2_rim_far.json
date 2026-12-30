@@ -1,0 +1,17 @@
+{
+  "file": "w2_rim_far.glb",
+  "source": "art/blender/models/w2_rim_far.py",
+  "dimensions_m_xyz": [
+    40.0,
+    60.0,
+    600.0
+  ],
+  "bytes": 75180,
+  "triangles": 1016,
+  "sha256": "fceeab528c286924a0aad237ed0bd9abba05a7bf239c7ce05f809d98a5694f1c",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Opposite rim, 300–600 m away across the gorge."
+  }
+}

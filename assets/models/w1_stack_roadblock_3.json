@@ -1,0 +1,67 @@
+{
+  "file": "w1_stack_roadblock_3.glb",
+  "source": "art/blender/models/w1_stack_roadblock_3.py",
+  "dimensions_m_xyz": [
+    17.08,
+    5.2,
+    6.116
+  ],
+  "bytes": 175080,
+  "triangles": 2420,
+  "sha256": "594048312d295414a5edb049a18812ac8bee0093a11b0ad3e8d0fd877d8a301b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "wall",
+        "worst_m": 0.002,
+        "at_xz": [
+          -6.0,
+          -1.12
+        ],
+        "ok": true
+      },
+      {
+        "top": "shoulder_l",
+        "worst_m": 0.026,
+        "at_xz": [
+          -8.12,
+          -2.33
+        ],
+        "ok": true
+      },
+      {
+        "top": "shoulder_r",
+        "worst_m": 0.026,
+        "at_xz": [
+          6.52,
+          -2.33
+        ],
+        "ok": true
+      },
+      {
+        "top": "upper",
+        "worst_m": 0.026,
+        "at_xz": [
+          0.72,
+          -0.8
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

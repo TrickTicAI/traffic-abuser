@@ -1,0 +1,41 @@
+{
+  "kind": "w2_rock_net",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "Dispatch's release net is fixed to the rim 32 m above the road.",
+  "parts": {
+    "jaw": {
+      "pivot": [
+        -1.29,
+        -2.02,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        80
+      ],
+      "parent": null,
+      "note": "Positive z rotation drops the roadward edge of the lower gate."
+    }
+  },
+  "source": "art/blender/models/w2_rock_net.py"
+}

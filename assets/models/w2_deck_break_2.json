@@ -1,0 +1,30 @@
+{
+  "file": "w2_deck_break_2.glb",
+  "source": "art/blender/models/w2_deck_break_2.py",
+  "dimensions_m_xyz": [
+    10.304,
+    12.05,
+    13.785
+  ],
+  "bytes": 337372,
+  "triangles": 4814,
+  "sha256": "caba5267a675f9fc942daac7da5324accf05061af8e0fa1e8008c9d324cb8229",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

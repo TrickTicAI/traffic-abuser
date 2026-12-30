@@ -1,0 +1,17 @@
+{
+  "file": "w2_jet.glb",
+  "source": "art/blender/models/w2_jet.py",
+  "dimensions_m_xyz": [
+    2.4,
+    14.0,
+    2.266
+  ],
+  "bytes": 78252,
+  "triangles": 930,
+  "sha256": "73c8c7710a230b211bf8f3c7c179aeb9064be63efd6e3e73454fca6d10300e12",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Warning seam and water are visual effects. Only jet_throw acts on the runner."
+  }
+}

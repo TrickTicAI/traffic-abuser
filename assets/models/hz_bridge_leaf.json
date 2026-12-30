@@ -1,0 +1,43 @@
+{
+  "file": "hz_bridge_leaf.glb",
+  "source": "art/blender/models/hz_bridge_leaf.py",
+  "dimensions_m_xyz": [
+    14.335,
+    7.01,
+    22.944
+  ],
+  "bytes": 772424,
+  "triangles": 11928,
+  "sha256": "df8ea22843ec84abbd2ebe5eb4bf413cc68326e04d1af30d24eca0d5630dd325",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "pier_l",
+        "worst_m": 0.0,
+        "at_xz": null,
+        "ok": true
+      },
+      {
+        "top": "pier_r",
+        "worst_m": 0.0,
+        "at_xz": null,
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

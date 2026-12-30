@@ -1,0 +1,40 @@
+{
+  "file": "w1_container_40.glb",
+  "source": "art/blender/models/w1_container_40.py",
+  "dimensions_m_xyz": [
+    2.44,
+    2.6,
+    12.2
+  ],
+  "bytes": 117076,
+  "triangles": 1776,
+  "sha256": "04f060ad0e60dfce09208a5609556a1333975be07fcf35c2b4db9c0662bb487d",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.03,
+        "at_xz": [
+          -0.8,
+          -2.0
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

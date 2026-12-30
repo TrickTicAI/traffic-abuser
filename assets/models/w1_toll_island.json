@@ -1,0 +1,30 @@
+{
+  "file": "w1_toll_island.glb",
+  "source": "art/blender/models/w1_toll_island.py",
+  "dimensions_m_xyz": [
+    0.7,
+    4.5,
+    16.0
+  ],
+  "bytes": 87748,
+  "triangles": 978,
+  "sha256": "448e32c77f391051f28f6e5fc24dc259804fff703f8df79c0ca834d67cbc457a",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w1_crane_sts.glb",
+  "source": "art/blender/models/w1_crane_sts.py",
+  "dimensions_m_xyz": [
+    94.42,
+    73.173,
+    25.4
+  ],
+  "bytes": 793492,
+  "triangles": 11080,
+  "sha256": "37b3205164d897e6bb608bfd67748999fba17cf95cab88a2098927b36d5ffb7a",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

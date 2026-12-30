@@ -1,0 +1,30 @@
+{
+  "file": "w2_power_pole.glb",
+  "source": "art/blender/models/w2_power_pole.py",
+  "dimensions_m_xyz": [
+    3.24,
+    12.0,
+    0.399
+  ],
+  "bytes": 72588,
+  "triangles": 1290,
+  "sha256": "905f186ff7d4661e6b1413c5ec1dfe51df1835238cec33a125a9fff116dfab42",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

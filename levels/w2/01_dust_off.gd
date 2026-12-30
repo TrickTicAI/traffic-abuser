@@ -1,0 +1,62 @@
+## Chase the last vans off the straight viaduct, then cut left to the
+## quarry traffic seven metres below. No roof survives the broken edge.
+extends RefCounted
+
+const Merge = preload("res://src/level/rolling_merge.gd")
+
+func define(b: LevelBuilder) -> void:
+	b.level("w2-01-dust-off", "Dust Off").world(2, 1).rules("build3")
+	b.idea("Jump the red beams. When the convoy falls, jump left to the lower highway.")
+	b.look("dry_run").music("w2").random_seed(201)
+	b.dress("canyon_wide").dress("gorge", 260).dress("canyon_left", 530).dress("old_viaduct", 740)
+	b.road().lanes(3).straight(466).arc(55, 114).straight(235).arc(-38, 114).straight(440) \
+		.terrace("ridge", "right", 2, 7, 0, 430, 4.7, false).terrace_end("ridge", 430) \
+		.gap("wash", 168, 227, "none")
+	b.stars(48, 51, 67).kill_depth(10)
+	b.dare("no-checkpoint", "Cross the wash without a restart")
+	b.section("rim").at(40)
+	var m := Merge.new(b, 15, 45)
+	m.add("start", "carrier", 5, 0).leaves("brake")
+	b.start_on("start", 0)
+	b.extreme_beam(514, [1, 2, 3], 22.0)
+	b.extreme_hold(3.4)
+	m.add("dust", "van", 5, 3.2, 5.6, 10).leaves("tip")
+	m.add("ore", "double_trailer", 4, 6.4, 4.2, 11).leaves("tip")
+	m.add("drill", "van", 5, 10.0, 4.4, 11).leaves("tip")
+	m.add("cut", "carrier", 5, 13.2, 4.5, 11).leaves("brake")
+	m.add("lip", "van", 4, 16.2, 5.2, 4).leaves("tip")
+	b.vehicle("mail", "van", 4, 324, 6.5).leaves("tip")
+	b.vehicle("loose", "van", 5, 285, 8.4).leaves("road_end")
+	m.add("pilot", "carrier", 3, 19.8, 5.0, 7).leaves("tip")
+	m.add("arch", "van", 2, 23.8, 5.8, 7).leaves("tip")
+	m.add("span", "carrier", 2, 26.3, 5.5, 7).leaves("brake")
+	m.add("rim", "carrier", 1, 28.6, 5.5, 7).leaves("tip")
+	m.add("bank", "carrier", 2, 31.9, 5.3, 7).leaves("brake")
+	m.add("tail", "double_trailer", 2, 35.2, 5.4, 7).swerve(742, 3, -1, 1.5).leaves("tip")
+	m.add("concrete", "double_trailer", 1, 38.5, 5.4, 7).leaves("tip")
+	m.add("gravel", "carrier", 2, 41.5, 4.6, 7.5).leaves("tip")
+	m.add("flag", "carrier", 3, 45.1, 5.0, 7.5).leaves("brake")
+	b.hazard("washout", "rock_pile").at(285).lanes([1]).param("height", 5).param("depth", 46)
+	m.scanner("rim_scan", "dust", 110, [4, 5], 3.85, 0.4, "ridge")
+	m.scanner("drill_scan", "drill", 269, [5], 3.92, 0.4, "ridge")
+	m.scanner("bank_scan", "rim", 629, [1], 3.96, 0.4)
+	m.scanner("finish_scan", "gravel", 938, [2], 4.12, 0.4)
+	b.finish(m.at("flag", 1.2))
+	b.board("b_return", 297, "DROP LEFT   /   LOW ROAD", "ridge")
+	b.board("b_escape", 461, "LAND HERE", "", [3])
+	b.coin_arc_on("crest", "pilot", 0, -10, -3, 4, 4.5)
+	b.coin_arc_on("run", "bank", 0, -10, -3, 4, 4.5)
+	b.line("required", "safe").step(40, 5, "Start carrier").step(372, 4, "Last van").step(452, 3, "Lower highway")
+	b.line("coins", "fast").needs("Double jump").step(40, 5, "Start").step(452, 3, "Pilot coins").step(714, 2, "Bank coins")
+	# Pickups (level rule: each opens a faster or riskier line; the safe line and three stars never need one).
+	# A Nitro on the falling lip van: the escape leap reaches the lower trucks further on.
+	b.pickup("p_nitro", "nitro", 362.7, 4.05, 10.5)
+	# A Freeze over the rim truck: held before it fires, the bank scanner is passed standing.
+	b.pickup("p_freeze", "freeze", 606.1, 0.77, 4.4)
+	b.moment("escape", m.at("lip", 1), "signature", "Leave the falling vans for the lower trucks turning left")
+	b.event("intro").at_start().narrate("w2.l1.intro.a")
+	b.event("final").when_player_passes(800).music("last_stretch")
+	b.event("out").at_finish().narrate("w2.l1.finish.a")
+	b.say("w2.l1.intro.a", "spectator", "Morning. Canyon road, long gaps, plenty of sky.")
+	b.say("w2.l1.finish.a", "spectator", "Dusted off. The desert suits you.")
+	m.checkpoint("crest_stop", "arch", -0.9)

@@ -1,0 +1,17 @@
+{
+  "file": "w2_boulder_ring.glb",
+  "source": "art/blender/models/w2_boulder_ring.py",
+  "dimensions_m_xyz": [
+    10.0,
+    0.0,
+    10.0
+  ],
+  "bytes": 26076,
+  "triangles": 288,
+  "sha256": "f622e6407f41dac481cdf500c2c44b3eefacdcadd6745bfb0ed3c4a1913e8a44",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Projected boulder shadow and throw-radius warning on the target surface."
+  }
+}

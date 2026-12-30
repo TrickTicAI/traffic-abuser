@@ -1,0 +1,30 @@
+{
+  "file": "w1_warehouse_end.glb",
+  "source": "art/blender/models/w1_warehouse_end.py",
+  "dimensions_m_xyz": [
+    14.12,
+    11.076,
+    1.48
+  ],
+  "bytes": 182544,
+  "triangles": 2344,
+  "sha256": "ae9efeffd297873da382cd00c0f8eea3dec6a3ce92fd4ee60b0b439244af2094",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

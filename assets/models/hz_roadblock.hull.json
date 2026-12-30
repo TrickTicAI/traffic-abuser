@@ -1,0 +1,156 @@
+{
+  "kind": "hz_roadblock",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "toe",
+      "type": "prism",
+      "axis": "x",
+      "center": 0,
+      "depth": 3.6,
+      "outline": [
+        [
+          -0.64,
+          0.0
+        ],
+        [
+          0.64,
+          0.0
+        ],
+        [
+          0.64,
+          0.31
+        ],
+        [
+          0.315,
+          1.0
+        ],
+        [
+          -0.315,
+          1.0
+        ],
+        [
+          -0.64,
+          0.31
+        ]
+      ]
+    },
+    {
+      "name": "precast_web",
+      "type": "box",
+      "center": [
+        -0.9,
+        1.94,
+        0.0
+      ],
+      "size": [
+        1.784,
+        1.92,
+        0.63
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "precast_web",
+      "type": "box",
+      "center": [
+        0.9,
+        1.94,
+        0.0
+      ],
+      "size": [
+        1.784,
+        1.92,
+        0.63
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "strike_cap",
+      "type": "box",
+      "center": [
+        0.0,
+        3.01,
+        0.0
+      ],
+      "size": [
+        3.6,
+        0.38,
+        0.84
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "light_beacon_l_housing",
+      "type": "box",
+      "center": [
+        -0.9,
+        3.3575,
+        0.0
+      ],
+      "size": [
+        0.269,
+        0.315,
+        0.269
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "light_beacon_r_housing",
+      "type": "box",
+      "center": [
+        0.9,
+        3.3575,
+        0.0
+      ],
+      "size": [
+        0.269,
+        0.315,
+        0.269
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "wall_l",
+      "x0": -1.8,
+      "x1": -1.08,
+      "z0": -0.38,
+      "z1": 0.38,
+      "y0": 3.2,
+      "y1": 3.2
+    },
+    {
+      "name": "wall",
+      "x0": -0.72,
+      "x1": 0.72,
+      "z0": -0.38,
+      "z1": 0.38,
+      "y0": 3.2,
+      "y1": 3.2
+    },
+    {
+      "name": "wall_r",
+      "x0": 1.08,
+      "x1": 1.8,
+      "z0": -0.38,
+      "z1": 0.38,
+      "y0": 3.2,
+      "y1": 3.2
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/hz_roadblock.py"
+}

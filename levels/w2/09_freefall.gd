@@ -1,0 +1,61 @@
+## After Hours • Terraces. Two short shelves on the right. The second
+## transfer comes early, straight onto a van instead of a long carrier.
+extends RefCounted
+
+const Merge = preload("res://src/level/rolling_merge.gd")
+
+func define(b: LevelBuilder) -> void:
+	b.level("w2-09-freefall", "Freefall").after_hours(2).rules("build3")
+	b.idea("Drop left twice. Catch the little van below the second cliff, then zigzag through the rocks.")
+	b.look("dry_run").music("w2").random_seed(209)
+	b.dress("terraces").dress("gorge", 410).dress("canyon_slot", 731)
+	b.road().lanes(3).straight(718).arc(42, 116).straight(115).arc(-55, 108).straight(410) \
+		.terrace("shelf", "right", 1, 5.5, 0, 780).terrace_end("shelf", 622) \
+		.terrace("crown", "right", 1, 11, 0, 531).terrace_end("crown", 400) \
+		.gap("sinkhole", 423, 501, "none")
+	b.stars(48, 48.3, 68).kill_depth(12)
+	b.dare("no-checkpoint", "Make both drops without a restart")
+	b.section("crest").at(40)
+	var m := Merge.new(b, 16, 45)
+	m.add("high", "carrier", 5, 0).leaves("brake")
+	b.start_on("high", 0)
+	m.add("stone", "van", 5, 3.4).leaves("tip")
+	m.add("edge", "carrier", 5, 6.8).leaves("tip")
+	m.add("rim", "van", 5, 10.2).leaves("brake")
+	m.add("last_top", "carrier", 5, 13.6).leaves("tip")
+	m.add("plunge", "van", 4, 17, 7.6).leaves("tip")
+	m.add("ramp", "carrier", 4, 20.4).leaves("brake")
+	m.add("shelf_end", "van", 4, 23.8).leaves("tip")
+	m.add("ledge", "carrier", 4, 26.3).leaves("tip")
+	m.add("catch", "van", 3, 28.6, 6.4).leaves("brake")
+	m.add("floor", "carrier", 2, 32.3, 5.5).leaves("tip")
+	m.add("sand", "van", 1, 35.9, 5.2).leaves("tip")
+	m.add("dust", "carrier", 2, 39.4).leaves("brake")
+	m.add("trail", "van", 3, 43.1).leaves("tip")
+	m.add("pit", "carrier", 2, 46.8).leaves("tip")
+	b.vehicle("tumbling", "van", 5, 326, 6).leaves("road_end")
+	b.vehicle("second_fall", "van", 4, 487, 6).leaves("road_end")
+	b.finish(m.at("pit", 1.2))
+	b.board("first", 304, "<< SHELF", "crown")
+	b.board("second", 477, "<< DROP", "shelf")
+	b.board("last_ramp", 556, "<< VAN", "shelf")
+	b.hazard("slide", "rock_pile").at(710).lanes([3]).param("height", 13).param("depth", 48)
+	b.hazard("talus", "rock_pile").at(610).lanes([1]).param("height", 12).param("depth", 50)
+	m.scanner("crest_light", "edge", 137, [5], 4.12, 0.4, "crown")
+	m.scanner("floor_light", "floor", 674, [2], 4.1, 0.35)
+	b.extreme_beam(276, [5], 9.2, 3.95, "crown")
+	# Pull the ledge coins in while setting up an early jump off the shelf.
+	b.pickup("p_magnet", "coin_magnet", m.at("ramp"), 4, 10.3)
+	# Nitro for the long diagonal from the dust truck to the final van.
+	b.pickup("p_nitro", "nitro", m.at("dust"), 2, 4.8)
+	b.coin_arc_on("arc_edge", "edge", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("arc_ramp", "ramp", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("arc_ledge", "ledge", 0, -10, -3, 3, 4.5, 0.5)
+	b.coin_on("catch_marker", "catch", 0, -3, 5.1)
+	b.coin_arc_on("arc_floor", "floor", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("arc_pit", "pit", 0, -10, -3, 4, 4.5, 0.5)
+	b.line("required", "safe").step(40, 5, "Crown").step(360, 4, "Shelf").step(605, 3, "Catch van").step(695, 2, "Floor")
+	b.line("coins", "fast").needs("Double jump").step(40, 5, "Crown").step(571, 4, "Ledge").step(690, 2, "Floor")
+	b.moment("signature", m.at("shelf_end", 0.6), "signature", "Take the last carrier and dive left to the little van below")
+	b.event("sprint").when_player_passes(845).music("last_stretch")
+	m.checkpoint("midway", "shelf_end", -1.2)

@@ -1,0 +1,38 @@
+{
+  "kind": "carrier",
+  "mass_kg": 16000,
+  "center_of_mass": [0, 1.0, 0.0],
+  "wheels": {"half_track": 1.12, "front_z": -7.05, "rear_z": 6.25},
+  "shapes": [
+    {"name": "cab", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.5, "outline": [[-6.4, 0.3], [-9.03, 0.3], [-9.03, 1.1], [-8.72, 2.72], [-8.5, 2.9], [-6.4, 2.9]]},
+    {"name": "over_cab", "type": "box", "center": [0.0, 3.1, -7.45], "size": [2.6, 0.5, 2.1]},
+    {"name": "upper_deck", "type": "box", "center": [0.0, 3.55, -2.75], "size": [2.6, 0.5, 12.5]},
+    {"name": "between_decks", "type": "box", "center": [0.0, 2.25, -1.45], "size": [2.6, 2.3, 9.9]},
+    {"name": "lower", "type": "box", "center": [0.0, 0.7525, 1.325], "size": [2.6, 0.905, 15.45]},
+    {"name": "ramp", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.6, "outline": [[3.5, 1.1], [9.05, 1.1], [9.05, 1.287], [3.5, 3.9106]]}
+  ],
+  "tops": [
+    {"name": "upper_deck", "x0": -1.3, "x1": 1.3, "z0": -9.0, "z1": 3.5, "y0": 3.8, "y1": 3.8},
+    {"name": "ramp", "x0": -1.3, "x1": 1.3, "z0": 3.5, "z1": 9.05, "y0": 3.9106, "y1": 1.287}
+  ],
+  "cargo": [],
+  "axles": [
+    {"group": "front", "z": -7.8, "half_track": 1.12, "radius": 0.5, "width": 0.36},
+    {"group": "front", "z": -6.3, "half_track": 1.12, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 5.5, "half_track": 1.15, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 7.0, "half_track": 1.15, "radius": 0.5, "width": 0.36}
+  ],
+  "looks_only": [
+    {"name": "deck_rails", "min": [1.21, 3.8, -8.97], "max": [1.33, 4.4, 3.45], "mirror_x": true, "reason": "Edge rails, posts and glow strips along the upper deck: 0.07 m thick, looks only as in the design."},
+    {"name": "deck_corner_posts", "min": [1.17, 3.8, -8.97], "max": [1.33, 4.31, -8.83], "mirror_x": true, "reason": "Corner posts with amber lamps at the front of the upper deck: 0.12 m posts."},
+    {"name": "ramp_rails", "min": [1.21, 1.2, 3.45], "max": [1.33, 4.42, 8.95], "mirror_x": true, "reason": "Edge rails and posts along the ramp: 0.07 m thick, looks only."}
+  ],
+  "closures": [
+    {"name": "bottoms", "min": [-2, 0.25, -10], "max": [2, 0.35, 10], "facing": "down", "reason": "Hull bottoms are closed at 0.30 m so nothing gets under the body between the wheels; the model is open underneath (chassis rails, axles)."},
+    {"name": "between_decks_sides", "min": [1.25, 1.15, -6.45], "max": [1.35, 3.45, 3.55], "mirror_x": true, "reason": "The carrier's side is an open truss (uprights, diagonal braces) with two parked cars on the lower deck; the design closes the lower deck under the upper deck, so this side is solid."},
+    {"name": "over_cab_gap", "min": [-1.35, 2.8, -8.55], "max": [1.35, 3.45, -6.4], "facing": "side", "reason": "The 0.4 to 0.7 m gap between the cab roof and the upper deck is filled (front and sides) so nothing wedges into it."},
+    {"name": "lower_sides", "min": [1.25, 0.25, -6.45], "max": [1.35, 0.6, 9.1], "mirror_x": true, "reason": "The side skirts end at 0.56 m; the body sides are closed down to the hull bottom."},
+    {"name": "rear_axle_sides", "min": [1.25, 0.25, 4.0], "max": [1.35, 0.8, 8.85], "mirror_x": true, "reason": "Behind the skirt, round the rear tandem: open wheel space under the lower deck, closed down to the hull bottom."},
+    {"name": "under_ramp_sides", "min": [1.25, 1.15, 3.5], "max": [1.35, 3.95, 9.1], "mirror_x": true, "reason": "The space under the ramp down to the lower deck is closed; the model shows it open behind the ramp beams."}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "file": "hz_roadblock_wall_2.glb",
+  "source": "art/blender/models/hz_roadblock_wall_2.py",
+  "dimensions_m_xyz": [
+    7.2,
+    3.67,
+    1.28
+  ],
+  "bytes": 449460,
+  "triangles": 5716,
+  "sha256": "ab4cc7d58ffd05cc7d0f8c25b12a24b02596c0c700bba82cf34d49c4746741d6",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "wall_1",
+        "worst_m": 0.017,
+        "at_xz": [
+          -2.96,
+          -0.26
+        ],
+        "ok": true
+      },
+      {
+        "top": "wall_2",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.71,
+          -0.26
+        ],
+        "ok": true
+      },
+      {
+        "top": "wall_3",
+        "worst_m": 0.013,
+        "at_xz": [
+          0.0,
+          -0.26
+        ],
+        "ok": true
+      },
+      {
+        "top": "wall_4",
+        "worst_m": 0.0,
+        "at_xz": [
+          0.99,
+          -0.26
+        ],
+        "ok": true
+      },
+      {
+        "top": "wall_5",
+        "worst_m": 0.017,
+        "at_xz": [
+          2.96,
+          -0.26
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

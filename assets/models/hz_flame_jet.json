@@ -1,0 +1,30 @@
+{
+  "file": "hz_flame_jet.glb",
+  "source": "art/blender/models/hz_flame_jet.py",
+  "dimensions_m_xyz": [
+    10.705,
+    5.436,
+    3.012
+  ],
+  "bytes": 860004,
+  "triangles": 9324,
+  "sha256": "aa57a3e532a084809d3af0ae716cad12ee863977523e34828319aad70a4aa99e",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

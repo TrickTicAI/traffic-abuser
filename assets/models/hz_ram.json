@@ -1,0 +1,30 @@
+{
+  "file": "hz_ram.glb",
+  "source": "art/blender/models/hz_ram.py",
+  "dimensions_m_xyz": [
+    6.0,
+    2.741,
+    3.0
+  ],
+  "bytes": 707788,
+  "triangles": 9480,
+  "sha256": "7b1cb3aa508fb303d47bb45d5410fe034b1a09bb9e51e7d368333830d1bd06e4",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

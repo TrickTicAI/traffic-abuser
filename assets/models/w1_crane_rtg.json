@@ -1,0 +1,30 @@
+{
+  "file": "w1_crane_rtg.glb",
+  "source": "art/blender/models/w1_crane_rtg.py",
+  "dimensions_m_xyz": [
+    24.1,
+    22.393,
+    14.109
+  ],
+  "bytes": 721064,
+  "triangles": 10084,
+  "sha256": "0d67b8a5d9ffeed97fc92328bbcaf0a50a77e96dff90e99dda613e4552992b3c",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

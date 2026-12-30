@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_leaf.glb",
+  "source": "art/blender/models/w1_lift_leaf.py",
+  "dimensions_m_xyz": [
+    15.0,
+    6.993,
+    40.0
+  ],
+  "bytes": 732984,
+  "triangles": 10602,
+  "sha256": "967f1f53fdcbd334c8214f3c99506de92e92fe246c3f5fdda6bd1bd1ddda3a65",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

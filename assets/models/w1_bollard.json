@@ -1,0 +1,30 @@
+{
+  "file": "w1_bollard.glb",
+  "source": "art/blender/models/w1_bollard.py",
+  "dimensions_m_xyz": [
+    0.34,
+    1.1,
+    0.34
+  ],
+  "bytes": 57144,
+  "triangles": 848,
+  "sha256": "6c8e6ddaee98825b6d6b9a9ba5598cc8bf06752a5ff900ccb673d145a77f42e2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

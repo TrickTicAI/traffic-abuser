@@ -1,0 +1,40 @@
+{
+  "file": "w1_toll_end.glb",
+  "source": "art/blender/models/w1_toll_end.py",
+  "dimensions_m_xyz": [
+    2.0,
+    5.0,
+    12.0
+  ],
+  "bytes": 79332,
+  "triangles": 992,
+  "sha256": "de654ee1b4e598f28e2e06a2658715f746a4eaccf95f016c6019312b4b9f2cc7",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.006,
+        "at_xz": [
+          -1.1,
+          -4.99
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

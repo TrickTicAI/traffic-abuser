@@ -1,0 +1,58 @@
+{
+  "file": "finish_gate.glb",
+  "source": "art/blender/models/finish_gate.py",
+  "dimensions_m_xyz": [
+    21.907,
+    10.87,
+    3.345
+  ],
+  "bytes": 671088,
+  "triangles": 9442,
+  "sha256": "574c365edcfc14eb7399c18a5a3331fd144197604e0cfe0ab8cce8e978e30017",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "pier_l",
+        "worst_m": 0.0,
+        "at_xz": [
+          -8.76,
+          -1.05
+        ],
+        "ok": true
+      },
+      {
+        "top": "pier_r",
+        "worst_m": 0.0,
+        "at_xz": [
+          7.88,
+          -1.05
+        ],
+        "ok": true
+      },
+      {
+        "top": "banner",
+        "worst_m": 0.0,
+        "at_xz": [
+          -7.25,
+          -0.72
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

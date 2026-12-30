@@ -1,0 +1,35 @@
+{
+  "kind": "w2_panel_joint",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "joint",
+      "type": "box",
+      "center": [
+        0.35,
+        15.0,
+        -0.25
+      ],
+      "size": [
+        0.5,
+        30.0,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_panel_joint.py"
+}

@@ -1,0 +1,53 @@
+{
+  "file": "tanker.glb",
+  "source": "art/blender/models/tanker.py",
+  "dimensions_m_xyz": [
+    2.74,
+    3.946,
+    13.236
+  ],
+  "bytes": 697648,
+  "triangles": 12078,
+  "sha256": "1f42c6bea9eb278208e95930bd547a07826899333b549852ea592d068d172047",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "closures": {
+      "lower_sides": 24,
+      "bottoms": 292
+    },
+    "tops": [
+      {
+        "top": "walkway",
+        "worst_m": 0.013,
+        "at_xz": [
+          -0.25,
+          -3.1
+        ],
+        "ok": true
+      },
+      {
+        "top": "cab_roof",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.02,
+          -5.8
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

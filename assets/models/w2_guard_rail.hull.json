@@ -1,0 +1,225 @@
+{
+  "kind": "w2_guard_rail",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "rail",
+      "type": "box",
+      "center": [
+        -0.24,
+        0.805,
+        0.0
+      ],
+      "size": [
+        0.11,
+        0.39,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-50",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -5.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-30",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -3.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-10",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -1.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_10",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        1.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_30",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        3.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_50",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        5.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "verge_0",
+      "type": "prism",
+      "axis": "z",
+      "center": 0.0,
+      "depth": 12,
+      "outline": [
+        [
+          -0.27,
+          -0.015
+        ],
+        [
+          0.0,
+          0.055
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          -0.27,
+          -0.07
+        ]
+      ]
+    },
+    {
+      "name": "verge_1",
+      "type": "prism",
+      "axis": "z",
+      "center": 0.0,
+      "depth": 12,
+      "outline": [
+        [
+          0.0,
+          0.055
+        ],
+        [
+          0.24,
+          0.13
+        ],
+        [
+          0.24,
+          0.075
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ]
+    },
+    {
+      "name": "verge_2",
+      "type": "prism",
+      "axis": "z",
+      "center": 0.0,
+      "depth": 12,
+      "outline": [
+        [
+          0.24,
+          0.13
+        ],
+        [
+          0.47,
+          0.085
+        ],
+        [
+          0.47,
+          0.03
+        ],
+        [
+          0.24,
+          0.075
+        ]
+      ]
+    },
+    {
+      "name": "verge_3",
+      "type": "prism",
+      "axis": "z",
+      "center": 0.0,
+      "depth": 12,
+      "outline": [
+        [
+          0.47,
+          0.085
+        ],
+        [
+          1.5,
+          -0.55
+        ],
+        [
+          1.5,
+          -0.605
+        ],
+        [
+          0.47,
+          0.03
+        ]
+      ]
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_guard_rail.py"
+}

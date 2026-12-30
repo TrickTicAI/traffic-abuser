@@ -1,0 +1,30 @@
+{
+  "file": "w1_arrow_board.glb",
+  "source": "art/blender/models/w1_arrow_board.py",
+  "dimensions_m_xyz": [
+    3.0,
+    4.25,
+    2.46
+  ],
+  "bytes": 90900,
+  "triangles": 1468,
+  "sha256": "4bfc60a91e6ea62c23e8e8bf8201439366d0b6ab2c9d73668bac4db76962ff30",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

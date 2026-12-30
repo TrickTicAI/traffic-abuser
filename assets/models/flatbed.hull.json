@@ -1,0 +1,51 @@
+{
+  "kind": "flatbed",
+  "mass_kg": 11000,
+  "center_of_mass": [0, 0.9, 0.0],
+  "wheels": {"half_track": 1.15, "front_z": -5.8, "rear_z": 5.1},
+  "shapes": [
+    {"name": "cab", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.5, "outline": [[-4.4, 0.3], [-7.03, 0.3], [-7.03, 1.1], [-6.72, 2.72], [-6.5, 2.9], [-4.4, 2.9]]},
+    {"name": "headboard", "type": "box", "center": [0.0, 2.375, -4.22], "size": [2.6, 2.15, 0.36]},
+    {"name": "deck", "type": "box", "center": [0.0, 0.85, 1.315], "size": [2.6, 1.1, 11.43]}
+  ],
+  "tops": [
+    {"name": "deck", "x0": -1.3, "x1": 1.3, "z0": -4.04, "z1": 7.0, "y0": 1.4, "y1": 1.4},
+    {"name": "cab_roof", "x0": -1.12, "x1": 1.12, "z0": -6.4, "z1": -4.4, "y0": 2.9, "y1": 2.9},
+    {"name": "crate_0", "x0": -0.65, "x1": 0.65, "z0": -4.1, "z1": -2.8, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_1", "x0": -0.65, "x1": 0.65, "z0": -2.75, "z1": -1.45, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_2", "x0": -0.65, "x1": 0.65, "z0": -1.35, "z1": -0.05, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_3", "x0": -0.65, "x1": 0.65, "z0": 0.05, "z1": 1.35, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_4", "x0": -0.65, "x1": 0.65, "z0": 1.45, "z1": 2.75, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_5", "x0": -0.65, "x1": 0.65, "z0": 2.85, "z1": 4.15, "y0": 4.0, "y1": 4.0, "cargo": true},
+    {"name": "crate_rear", "x0": -0.65, "x1": 0.65, "z0": 4.25, "z1": 5.55, "y0": 2.7, "y1": 2.7, "cargo": true}
+  ],
+  "cargo": [
+    {"model": "crate", "center": [0, 2.05, 4.9], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, 3.5], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, 3.5], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, 2.1], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, 2.1], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, 0.7], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, 0.7], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, -0.7], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, -0.7], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, -2.1], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, -2.1], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 2.05, -3.45], "size": [1.3, 1.3, 1.3]},
+    {"model": "crate", "center": [0, 3.35, -3.45], "size": [1.3, 1.3, 1.3]}
+  ],
+  "axles": [
+    {"group": "front", "z": -5.8, "half_track": 1.15, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 4.4, "half_track": 1.15, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 5.8, "half_track": 1.15, "radius": 0.5, "width": 0.36}
+  ],
+  "looks_only": [
+    {"name": "sensor_bar", "min": [-1.2, 2.85, -6.45], "max": [1.2, 3.06, -5.95], "reason": "Sensor housing, cyan bar and roof blinkers on the cab roof: 0.14 m proud, too small to stand on or snag."},
+    {"name": "deck_lips", "min": [1.27, 1.4, -4.05], "max": [1.4, 1.63, 7.05], "mirror_x": true, "reason": "Side lip and stake tops 0.22 m above the deck edge: 0.08 m steel, looks only."}
+  ],
+  "closures": [
+    {"name": "bottoms", "min": [-2, 0.25, -8], "max": [2, 0.35, 8], "facing": "down", "reason": "Hull bottoms are closed at 0.30 m so nothing gets under the body between the wheels; the model is open underneath (chassis rails, axles)."},
+    {"name": "under_deck_sides", "min": [1.2, 0.25, -4.45], "max": [1.35, 1.0, 7.05], "mirror_x": true, "facing": "side", "reason": "Under the deck the model is an open frame (chassis rails, side bars, tool box, wheels); the sides are closed from the deck rail down to the hull bottom."},
+    {"name": "headboard_foot", "min": [1.2, 1.0, -4.45], "max": [1.35, 1.4, -4.0], "mirror_x": true, "facing": "side", "reason": "Between the cab back and the deck front, below the headboard: a 0.4 m notch closed flush with the deck side."}
+  ]
+}

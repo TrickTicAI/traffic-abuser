@@ -1,0 +1,930 @@
+{
+  "kind": "w2_trestle_span",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "running_deck",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.225,
+        -20.0
+      ],
+      "size": [
+        12.6,
+        0.45,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "side_plate_girder",
+      "type": "box",
+      "center": [
+        -5.89,
+        -1.315,
+        -20.0
+      ],
+      "size": [
+        0.38,
+        1.73,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rolled_flange",
+      "type": "box",
+      "center": [
+        -5.89,
+        -0.55,
+        -20.0
+      ],
+      "size": [
+        0.7,
+        0.2,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rolled_flange",
+      "type": "box",
+      "center": [
+        -5.89,
+        -2.1,
+        -20.0
+      ],
+      "size": [
+        0.7,
+        0.2,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        -6.55,
+        0.125,
+        -20.0
+      ],
+      "size": [
+        0.5,
+        0.25,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -39.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -37.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -35.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -33.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -31.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -29.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -27.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -25.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -23.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -21.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -19.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -17.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -15.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -13.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -11.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -9.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -7.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -5.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -3.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        -6.53,
+        0.585,
+        -1.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "w_rail",
+      "type": "box",
+      "center": [
+        -6.46,
+        0.84,
+        -20.0
+      ],
+      "size": [
+        0.115,
+        0.32,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "side_plate_girder",
+      "type": "box",
+      "center": [
+        5.89,
+        -1.315,
+        -20.0
+      ],
+      "size": [
+        0.38,
+        1.73,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rolled_flange",
+      "type": "box",
+      "center": [
+        5.89,
+        -0.55,
+        -20.0
+      ],
+      "size": [
+        0.7,
+        0.2,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rolled_flange",
+      "type": "box",
+      "center": [
+        5.89,
+        -2.1,
+        -20.0
+      ],
+      "size": [
+        0.7,
+        0.2,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        6.55,
+        0.125,
+        -20.0
+      ],
+      "size": [
+        0.5,
+        0.25,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -39.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -37.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -35.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -33.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -31.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -29.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -27.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -25.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -23.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -21.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -19.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -17.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -15.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -13.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -11.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -9.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -7.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -5.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -3.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        6.53,
+        0.585,
+        -1.0
+      ],
+      "size": [
+        0.14,
+        0.73,
+        0.12
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "w_rail",
+      "type": "box",
+      "center": [
+        6.46,
+        0.84,
+        -20.0
+      ],
+      "size": [
+        0.115,
+        0.32,
+        40.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "floor_beam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.81,
+        -0.45
+      ],
+      "size": [
+        11.5,
+        0.72,
+        0.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "floor_beam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.81,
+        -10.0
+      ],
+      "size": [
+        11.5,
+        0.72,
+        0.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "floor_beam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.81,
+        -20.0
+      ],
+      "size": [
+        11.5,
+        0.72,
+        0.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "floor_beam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.81,
+        -30.0
+      ],
+      "size": [
+        11.5,
+        0.72,
+        0.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "floor_beam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.81,
+        -39.55
+      ],
+      "size": [
+        11.5,
+        0.72,
+        0.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "half_bent_post",
+      "type": "box",
+      "center": [
+        -5.89,
+        -21.1,
+        -0.32
+      ],
+      "size": [
+        0.72,
+        37.8,
+        0.6
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "half_bent_post",
+      "type": "box",
+      "center": [
+        5.89,
+        -21.1,
+        -0.32
+      ],
+      "size": [
+        0.72,
+        37.8,
+        0.6
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "half_bent_post",
+      "type": "box",
+      "center": [
+        -5.89,
+        -21.1,
+        -39.68
+      ],
+      "size": [
+        0.72,
+        37.8,
+        0.6
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "half_bent_post",
+      "type": "box",
+      "center": [
+        5.89,
+        -21.1,
+        -39.68
+      ],
+      "size": [
+        0.72,
+        37.8,
+        0.6
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "road",
+      "x0": -6.3,
+      "x1": 6.3,
+      "z0": -40,
+      "z1": 0,
+      "y0": 0,
+      "y1": 0
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_trestle_span.py"
+}

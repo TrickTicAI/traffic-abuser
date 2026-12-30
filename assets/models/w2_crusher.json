@@ -1,0 +1,17 @@
+{
+  "file": "w2_crusher.glb",
+  "source": "art/blender/models/w2_crusher.py",
+  "dimensions_m_xyz": [
+    17.62,
+    24.0,
+    11.431
+  ],
+  "bytes": 282640,
+  "triangles": 3966,
+  "sha256": "95bedaf28e7904603e6fd4542f485aa10cea71a3ebfc32a4aa18088178d59270",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: The fixed crusher is across the quarry yard from the road."
+  }
+}

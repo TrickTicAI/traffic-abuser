@@ -1,0 +1,35 @@
+{
+  "kind": "hz_explosive_drum",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "drum_strike",
+      "kind": "kill",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        2.42,
+        1.84,
+        1.84
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "source": "art/blender/models/hz_explosive_drum.py"
+}

@@ -1,0 +1,920 @@
+{
+  "kind": "w2_deck_break_2",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "intact_casting",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.72,
+        7.475
+      ],
+      "size": [
+        9.6,
+        1.28,
+        9.05
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "wearing_course",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.147,
+        7.475
+      ],
+      "size": [
+        9.6,
+        0.15,
+        9.05
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        -4.2667,
+        -0.9091,
+        2.161
+      ],
+      "size": [
+        1.0667,
+        1.6622,
+        1.598
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        -3.2,
+        -0.8925,
+        2.3837
+      ],
+      "size": [
+        1.0667,
+        1.6289,
+        1.1526
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "hanging_chunk",
+      "type": "box",
+      "center": [
+        -3.165,
+        -2.0169,
+        2.5624
+      ],
+      "size": [
+        0.8967,
+        0.66,
+        0.89
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        -2.1333,
+        -0.7374,
+        2.247
+      ],
+      "size": [
+        1.0667,
+        1.3189,
+        1.4259
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        -1.0667,
+        -0.8836,
+        1.9906
+      ],
+      "size": [
+        1.0667,
+        1.6113,
+        1.9388
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.909,
+        1.7329
+      ],
+      "size": [
+        1.0667,
+        1.662,
+        2.4543
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        1.0667,
+        -0.7924,
+        1.7252
+      ],
+      "size": [
+        1.0667,
+        1.4288,
+        2.4695
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "hanging_chunk",
+      "type": "box",
+      "center": [
+        1.1017,
+        -1.8168,
+        1.2455
+      ],
+      "size": [
+        0.8967,
+        0.66,
+        0.89
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        2.1333,
+        -0.931,
+        1.8376
+      ],
+      "size": [
+        1.0667,
+        1.706,
+        2.2448
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        3.2,
+        -0.8015,
+        1.9352
+      ],
+      "size": [
+        1.0667,
+        1.447,
+        2.0496
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fracture_block",
+      "type": "box",
+      "center": [
+        4.2667,
+        -0.7319,
+        2.3325
+      ],
+      "size": [
+        1.0667,
+        1.3078,
+        1.255
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "edge_rib",
+      "type": "box",
+      "center": [
+        -4.43,
+        -1.55,
+        7.5
+      ],
+      "size": [
+        0.65,
+        0.45,
+        9.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.085,
+        6.38
+      ],
+      "size": [
+        0.46,
+        0.3,
+        11.24
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        2.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        4.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        6.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        8.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        10.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.57,
+        11.85
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fixed_rail",
+      "type": "box",
+      "center": [
+        -4.6,
+        0.82,
+        6.75
+      ],
+      "size": [
+        0.1,
+        0.36,
+        10.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "edge_rib",
+      "type": "box",
+      "center": [
+        4.43,
+        -1.55,
+        7.5
+      ],
+      "size": [
+        0.65,
+        0.45,
+        9.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        4.6,
+        0.085,
+        6.66
+      ],
+      "size": [
+        0.46,
+        0.3,
+        10.68
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        2.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        4.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        6.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        8.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        10.0
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post",
+      "type": "box",
+      "center": [
+        4.6,
+        0.57,
+        11.85
+      ],
+      "size": [
+        0.14,
+        0.75,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fixed_rail",
+      "type": "box",
+      "center": [
+        4.6,
+        0.82,
+        6.75
+      ],
+      "size": [
+        0.1,
+        0.36,
+        10.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bent_cap",
+      "type": "box",
+      "center": [
+        0.0,
+        -1.81,
+        7.0
+      ],
+      "size": [
+        9.2,
+        1.0,
+        1.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "shaft",
+      "type": "box",
+      "center": [
+        -3.55,
+        -6.635,
+        7.0
+      ],
+      "size": [
+        1.15,
+        8.65,
+        1.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "impost",
+      "type": "box",
+      "center": [
+        -3.55,
+        -4.61,
+        7.0
+      ],
+      "size": [
+        1.48,
+        0.42,
+        1.52
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "shaft",
+      "type": "box",
+      "center": [
+        3.55,
+        -6.635,
+        7.0
+      ],
+      "size": [
+        1.15,
+        8.65,
+        1.36
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "impost",
+      "type": "box",
+      "center": [
+        3.55,
+        -4.61,
+        7.0
+      ],
+      "size": [
+        1.48,
+        0.42,
+        1.52
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -2.8846,
+        -3.1925,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        1.845,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -2.6338,
+        -2.9175,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        1.295,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -2.3829,
+        -2.7321,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.9242,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -2.1321,
+        -2.6363,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.7326,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -1.8813,
+        -2.5584,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.5767,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -1.6304,
+        -2.4983,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.4566,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -1.3796,
+        -2.4492,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.3584,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -1.1288,
+        -2.411,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.282,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -0.8779,
+        -2.3812,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.2223,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -0.6271,
+        -2.3597,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.1793,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -0.3762,
+        -2.3454,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.1509,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        -0.1254,
+        -2.3385,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.137,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        2.8846,
+        -3.1925,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        1.845,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        2.6338,
+        -2.9175,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        1.295,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        2.3829,
+        -2.7321,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.9242,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        2.1321,
+        -2.6363,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.7326,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        1.8813,
+        -2.5584,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.5767,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        1.6304,
+        -2.4983,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.4566,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        1.3796,
+        -2.4492,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.3584,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        1.1288,
+        -2.411,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.282,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        0.8779,
+        -2.3812,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.2223,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        0.6271,
+        -2.3597,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.1793,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        0.3762,
+        -2.3454,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.1509,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "haunch",
+      "type": "box",
+      "center": [
+        0.1254,
+        -2.3385,
+        7.0
+      ],
+      "size": [
+        0.2508,
+        0.137,
+        1.38
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_deck_break_2.py"
+}

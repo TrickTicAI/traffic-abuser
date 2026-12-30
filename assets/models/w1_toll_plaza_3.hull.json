@@ -1,0 +1,1167 @@
+{
+  "kind": "w1_toll_plaza_3",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -3.6,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -3.6,
+        4.4,
+        5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        0.0,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        0.0,
+        4.4,
+        5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        3.6,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        3.6,
+        4.4,
+        5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb_edge_1",
+      "type": "box",
+      "center": [
+        -6.6,
+        0.125,
+        0.0
+      ],
+      "size": [
+        0.7,
+        0.25,
+        16.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_edge_1",
+      "type": "box",
+      "center": [
+        -6.6,
+        2.375,
+        4.35
+      ],
+      "size": [
+        0.5,
+        4.25,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_edge_1",
+      "type": "prism",
+      "axis": "x",
+      "center": -6.6,
+      "depth": 0.42,
+      "outline": [
+        [
+          3.47,
+          4.5
+        ],
+        [
+          3.47,
+          4.4
+        ],
+        [
+          4.02,
+          3.96
+        ],
+        [
+          4.68,
+          3.96
+        ],
+        [
+          5.23,
+          4.4
+        ],
+        [
+          5.23,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "cabin_edge_1",
+      "type": "box",
+      "center": [
+        -6.6,
+        1.55,
+        0.95
+      ],
+      "size": [
+        0.68,
+        2.6,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_1_edge_1",
+      "type": "box",
+      "center": [
+        -6.368,
+        0.565,
+        5.16
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_2_edge_1",
+      "type": "box",
+      "center": [
+        -6.368,
+        0.565,
+        6.1
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "handrail_edge_1",
+      "type": "box",
+      "center": [
+        -6.368,
+        0.884,
+        5.63
+      ],
+      "size": [
+        0.061,
+        0.064,
+        1.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "island_nose_edge_1",
+      "type": "box",
+      "center": [
+        -6.6,
+        0.45,
+        7.04
+      ],
+      "size": [
+        0.676,
+        0.4,
+        1.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bollard_edge_1",
+      "type": "box",
+      "center": [
+        -6.6,
+        0.94,
+        7.05
+      ],
+      "size": [
+        0.23,
+        0.62,
+        0.28
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb_1",
+      "type": "box",
+      "center": [
+        -1.8,
+        0.125,
+        0.0
+      ],
+      "size": [
+        0.7,
+        0.25,
+        16.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_1",
+      "type": "box",
+      "center": [
+        -1.8,
+        2.375,
+        4.35
+      ],
+      "size": [
+        0.5,
+        4.25,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_1",
+      "type": "prism",
+      "axis": "x",
+      "center": -1.8,
+      "depth": 0.42,
+      "outline": [
+        [
+          3.47,
+          4.5
+        ],
+        [
+          3.47,
+          4.4
+        ],
+        [
+          4.02,
+          3.96
+        ],
+        [
+          4.68,
+          3.96
+        ],
+        [
+          5.23,
+          4.4
+        ],
+        [
+          5.23,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "cabin_1",
+      "type": "box",
+      "center": [
+        -1.8,
+        1.55,
+        0.95
+      ],
+      "size": [
+        0.68,
+        2.6,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_1_1",
+      "type": "box",
+      "center": [
+        -1.568,
+        0.565,
+        5.16
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_2_1",
+      "type": "box",
+      "center": [
+        -1.568,
+        0.565,
+        6.1
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "handrail_1",
+      "type": "box",
+      "center": [
+        -1.568,
+        0.884,
+        5.63
+      ],
+      "size": [
+        0.061,
+        0.064,
+        1.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "island_nose_1",
+      "type": "box",
+      "center": [
+        -1.8,
+        0.45,
+        7.04
+      ],
+      "size": [
+        0.676,
+        0.4,
+        1.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bollard_1",
+      "type": "box",
+      "center": [
+        -1.8,
+        0.94,
+        7.05
+      ],
+      "size": [
+        0.23,
+        0.62,
+        0.28
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb_2",
+      "type": "box",
+      "center": [
+        1.8,
+        0.125,
+        0.0
+      ],
+      "size": [
+        0.7,
+        0.25,
+        16.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_2",
+      "type": "box",
+      "center": [
+        1.8,
+        2.375,
+        4.35
+      ],
+      "size": [
+        0.5,
+        4.25,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_2",
+      "type": "prism",
+      "axis": "x",
+      "center": 1.8,
+      "depth": 0.42,
+      "outline": [
+        [
+          3.47,
+          4.5
+        ],
+        [
+          3.47,
+          4.4
+        ],
+        [
+          4.02,
+          3.96
+        ],
+        [
+          4.68,
+          3.96
+        ],
+        [
+          5.23,
+          4.4
+        ],
+        [
+          5.23,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "cabin_2",
+      "type": "box",
+      "center": [
+        1.8,
+        1.55,
+        0.95
+      ],
+      "size": [
+        0.68,
+        2.6,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_1_2",
+      "type": "box",
+      "center": [
+        2.032,
+        0.565,
+        5.16
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_2_2",
+      "type": "box",
+      "center": [
+        2.032,
+        0.565,
+        6.1
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "handrail_2",
+      "type": "box",
+      "center": [
+        2.032,
+        0.884,
+        5.63
+      ],
+      "size": [
+        0.061,
+        0.064,
+        1.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "island_nose_2",
+      "type": "box",
+      "center": [
+        1.8,
+        0.45,
+        7.04
+      ],
+      "size": [
+        0.676,
+        0.4,
+        1.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bollard_2",
+      "type": "box",
+      "center": [
+        1.8,
+        0.94,
+        7.05
+      ],
+      "size": [
+        0.23,
+        0.62,
+        0.28
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb_3",
+      "type": "box",
+      "center": [
+        6.6,
+        0.125,
+        0.0
+      ],
+      "size": [
+        0.7,
+        0.25,
+        16.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_3",
+      "type": "box",
+      "center": [
+        6.6,
+        2.375,
+        4.35
+      ],
+      "size": [
+        0.5,
+        4.25,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_3",
+      "type": "prism",
+      "axis": "x",
+      "center": 6.6,
+      "depth": 0.42,
+      "outline": [
+        [
+          3.47,
+          4.5
+        ],
+        [
+          3.47,
+          4.4
+        ],
+        [
+          4.02,
+          3.96
+        ],
+        [
+          4.68,
+          3.96
+        ],
+        [
+          5.23,
+          4.4
+        ],
+        [
+          5.23,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "cabin_3",
+      "type": "box",
+      "center": [
+        6.6,
+        1.55,
+        0.95
+      ],
+      "size": [
+        0.68,
+        2.6,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_1_3",
+      "type": "box",
+      "center": [
+        6.832,
+        0.565,
+        5.16
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rail_post_2_3",
+      "type": "box",
+      "center": [
+        6.832,
+        0.565,
+        6.1
+      ],
+      "size": [
+        0.055,
+        0.63,
+        0.055
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "handrail_3",
+      "type": "box",
+      "center": [
+        6.832,
+        0.884,
+        5.63
+      ],
+      "size": [
+        0.061,
+        0.064,
+        1.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "island_nose_3",
+      "type": "box",
+      "center": [
+        6.6,
+        0.45,
+        7.04
+      ],
+      "size": [
+        0.676,
+        0.4,
+        1.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bollard_3",
+      "type": "box",
+      "center": [
+        6.6,
+        0.94,
+        7.05
+      ],
+      "size": [
+        0.23,
+        0.62,
+        0.28
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -6.4,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -6.4,
+        4.4,
+        5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_lip",
+      "type": "box",
+      "center": [
+        -7.29,
+        4.4,
+        0.0
+      ],
+      "size": [
+        0.22,
+        0.2,
+        11.56
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_l_1",
+      "type": "box",
+      "center": [
+        -7.05,
+        2.25,
+        -3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_l_1",
+      "type": "prism",
+      "axis": "x",
+      "center": -7.05,
+      "depth": 0.42,
+      "outline": [
+        [
+          -4.38,
+          4.5
+        ],
+        [
+          -4.38,
+          4.4
+        ],
+        [
+          -3.83,
+          3.96
+        ],
+        [
+          -3.17,
+          3.96
+        ],
+        [
+          -2.62,
+          4.4
+        ],
+        [
+          -2.62,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "pillar_l_2",
+      "type": "box",
+      "center": [
+        -7.05,
+        2.25,
+        3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_l_2",
+      "type": "prism",
+      "axis": "x",
+      "center": -7.05,
+      "depth": 0.42,
+      "outline": [
+        [
+          2.62,
+          4.5
+        ],
+        [
+          2.62,
+          4.4
+        ],
+        [
+          3.17,
+          3.96
+        ],
+        [
+          3.83,
+          3.96
+        ],
+        [
+          4.38,
+          4.4
+        ],
+        [
+          4.38,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        6.4,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        6.4,
+        4.4,
+        5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_lip",
+      "type": "box",
+      "center": [
+        7.29,
+        4.4,
+        0.0
+      ],
+      "size": [
+        0.22,
+        0.2,
+        11.56
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_r_1",
+      "type": "box",
+      "center": [
+        7.05,
+        2.25,
+        -3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_r_1",
+      "type": "prism",
+      "axis": "x",
+      "center": 7.05,
+      "depth": 0.42,
+      "outline": [
+        [
+          -4.38,
+          4.5
+        ],
+        [
+          -4.38,
+          4.4
+        ],
+        [
+          -3.83,
+          3.96
+        ],
+        [
+          -3.17,
+          3.96
+        ],
+        [
+          -2.62,
+          4.4
+        ],
+        [
+          -2.62,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "pillar_r_2",
+      "type": "box",
+      "center": [
+        7.05,
+        2.25,
+        3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_r_2",
+      "type": "prism",
+      "axis": "x",
+      "center": 7.05,
+      "depth": 0.42,
+      "outline": [
+        [
+          2.62,
+          4.5
+        ],
+        [
+          2.62,
+          4.4
+        ],
+        [
+          3.17,
+          3.96
+        ],
+        [
+          3.83,
+          3.96
+        ],
+        [
+          4.38,
+          4.4
+        ],
+        [
+          4.38,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "operator_1",
+      "type": "box",
+      "center": [
+        -5.2,
+        0.585,
+        -6.31
+      ],
+      "size": [
+        0.38,
+        1.17,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_blade_1",
+      "type": "prism",
+      "axis": "z",
+      "center": -6,
+      "depth": 0.105,
+      "outline": [
+        [
+          -5.2,
+          0.884
+        ],
+        [
+          -4.77,
+          0.884
+        ],
+        [
+          -2.0,
+          0.939
+        ],
+        [
+          -2.0,
+          1.069
+        ],
+        [
+          -4.76,
+          1.113
+        ],
+        [
+          -5.2,
+          1.113
+        ]
+      ],
+      "part": "boom_1"
+    },
+    {
+      "name": "operator_3",
+      "type": "box",
+      "center": [
+        2.0,
+        0.585,
+        -6.31
+      ],
+      "size": [
+        0.38,
+        1.17,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_blade_3",
+      "type": "prism",
+      "axis": "z",
+      "center": -6,
+      "depth": 0.105,
+      "outline": [
+        [
+          2.0,
+          0.884
+        ],
+        [
+          2.43,
+          0.884
+        ],
+        [
+          5.2,
+          0.939
+        ],
+        [
+          5.2,
+          1.069
+        ],
+        [
+          2.44,
+          1.113
+        ],
+        [
+          2.0,
+          1.113
+        ]
+      ],
+      "part": "boom_3"
+    },
+    {
+      "name": "slab",
+      "type": "box",
+      "center": [
+        0.0,
+        4.7,
+        0.0
+      ],
+      "size": [
+        14.8,
+        0.4,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "roof",
+      "x0": -7.4,
+      "x1": 7.4,
+      "z0": -6,
+      "z1": 6,
+      "y0": 4.9,
+      "y1": 4.9
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "boom_1": {
+      "pivot": [
+        -5.2,
+        1.0,
+        -6.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        85
+      ],
+      "parent": null,
+      "note": "Lift from horizontal or detach at the hinge."
+    },
+    "boom_3": {
+      "pivot": [
+        2.0,
+        1.0,
+        -6.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        85
+      ],
+      "parent": null,
+      "note": "Lift from horizontal or detach at the hinge."
+    }
+  },
+  "source": "art/blender/models/w1_toll_plaza_3.py"
+}

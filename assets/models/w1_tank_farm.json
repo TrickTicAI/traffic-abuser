@@ -1,0 +1,17 @@
+{
+  "file": "w1_tank_farm.glb",
+  "source": "art/blender/models/w1_tank_farm.py",
+  "dimensions_m_xyz": [
+    50.027,
+    21.745,
+    52.28
+  ],
+  "bytes": 308892,
+  "triangles": 4802,
+  "sha256": "5e594ccb367b9ea937b5d73ef3b61b5fc0c5d37c3b8ba95d220ed681541b0c08",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Storage compound beyond the raised road."
+  }
+}

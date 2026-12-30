@@ -1,0 +1,17 @@
+{
+  "file": "w2_sand_drift_a.glb",
+  "source": "art/blender/models/w2_sand_drift_a.py",
+  "dimensions_m_xyz": [
+    1.5,
+    0.018,
+    6.0
+  ],
+  "bytes": 35688,
+  "triangles": 400,
+  "sha256": "2565a2b4a282ea08049b22e5dd4e05e8849f706585b713250ff9e8874b25e856",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Thin surface dressing on the road shoulder; the road supplies collision."
+  }
+}

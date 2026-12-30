@@ -1,0 +1,37 @@
+{
+  "file": "hz_gantry_arm.glb",
+  "source": "art/blender/models/hz_gantry_arm.py",
+  "dimensions_m_xyz": [
+    9.79,
+    5.98,
+    3.8
+  ],
+  "bytes": 694528,
+  "triangles": 9168,
+  "sha256": "555239fda2316235fddefe9208d89da6976cd6840e31808cec628e731119fc7f",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "arm",
+        "worst_m": 0.0,
+        "at_xz": null,
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

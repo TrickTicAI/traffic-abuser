@@ -1,0 +1,20 @@
+{
+  "kind": "w1_joint_edge",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "Flush expansion hardware; the level's road owns the surface.",
+  "source": "art/blender/models/w1_joint_edge.py"
+}

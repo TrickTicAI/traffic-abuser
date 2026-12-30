@@ -1,0 +1,75 @@
+{
+  "kind": "w2_crest_block",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "dam_core",
+      "type": "box",
+      "center": [
+        0.0,
+        -3.0,
+        -10.0
+      ],
+      "size": [
+        11.0,
+        6.0,
+        20.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "parapet_-1",
+      "type": "box",
+      "center": [
+        -4.75,
+        0.45,
+        -10.0
+      ],
+      "size": [
+        0.5,
+        0.9,
+        20.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "parapet_1",
+      "type": "box",
+      "center": [
+        4.75,
+        0.45,
+        -10.0
+      ],
+      "size": [
+        0.5,
+        0.9,
+        20.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "road",
+      "x0": -4.5,
+      "x1": 4.5,
+      "z0": -20,
+      "z1": 0,
+      "y0": 0,
+      "y1": 0
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_crest_block.py"
+}

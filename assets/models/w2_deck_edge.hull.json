@@ -1,0 +1,140 @@
+{
+  "kind": "w2_deck_edge",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "rail",
+      "type": "box",
+      "center": [
+        -0.24,
+        0.805,
+        0.0
+      ],
+      "size": [
+        0.11,
+        0.39,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-50",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -5.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-30",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -3.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_-10",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        -1.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_10",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        1.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_30",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        3.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "post_50",
+      "type": "box",
+      "center": [
+        -0.092,
+        0.478,
+        5.0
+      ],
+      "size": [
+        0.14,
+        0.956,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        -0.3,
+        0.125,
+        0.0
+      ],
+      "size": [
+        0.6,
+        0.25,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_deck_edge.py"
+}

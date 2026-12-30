@@ -1,0 +1,215 @@
+{
+  "kind": "w1_control_tower",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "foundation",
+      "type": "box",
+      "center": [
+        0.0,
+        0.23,
+        0.0
+      ],
+      "size": [
+        14.0,
+        0.46,
+        10.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "service_block",
+      "type": "box",
+      "center": [
+        0.0,
+        3.8,
+        0.0
+      ],
+      "size": [
+        13.55,
+        6.75,
+        9.56
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "service_roof",
+      "type": "box",
+      "center": [
+        0.0,
+        7.38,
+        0.0
+      ],
+      "size": [
+        14.0,
+        0.4,
+        10.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lower_shaft",
+      "type": "box",
+      "center": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "size": [
+        6.0,
+        12.0,
+        6.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "landing_0",
+      "type": "box",
+      "center": [
+        -3.68,
+        7.49,
+        1.96
+      ],
+      "size": [
+        1.38,
+        0.22,
+        1.43
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "flight_0",
+      "type": "prism",
+      "axis": "x",
+      "center": -3.68,
+      "depth": 1.02,
+      "outline": [
+        [
+          1.43,
+          7.4
+        ],
+        [
+          -1.43,
+          11.57
+        ],
+        [
+          -1.43,
+          11.77
+        ],
+        [
+          1.43,
+          7.6
+        ]
+      ]
+    },
+    {
+      "name": "landing_1",
+      "type": "box",
+      "center": [
+        -3.68,
+        11.66,
+        -1.96
+      ],
+      "size": [
+        1.38,
+        0.22,
+        1.43
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "flight_1",
+      "type": "prism",
+      "axis": "x",
+      "center": -3.68,
+      "depth": 1.02,
+      "outline": [
+        [
+          -1.43,
+          11.57
+        ],
+        [
+          -1.1351,
+          12.0
+        ],
+        [
+          -1.2723,
+          12.0
+        ],
+        [
+          -1.43,
+          11.77
+        ]
+      ]
+    },
+    {
+      "name": "riser_-1",
+      "type": "box",
+      "center": [
+        -1.83,
+        9.8,
+        -3.21
+      ],
+      "size": [
+        0.29,
+        4.4,
+        0.29
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "riser_1",
+      "type": "box",
+      "center": [
+        1.83,
+        9.8,
+        -3.21
+      ],
+      "size": [
+        0.29,
+        4.4,
+        0.29
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "out_of_reach": {
+    "above_y": 12.0,
+    "reason": "The quay base and the first 12 m are reachable. The watch cab and radio deck are overhead."
+  },
+  "parts": {
+    "radar": {
+      "pivot": [
+        1.62,
+        38.39,
+        0.65
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        0,
+        360
+      ],
+      "parent": null,
+      "note": "Continuous azimuth scan around the vertical bearing."
+    }
+  },
+  "source": "art/blender/models/w1_control_tower.py"
+}

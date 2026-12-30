@@ -1,0 +1,17 @@
+{
+  "file": "hz_wrecking_ball.glb",
+  "source": "art/blender/models/hz_wrecking_ball.py",
+  "dimensions_m_xyz": [
+    10.021,
+    9.525,
+    2.93
+  ],
+  "bytes": 314144,
+  "triangles": 4936,
+  "sha256": "5cf29cc94f0eda2af0dd8d2f050ee4ace573adce3dbcd3f972c744359de343b3",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

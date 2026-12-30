@@ -1,0 +1,30 @@
+{
+  "file": "w1_railing.glb",
+  "source": "art/blender/models/w1_railing.py",
+  "dimensions_m_xyz": [
+    0.15,
+    1.2,
+    12.0
+  ],
+  "bytes": 104292,
+  "triangles": 1348,
+  "sha256": "d18f2cc488322eeaa47f4e8d443aad7356d59b522bbbc344e8732b7d3163d145",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

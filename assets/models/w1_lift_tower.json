@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_tower.glb",
+  "source": "art/blender/models/w1_lift_tower.py",
+  "dimensions_m_xyz": [
+    6.64,
+    60.594,
+    5.761
+  ],
+  "bytes": 650048,
+  "triangles": 11826,
+  "sha256": "5863ca472e7e5d79f53846b40138b68a2e4d976e607766fd8498649c9eabe897",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

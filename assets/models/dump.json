@@ -1,0 +1,58 @@
+{
+  "file": "dump.glb",
+  "source": "art/blender/models/dump.py",
+  "dimensions_m_xyz": [
+    2.599,
+    3.177,
+    9.0
+  ],
+  "bytes": 686984,
+  "triangles": 10496,
+  "sha256": "7fc112eaf23221c271be4f4e9b56256fc98492f427a2690f2fe1c25fb03e6dd5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "cab",
+        "worst_m": 0.077,
+        "at_xz": [
+          -0.16,
+          -1.6
+        ],
+        "ok": true
+      },
+      {
+        "top": "bed",
+        "worst_m": 0.07,
+        "at_xz": [
+          -1.1,
+          -1.4
+        ],
+        "ok": true
+      },
+      {
+        "top": "pad",
+        "worst_m": 0.07,
+        "at_xz": [
+          -1.1,
+          -1.4
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

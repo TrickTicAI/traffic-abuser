@@ -1,0 +1,40 @@
+{
+  "file": "w2_pier.glb",
+  "source": "art/blender/models/w2_pier.py",
+  "dimensions_m_xyz": [
+    13.0,
+    19.0,
+    60.0
+  ],
+  "bytes": 725476,
+  "triangles": 11898,
+  "sha256": "b14fe48315e1c527c653a873e9b927c10fe89c3eb2cce47cfa258aee27bf3a61",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "road",
+        "worst_m": 0.001,
+        "at_xz": [
+          -3.79,
+          -39.47
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

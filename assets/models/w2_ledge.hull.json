@@ -1,0 +1,480 @@
+{
+  "kind": "w2_ledge",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "slab",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.465,
+        -35.0
+      ],
+      "size": [
+        8.0,
+        0.67,
+        70.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "surfacing",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.065,
+        -35.0
+      ],
+      "size": [
+        8.0,
+        0.13,
+        70.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.6,
+        -1.35,
+        -5.0
+      ],
+      "size": [
+        7.02,
+        1.1,
+        2.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.55,
+        -2.36,
+        -5.0
+      ],
+      "size": [
+        5.12,
+        0.92,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.125,
+        -3.55,
+        -5.0
+      ],
+      "size": [
+        3.97,
+        1.46,
+        2.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.81,
+        -5.14,
+        -5.0
+      ],
+      "size": [
+        2.6,
+        1.72,
+        1.97
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.8,
+        -1.35,
+        -14.86
+      ],
+      "size": [
+        7.62,
+        1.1,
+        3.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.75,
+        -2.36,
+        -14.86
+      ],
+      "size": [
+        5.72,
+        0.92,
+        2.94
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.325,
+        -3.55,
+        -14.86
+      ],
+      "size": [
+        4.57,
+        1.46,
+        2.77
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        4.01,
+        -5.14,
+        -14.86
+      ],
+      "size": [
+        3.2,
+        1.72,
+        2.51
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.6,
+        -1.35,
+        -25.0
+      ],
+      "size": [
+        7.62,
+        1.1,
+        2.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.55,
+        -2.36,
+        -25.0
+      ],
+      "size": [
+        5.72,
+        0.92,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.125,
+        -3.55,
+        -25.0
+      ],
+      "size": [
+        4.57,
+        1.46,
+        2.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.81,
+        -5.14,
+        -25.0
+      ],
+      "size": [
+        3.2,
+        1.72,
+        1.97
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.8,
+        -1.35,
+        -34.86
+      ],
+      "size": [
+        7.02,
+        1.1,
+        3.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.75,
+        -2.36,
+        -34.86
+      ],
+      "size": [
+        5.12,
+        0.92,
+        2.94
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.325,
+        -3.55,
+        -34.86
+      ],
+      "size": [
+        3.97,
+        1.46,
+        2.77
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        4.01,
+        -5.14,
+        -34.86
+      ],
+      "size": [
+        2.6,
+        1.72,
+        2.51
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.6,
+        -1.35,
+        -45.0
+      ],
+      "size": [
+        7.62,
+        1.1,
+        2.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.55,
+        -2.36,
+        -45.0
+      ],
+      "size": [
+        5.72,
+        0.92,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.125,
+        -3.55,
+        -45.0
+      ],
+      "size": [
+        4.57,
+        1.46,
+        2.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.81,
+        -5.14,
+        -45.0
+      ],
+      "size": [
+        3.2,
+        1.72,
+        1.97
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.8,
+        -1.35,
+        -54.86
+      ],
+      "size": [
+        7.62,
+        1.1,
+        3.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.75,
+        -2.36,
+        -54.86
+      ],
+      "size": [
+        5.72,
+        0.92,
+        2.94
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.325,
+        -3.55,
+        -54.86
+      ],
+      "size": [
+        4.57,
+        1.46,
+        2.77
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        4.01,
+        -5.14,
+        -54.86
+      ],
+      "size": [
+        3.2,
+        1.72,
+        2.51
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        1.6,
+        -1.35,
+        -65.0
+      ],
+      "size": [
+        7.02,
+        1.1,
+        2.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        2.55,
+        -2.36,
+        -65.0
+      ],
+      "size": [
+        5.12,
+        0.92,
+        2.4
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.125,
+        -3.55,
+        -65.0
+      ],
+      "size": [
+        3.97,
+        1.46,
+        2.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "sandstone_corbel",
+      "type": "box",
+      "center": [
+        3.81,
+        -5.14,
+        -65.0
+      ],
+      "size": [
+        2.6,
+        1.72,
+        1.97
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "deck",
+      "x0": -4,
+      "x1": 4,
+      "z0": -70,
+      "z1": 0,
+      "y0": 0,
+      "y1": 0
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_ledge.py"
+}

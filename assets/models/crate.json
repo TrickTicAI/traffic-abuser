@@ -1,0 +1,41 @@
+{
+  "file": "crate.glb",
+  "source": "art/blender/models/crate.py",
+  "dimensions_m_xyz": [
+    1.3,
+    1.3,
+    1.3
+  ],
+  "bytes": 169992,
+  "triangles": 2428,
+  "sha256": "755540bd17d83393d4477028a1234a3efe87fc7f6b629d080dd9401da494d2e6",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "closures": {},
+    "tops": [
+      {
+        "top": "lid",
+        "worst_m": 0.031,
+        "at_xz": [
+          -0.55,
+          -0.18
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

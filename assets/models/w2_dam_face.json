@@ -1,0 +1,17 @@
+{
+  "file": "w2_dam_face.glb",
+  "source": "art/blender/models/w2_dam_face.py",
+  "dimensions_m_xyz": [
+    54.369,
+    90.0,
+    194.63
+  ],
+  "bytes": 321248,
+  "triangles": 4448,
+  "sha256": "81c644235305ba9cc636b1b56030cd2f7cf42fd69bec94b8ee5b38e81884c4d2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Dam scenery below the separate crest-block and pier collision."
+  }
+}

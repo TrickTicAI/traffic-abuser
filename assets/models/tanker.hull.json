@@ -1,0 +1,34 @@
+{
+  "kind": "tanker",
+  "mass_kg": 14000,
+  "center_of_mass": [0, 1.1, 0.3],
+  "wheels": {"half_track": 1.12, "front_z": -5.4, "rear_z": 4.5},
+  "shapes": [
+    {"name": "cab", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.44, "outline": [[-4.0, 0.3], [-6.53, 0.3], [-6.53, 1.1], [-6.22, 2.72], [-6.0, 2.9], [-4.0, 2.9]]},
+    {"name": "underbody", "type": "box", "center": [0.0, 0.755, 1.275], "size": [2.5, 0.91, 10.55]},
+    {"name": "tank", "type": "prism", "axis": "z", "center": 1.3, "depth": 10.3, "outline": [[1.25, 2.15], [1.1548, 2.6284], [0.8839, 3.0339], [0.4784, 3.3048], [0.0, 3.4], [-0.4784, 3.3048], [-0.8839, 3.0339], [-1.1548, 2.6284], [-1.25, 2.15], [-1.1548, 1.6716], [-0.8839, 1.2661], [-0.4784, 0.9952], [0.0, 0.9], [0.4784, 0.9952], [0.8839, 1.2661], [1.1548, 1.6716]]},
+    {"name": "walkway", "type": "box", "center": [0.0, 3.385, 1.3], "size": [0.7, 0.17, 9.6]}
+  ],
+  "tops": [
+    {"name": "walkway", "x0": -0.35, "x1": 0.35, "z0": -3.5, "z1": 6.1, "y0": 3.47, "y1": 3.47},
+    {"name": "cab_roof", "x0": -1.12, "x1": 1.12, "z0": -5.9, "z1": -4.0, "y0": 2.9, "y1": 2.9}
+  ],
+  "cargo": [],
+  "axles": [
+    {"group": "front", "z": -5.4, "half_track": 1.12, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 3.8, "half_track": 1.12, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 5.2, "half_track": 1.12, "radius": 0.5, "width": 0.36}
+  ],
+  "looks_only": [
+    {"name": "sensor_bar", "min": [-1.2, 2.85, -5.95], "max": [1.2, 3.06, -5.45], "reason": "Sensor housing, cyan bar and roof blinkers on the cab roof: 0.14 m proud, too small to stand on or snag."},
+    {"name": "walkway_rails", "min": [0.34, 3.4, -3.2], "max": [0.42, 4.05, 5.75], "mirror_x": true, "reason": "Thin railing beside the walkway: looks only, as in the design (the walkway top is the only footing)."},
+    {"name": "ladder_hoop", "min": [-0.28, 3.4, 6.31], "max": [0.28, 4.09, 6.39], "reason": "Grab hoop of the rear ladder: 0.06 m bars."},
+    {"name": "ladder", "min": [-0.28, 0.9, 6.58], "max": [0.28, 3.5, 6.66], "reason": "Rear ladder up the tank end: 0.05 m rails and rungs."},
+    {"name": "rear_blinkers", "min": [1.03, 1.21, 6.5], "max": [1.21, 1.44, 6.59], "mirror_x": true, "reason": "Amber rear blinkers standing 0.2 m above the chassis line: 0.07 m lamps."}
+  ],
+  "closures": [
+    {"name": "bottoms", "min": [-2, 0.25, -7], "max": [2, 0.35, 7], "facing": "down", "reason": "Hull bottoms are closed at 0.30 m so nothing gets under the body between the wheels; the model is open underneath (chassis rails, axles)."},
+    {"name": "lower_sides", "min": [1.15, 0.25, -4.05], "max": [1.3, 0.6, 6.6], "mirror_x": true, "facing": "side", "reason": "The equipment bays and chassis end above 0.58 m in most places; the sides are closed down to the hull bottom."},
+    {"name": "rear_tandem_top", "min": [0.6, 1.1, 3.3], "max": [1.3, 1.25, 6.6], "mirror_x": true, "reason": "Over the rear tandem the frame rails stop; the underbody (top, upper side edge and the top of the rear face) stays level with them up to the tank's lower curve instead of leaving a groove."}
+  ]
+}

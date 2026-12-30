@@ -1,0 +1,17 @@
+{
+  "file": "w1_tower_c.glb",
+  "source": "art/blender/models/w1_tower_c.py",
+  "dimensions_m_xyz": [
+    36.0,
+    42.32,
+    28.0
+  ],
+  "bytes": 129932,
+  "triangles": 1748,
+  "sha256": "05465436527ff15b2fbf1b2bca00de494a29f24791f59d8582e1acda6e461131",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Stepped offices in the background district."
+  }
+}

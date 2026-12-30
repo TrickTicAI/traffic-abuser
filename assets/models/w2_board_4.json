@@ -1,0 +1,30 @@
+{
+  "file": "w2_board_4.glb",
+  "source": "art/blender/models/w2_board_4.py",
+  "dimensions_m_xyz": [
+    19.22,
+    17.256,
+    1.933
+  ],
+  "bytes": 304936,
+  "triangles": 4622,
+  "sha256": "e9cee30757c5100de564a14d00b71fee0099adb3e152bd7ba8d582706e6d6885",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_edge.glb",
+  "source": "art/blender/models/w1_mark_edge.py",
+  "dimensions_m_xyz": [
+    0.15,
+    0.0,
+    12.0
+  ],
+  "bytes": 4148,
+  "triangles": 42,
+  "sha256": "0f9fb383b38782714d9471eaa08277cc2fca6aab3c4490d5b458dfcb79099e0c",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "pickup_shield.glb",
+  "source": "art/blender/models/pickup_shield.py",
+  "dimensions_m_xyz": [
+    1.0,
+    1.152,
+    0.99
+  ],
+  "bytes": 154868,
+  "triangles": 2396,
+  "sha256": "5e5dd5486cfb6f95c610a4ed6dd194b46fe2aba8ec55f75115dbc1ac5343562f",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "file": "w2_leaf.glb",
+  "source": "art/blender/models/w2_leaf.py",
+  "dimensions_m_xyz": [
+    10.2,
+    2.1,
+    16.0
+  ],
+  "bytes": 679716,
+  "triangles": 9616,
+  "sha256": "18738ff2d32cef142c3ff60ba44e2469482db25459e307d541fda2bba1f883cd",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "deck",
+        "worst_m": 0.07,
+        "at_xz": [
+          -4.1,
+          -1.62
+        ],
+        "ok": true
+      },
+      {
+        "top": "pad",
+        "worst_m": 0.07,
+        "at_xz": [
+          -3.79,
+          -15.28
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

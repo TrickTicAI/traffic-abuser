@@ -1,0 +1,17 @@
+{
+  "file": "w2_spire.glb",
+  "source": "art/blender/models/w2_spire.py",
+  "dimensions_m_xyz": [
+    9.0,
+    28.0,
+    9.0
+  ],
+  "bytes": 78800,
+  "triangles": 840,
+  "sha256": "1d5289094561768e70f228e6aff67ed1b48e199f5a2afa1d2aeef716aecbbe43",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Freestanding needle on the canyon floor, outside the viaduct."
+  }
+}

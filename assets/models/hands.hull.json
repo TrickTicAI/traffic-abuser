@@ -1,0 +1,20 @@
+{
+  "kind": "hands",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "first-person hands: drawn only for the player's own camera",
+  "source": "art/blender/models/hands.py"
+}

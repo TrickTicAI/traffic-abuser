@@ -1,0 +1,17 @@
+{
+  "file": "hz_container_marker.glb",
+  "source": "art/blender/models/hz_container_marker.py",
+  "dimensions_m_xyz": [
+    8.0,
+    0.012,
+    8.0
+  ],
+  "bytes": 61508,
+  "triangles": 1564,
+  "sha256": "809bbf4499407ee962ee0b42f62899f7f3589e7b7e253a3c1850db0549a42050",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "file": "w2_trestle_span.glb",
+  "source": "art/blender/models/w2_trestle_span.py",
+  "dimensions_m_xyz": [
+    13.6,
+    41.0,
+    40.0
+  ],
+  "bytes": 587920,
+  "triangles": 8170,
+  "sha256": "f9c9a85cc2c0e94c93e8ae5ae822a4a851b5421e86380f5c8ac553a1ee3e5569",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "road",
+        "worst_m": 0.0,
+        "at_xz": [
+          -6.2,
+          -6.13
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

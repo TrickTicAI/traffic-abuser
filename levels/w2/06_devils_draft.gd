@@ -1,0 +1,62 @@
+## Read the sand and use the tailwind to reach the old road.
+extends RefCounted
+
+const Merge = preload("res://src/level/rolling_merge.gd")
+
+func define(b: LevelBuilder) -> void:
+	b.level("w2-06-devils-draft", "Devil's Draft").world(2, 6).rules("build3")
+	b.idea("Read the sand and use the tailwind to reach the old road.")
+	b.look("dry_run").music("w2").random_seed(206)
+	b.dress("desert_flats").dress("canyon_wide", 215).dress("gorge", 500).dress("desert_flats", 852)
+	b.road().lanes(3).straight(200).arc(-24, 119).straight(806).arc(40, 180).straight(418) \
+		.gap("wash", 545, 624, "none", [1, 2]) \
+		.upper("old_road", "left", 1, 412, 842, [[412, 0.5], [556, 0.5], [640, 2.8], [733, 0.4], [842, 0.4]])
+	b.stars(48, 50, 67).kill_depth(7)
+	b.dare("no-checkpoint", "Finish without a restart")
+	b.section("approach").at(40)
+	var m := Merge.new(b, 16, 45)
+	m.add("flats", "carrier", 2, 0).leaves("brake")
+	b.start_on("flats", 0)
+	b.extreme_beam(150, [1, 2, 3], 3.1)
+	m.add("fence", "van", 2, 3.4).leaves("tip")
+	m.add("sand", "carrier", 3, 6.8, 5.3).leaves("tip")
+	b.coin_arc_on("arc_sand", "sand", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("twister", "van", 2, 10.2).leaves("brake")
+	m.add("dune", "carrier", 1, 13.6).leaves("tip")
+	m.add("tower", "van", 1, 17).leaves("tip")
+	m.add("wind", "carrier", 1, 20.4).leaves("brake")
+	b.coin_arc_on("arc_wind", "wind", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("leap", "van", 0, 23.8, 7.5).leaves("tip")
+	m.add("dry", "carrier", 0, 26.3).leaves("tip")
+	m.add("path", "van", 0, 28.6).leaves("brake")
+	m.add("palm", "carrier", 0, 32.3).leaves("tip")
+	b.coin_arc_on("arc_palm", "palm", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("turn", "van", 1, 35.9, 5.8).leaves("tip")
+	m.add("gully", "carrier", 2, 39.4).leaves("brake")
+	m.add("last", "van", 3, 43.1).leaves("tip")
+	m.add("salt", "carrier", 2, 46.8).leaves("tip")
+	b.coin_arc_on("arc_salt", "salt", 0, -10, -3, 3, 4.5, 0.5)
+	b.vehicle("outrider", "van", 1, 78, 16).off_map(125, "left", 1.6).leaves("tip")
+	b.finish(m.at("salt", 1.2))
+
+	b.board("wind", 85, "SAND BLOWS RIGHT", "", [2, 3])
+	b.hazard("crosswind", "wind_gust").at(141).all_lanes().param("to", 159)
+	b.hazard("dust", "dust_pocket").at(254).all_lanes().param("to", 335)
+	b.board("sail", 387, "TAILWIND   /   JUMP LEFT", "", [1])
+	b.hazard("tailwind", "wind_gust").at(471).lanes([1, 2]).param("to", 505).param("dir", "forward")
+	b.hazard("return_gust", "wind_gust").at(885).all_lanes().param("to", 912).param("dir", "left").cycle(5, 2, 1.4).warn(1.2)
+	b.board("exit", 655, "RIGHT TO FLATS", "old_road")
+	b.line("required", "safe").step(40, 2, "Flats").step(320, 1, "Take the wind").step(505, 0, "Sail to old road").step(813, 1, "Home")
+	b.line("coins", "fast").needs("Double jump").step(40, 2, "Flats").step(480, 1, "Run with the wind").step(530, 0, "Old road")
+	# Pickups (level rule: each opens a faster or riskier line; the safe line and three stars never need one).
+	# A Nitro on the wind truck: out of the tailwind onto the gorge carrier without the double jump.
+	b.pickup("p_nitro", "nitro", 461.5, 1.01, 4.8)
+	# A Freeze on the gully carrier: held, the return gust lets a runner cross without timing it.
+	b.pickup("p_freeze", "freeze", 863.8, 2.18, 4.8)
+	b.moment("signature", m.at("leap", -0.5), "signature", "Double jump out of the tailwind onto the exposed gorge carrier")
+	b.event("intro").at_start().narrate("w2.l6.intro.a")
+	b.event("sprint").when_player_passes(m.at("salt") - 135).music("last_stretch")
+	b.event("out").at_finish().narrate("w2.l6.finish.a")
+	b.say("w2.l6.intro.a", "spectator", "Dust devils. They push you in the air. Jump short.")
+	b.say("w2.l6.finish.a", "spectator", "Blown about and still on line. Stubborn. Good.")
+	m.checkpoint("wind_stop", "leap", -1.2)

@@ -1,0 +1,56 @@
+{
+  "kind": "kill_switch",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "case",
+      "type": "box",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        0.45,
+        0.35,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "guard": {
+      "pivot": [
+        -0.069,
+        0.115,
+        -0.137
+      ],
+      "motion": "rotate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -128,
+        0
+      ],
+      "parent": null,
+      "note": "Close over the button by rotating -128 degrees about the hinge."
+    }
+  },
+  "source": "art/blender/models/kill_switch.py"
+}

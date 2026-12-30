@@ -1,0 +1,30 @@
+{
+  "file": "w2_stop_lamp.glb",
+  "source": "art/blender/models/w2_stop_lamp.py",
+  "dimensions_m_xyz": [
+    0.975,
+    5.0,
+    0.845
+  ],
+  "bytes": 102952,
+  "triangles": 1628,
+  "sha256": "da501dc03a00e0f663b1a800e2733d76da88987b093ad37fb59b686389e2c0b6",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

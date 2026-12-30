@@ -1,0 +1,233 @@
+{
+  "kind": "w2_shell_van",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "floor",
+      "type": "box",
+      "center": [
+        0.0,
+        0.06,
+        0.0
+      ],
+      "size": [
+        2.5,
+        0.12,
+        5.1
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "side_l",
+      "type": "box",
+      "center": [
+        -1.198,
+        1.16,
+        0.0
+      ],
+      "size": [
+        0.103,
+        2.08,
+        5.1
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_l"
+    },
+    {
+      "name": "roof_l",
+      "type": "box",
+      "center": [
+        -0.625,
+        2.1575,
+        0.0
+      ],
+      "size": [
+        1.25,
+        0.085,
+        5.1
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_l"
+    },
+    {
+      "name": "end_l-1",
+      "type": "box",
+      "center": [
+        -0.625,
+        1.12,
+        -2.454
+      ],
+      "size": [
+        1.236,
+        2.0,
+        0.048
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_l"
+    },
+    {
+      "name": "end_l1",
+      "type": "box",
+      "center": [
+        -0.625,
+        1.12,
+        2.454
+      ],
+      "size": [
+        1.236,
+        2.0,
+        0.048
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_l"
+    },
+    {
+      "name": "side_r",
+      "type": "box",
+      "center": [
+        1.198,
+        1.16,
+        0.0
+      ],
+      "size": [
+        0.103,
+        2.08,
+        5.1
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_r"
+    },
+    {
+      "name": "roof_r",
+      "type": "box",
+      "center": [
+        0.625,
+        2.1575,
+        0.0
+      ],
+      "size": [
+        1.25,
+        0.085,
+        5.1
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_r"
+    },
+    {
+      "name": "end_r-1",
+      "type": "box",
+      "center": [
+        0.625,
+        1.12,
+        -2.454
+      ],
+      "size": [
+        1.236,
+        2.0,
+        0.048
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_r"
+    },
+    {
+      "name": "end_r1",
+      "type": "box",
+      "center": [
+        0.625,
+        1.12,
+        2.454
+      ],
+      "size": [
+        1.236,
+        2.0,
+        0.048
+      ],
+      "rot_x_deg": 0.0,
+      "part": "half_r"
+    }
+  ],
+  "tops": [
+    {
+      "name": "floor",
+      "x0": -1.1,
+      "x1": 1.1,
+      "z0": -2.38,
+      "z1": 2.38,
+      "y0": 0.12,
+      "y1": 0.12
+    },
+    {
+      "name": "roof_l",
+      "x0": -1.25,
+      "x1": 0.0,
+      "z0": -2.55,
+      "z1": 2.55,
+      "y0": 2.2,
+      "y1": 2.2,
+      "part": "half_l"
+    },
+    {
+      "name": "roof_r",
+      "x0": 0.0,
+      "x1": 1.25,
+      "z0": -2.55,
+      "z1": 2.55,
+      "y0": 2.2,
+      "y1": 2.2,
+      "part": "half_r"
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "half_l": {
+      "pivot": [
+        -1.25,
+        0.0,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        70
+      ],
+      "parent": null,
+      "note": "Outward from closed around the long lower edge."
+    },
+    "half_r": {
+      "pivot": [
+        1.25,
+        0.0,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        -1.0
+      ],
+      "range": [
+        0,
+        70
+      ],
+      "parent": null,
+      "note": "Outward from closed around the long lower edge."
+    }
+  },
+  "source": "art/blender/models/w2_shell_van.py"
+}

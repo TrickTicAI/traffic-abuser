@@ -1,0 +1,40 @@
+{
+  "file": "hz_container.glb",
+  "source": "art/blender/models/hz_container.py",
+  "dimensions_m_xyz": [
+    6.105,
+    2.602,
+    2.447
+  ],
+  "bytes": 707796,
+  "triangles": 8228,
+  "sha256": "de27df8c3f17c301e31732271c4c2a2776581236a545aff5a0e14e3d7f4d86a3",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.012,
+        "at_xz": [
+          -2.87,
+          -0.69
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

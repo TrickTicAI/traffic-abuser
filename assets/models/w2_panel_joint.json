@@ -1,0 +1,30 @@
+{
+  "file": "w2_panel_joint.glb",
+  "source": "art/blender/models/w2_panel_joint.py",
+  "dimensions_m_xyz": [
+    0.5,
+    30.0,
+    0.5
+  ],
+  "bytes": 53708,
+  "triangles": 684,
+  "sha256": "f98d6a907de2bf580e60d88352734f6da1ef3b779444d9464860700850aab66f",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

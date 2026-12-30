@@ -1,0 +1,12 @@
+{
+ "id": "check.01",
+ "speaker": "spectator",
+ "text": "Checkpoint.",
+ "voice": "cedar",
+ "model": "gpt-4o-mini-tts-2025-12-15",
+ "instruction": "A pirate late-night radio commentator, fifty-five to sixty-five, low to middle register with some grain: a late-night radio voice, not a stadium announcer. American English. Short declarative sentences, dry humour stated plainly, no laughter, no smile in the voice by default. It is three in the morning, you have done this for years and you like this runner; say it quietly and mean it. A short aside, quick.",
+ "generated": "2026-12-07",
+ "seconds": 0.671,
+ "provisional": true,
+ "note": "AI-generated voice (OpenAI text to speech)"
+}

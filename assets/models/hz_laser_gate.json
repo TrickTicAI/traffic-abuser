@@ -1,0 +1,30 @@
+{
+  "file": "hz_laser_gate.glb",
+  "source": "art/blender/models/hz_laser_gate.py",
+  "dimensions_m_xyz": [
+    18.442,
+    6.4,
+    2.055
+  ],
+  "bytes": 670520,
+  "triangles": 9508,
+  "sha256": "a43aabb106ff7312768b1597e41ff58c38b03b41dc5c263754db3eb93eea5003",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

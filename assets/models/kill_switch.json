@@ -1,0 +1,30 @@
+{
+  "file": "kill_switch.glb",
+  "source": "art/blender/models/kill_switch.py",
+  "dimensions_m_xyz": [
+    0.593,
+    0.511,
+    0.321
+  ],
+  "bytes": 519636,
+  "triangles": 7608,
+  "sha256": "cd0fd3b8ba7a0cbe2ef432efc3cf9b839a21bb28edfeb469c9a32526eb76ef29",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

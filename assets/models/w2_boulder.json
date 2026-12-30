@@ -1,0 +1,17 @@
+{
+  "file": "w2_boulder.glb",
+  "source": "art/blender/models/w2_boulder.py",
+  "dimensions_m_xyz": [
+    3.0,
+    2.92,
+    2.97
+  ],
+  "bytes": 49508,
+  "triangles": 480,
+  "sha256": "728c8831f3bde9a992c9085d66239f1eef0c2f3213fbaabe4e786c0365da5991",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: The level supplies the rolling and falling boulder's sphere collider."
+  }
+}

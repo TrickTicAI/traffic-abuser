@@ -1,0 +1,112 @@
+{
+  "file": "bus.glb",
+  "source": "art/blender/models/bus.py",
+  "dimensions_m_xyz": [
+    2.62,
+    3.457,
+    15.025
+  ],
+  "bytes": 726524,
+  "triangles": 10772,
+  "sha256": "704fa9f6ce9f0d021e1b596e1c14d8e702fa0086afe058169d9ca2b1d5f3466c",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.006,
+        "at_xz": [
+          -1.07,
+          -6.32
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_left",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.07,
+          -2.55
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_right",
+        "worst_m": 0.0,
+        "at_xz": [
+          0.87,
+          -2.55
+        ],
+        "ok": true
+      },
+      {
+        "top": "battery",
+        "worst_m": 0.01,
+        "at_xz": [
+          -0.67,
+          -2.55
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_after_battery",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.07,
+          -0.56
+        ],
+        "ok": true
+      },
+      {
+        "top": "ac_front",
+        "worst_m": 0.017,
+        "at_xz": [
+          0.0,
+          0.33
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_after_ac_front",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.07,
+          1.01
+        ],
+        "ok": true
+      },
+      {
+        "top": "ac_rear",
+        "worst_m": 0.017,
+        "at_xz": [
+          0.0,
+          1.92
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_after_ac_rear",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.07,
+          2.61
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

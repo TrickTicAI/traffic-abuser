@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_boom.glb",
+  "source": "art/blender/models/w1_lift_boom.py",
+  "dimensions_m_xyz": [
+    3.895,
+    1.617,
+    0.842
+  ],
+  "bytes": 139424,
+  "triangles": 2072,
+  "sha256": "b69ed3d33eef409f5abc0eb468a9fc55efa5e25634c9905d738c9cf1fdca8561",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

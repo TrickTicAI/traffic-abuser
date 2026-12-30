@@ -1,0 +1,17 @@
+{
+  "file": "hz_sweep_laser.glb",
+  "source": "art/blender/models/hz_sweep_laser.py",
+  "dimensions_m_xyz": [
+    10.534,
+    5.31,
+    1.502
+  ],
+  "bytes": 305600,
+  "triangles": 4380,
+  "sha256": "440e261eabeb7f917a70e3f74528e3fdb61bf1d90d852d14898e1ea8e9467122",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "w2_power_wire.glb",
+  "source": "art/blender/models/w2_power_wire.py",
+  "dimensions_m_xyz": [
+    2.822,
+    1.561,
+    36.0
+  ],
+  "bytes": 21428,
+  "triangles": 288,
+  "sha256": "149bbaa86579382342105318085e7485ef3f51b0ed375f6a42a654e0832c6072",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Conductor span suspended outside the right-of-way."
+  }
+}

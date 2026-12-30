@@ -1,0 +1,20 @@
+{
+  "kind": "w2_silo",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "Silos serve the loading apron off the road.",
+  "source": "art/blender/models/w2_silo.py"
+}

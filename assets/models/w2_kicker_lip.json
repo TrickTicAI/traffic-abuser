@@ -1,0 +1,17 @@
+{
+  "file": "w2_kicker_lip.glb",
+  "source": "art/blender/models/w2_kicker_lip.py",
+  "dimensions_m_xyz": [
+    3.6,
+    0.295,
+    0.39
+  ],
+  "bytes": 60532,
+  "triangles": 792,
+  "sha256": "e1c949fda4a46db1627ddd453ff516a9d4f50f971a6625120130c8c8d2bd68d6",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Steel nosing mounted on the level's collision wedge."
+  }
+}

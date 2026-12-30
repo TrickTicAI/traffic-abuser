@@ -1,0 +1,79 @@
+{
+  "kind": "w1_cross_gantry",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "Crossing signal only. Posts stand beyond the clear zone and the suspended frame is above the runner and traffic.",
+  "parts": {
+    "Beam": {
+      "pivot": [
+        0.0,
+        15.2,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        0,
+        0
+      ],
+      "parent": null,
+      "note": "Fixed truss and hangers above the signal."
+    },
+    "GantryPost_left": {
+      "pivot": [
+        -9.0,
+        0.0,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        0,
+        0
+      ],
+      "parent": null,
+      "note": "Fixed outside the crossing's clear space."
+    },
+    "GantryPost_right": {
+      "pivot": [
+        9.0,
+        0.0,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        0,
+        0
+      ],
+      "parent": null,
+      "note": "Fixed outside the crossing's clear space."
+    }
+  },
+  "source": "art/blender/models/w1_cross_gantry.py"
+}

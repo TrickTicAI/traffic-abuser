@@ -1,0 +1,9 @@
+.godot/
+build/
+.scratch/
+.local/
+__pycache__/
+# Godot extracts these beside the models on import.
+assets/models/*.glb.import
+assets/models/*.png
+assets/models/*.png.import

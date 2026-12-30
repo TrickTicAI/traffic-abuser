@@ -1,0 +1,109 @@
+{
+ "bpm": 160,
+ "key": "D minor",
+ "bars": 48,
+ "beats_per_bar": 4,
+ "sample_rate": 48000,
+ "loop_samples": 3456000,
+ "loop_seconds": 72.0,
+ "samples_per_beat": 18000,
+ "sections": [
+  {
+   "name": "A1",
+   "first_bar": 1,
+   "bars": 8,
+   "chords": [
+    "Dm",
+    "Dm",
+    "Bb",
+    "Bb",
+    "Gm",
+    "Gm",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "name": "A2",
+   "first_bar": 9,
+   "bars": 8,
+   "chords": [
+    "Dm",
+    "Dm",
+    "Bb",
+    "Bb",
+    "Gm",
+    "Gm",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "name": "B1",
+   "first_bar": 17,
+   "bars": 8,
+   "chords": [
+    "F",
+    "C",
+    "Dm",
+    "Bb",
+    "F",
+    "C",
+    "Gm",
+    "A"
+   ]
+  },
+  {
+   "name": "B2",
+   "first_bar": 25,
+   "bars": 8,
+   "chords": [
+    "F",
+    "C",
+    "Dm",
+    "Bb",
+    "F",
+    "C",
+    "Gm",
+    "A"
+   ]
+  },
+  {
+   "name": "C",
+   "first_bar": 33,
+   "bars": 8,
+   "chords": [
+    "Bb",
+    "C",
+    "Dm",
+    "Dm",
+    "Bb",
+    "C",
+    "A",
+    "A"
+   ]
+  },
+  {
+   "name": "A3",
+   "first_bar": 41,
+   "bars": 8,
+   "chords": [
+    "Dm",
+    "Dm",
+    "Bb",
+    "Bb",
+    "Gm",
+    "Gm",
+    "A",
+    "A"
+   ]
+  }
+ ],
+ "stems": {
+  "drums": "world1_drums.ogg",
+  "bass": "world1_bass.ogg",
+  "harmony": "world1_harmony.ogg",
+  "lead": "world1_lead.ogg"
+ },
+ "source": "Synthesised in code by the audio lab (traffic-abuser-audio-lab, music-src/world1.py); re-encoded at Vorbis quality 3 by tools/audio/import_lab.py"
+}

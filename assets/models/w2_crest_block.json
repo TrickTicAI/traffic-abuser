@@ -1,0 +1,40 @@
+{
+  "file": "w2_crest_block.glb",
+  "source": "art/blender/models/w2_crest_block.py",
+  "dimensions_m_xyz": [
+    11.0,
+    7.72,
+    20.0
+  ],
+  "bytes": 351904,
+  "triangles": 4836,
+  "sha256": "69ea9255f2ea23021e8a6e55d605a6d566bfd447e1aa4b6808eb8a397b11bd3b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "road",
+        "worst_m": 0.002,
+        "at_xz": [
+          4.4,
+          -17.46
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

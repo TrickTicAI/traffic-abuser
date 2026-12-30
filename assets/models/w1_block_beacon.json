@@ -1,0 +1,40 @@
+{
+  "file": "w1_block_beacon.glb",
+  "source": "art/blender/models/w1_block_beacon.py",
+  "dimensions_m_xyz": [
+    3.12,
+    1.765,
+    0.802
+  ],
+  "bytes": 93828,
+  "triangles": 1390,
+  "sha256": "39f7ae867fea87574d7c1185986f3e2fb39743cc34a1fe1f242b1b813bc176d0",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "cap",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.92,
+          0.15
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

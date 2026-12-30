@@ -1,0 +1,101 @@
+{
+  "kind": "hz_sweep_laser",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "cut",
+      "kind": "kill",
+      "center": [
+        0.0,
+        4.3,
+        0.0
+      ],
+      "size": [
+        6.92,
+        0.17,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "parts": {
+    "post_l": {
+      "pivot": [
+        -4.5,
+        0.0,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": null,
+      "parent": null,
+      "note": ""
+    },
+    "head_l": {
+      "pivot": [
+        -4.5,
+        4.3,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": null,
+      "parent": "post_l",
+      "note": ""
+    },
+    "post_r": {
+      "pivot": [
+        4.5,
+        0.0,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": null,
+      "parent": null,
+      "note": ""
+    },
+    "head_r": {
+      "pivot": [
+        4.5,
+        4.3,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": null,
+      "parent": "post_r",
+      "note": ""
+    }
+  },
+  "source": "art/blender/models/hz_sweep_laser.py"
+}

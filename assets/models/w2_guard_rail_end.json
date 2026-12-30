@@ -1,0 +1,30 @@
+{
+  "file": "w2_guard_rail_end.glb",
+  "source": "art/blender/models/w2_guard_rail_end.py",
+  "dimensions_m_xyz": [
+    0.829,
+    1.0,
+    4.0
+  ],
+  "bytes": 55508,
+  "triangles": 676,
+  "sha256": "2acc2d54ce7360f13a9518c87efd1542da0d1e446f9c577fa684bd631eae0a80",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

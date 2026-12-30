@@ -1,0 +1,700 @@
+{
+  "kind": "w1_lift_span",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "lower_chord",
+      "type": "box",
+      "center": [
+        -7.2,
+        -0.1,
+        0.0
+      ],
+      "size": [
+        0.6,
+        0.57,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        -6.7,
+        0.15,
+        0.0
+      ],
+      "size": [
+        0.2,
+        0.52,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "upper_chord",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.805,
+        0.0
+      ],
+      "size": [
+        0.57,
+        0.39,
+        12.0
+      ],
+      "rot_x_deg": -0.0
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.95,
+        -4.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": -66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.95,
+        -1.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": 66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.95,
+        1.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": -66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.95,
+        4.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": 66.82567707469867
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.83,
+        -3.0
+      ],
+      "size": [
+        0.22,
+        5.66,
+        0.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.83,
+        3.0
+      ],
+      "size": [
+        0.22,
+        5.66,
+        0.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.68,
+        -4.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.68,
+        -1.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.68,
+        1.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.68,
+        4.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_leg",
+      "type": "box",
+      "center": [
+        -7.2,
+        3.78,
+        -2.0
+      ],
+      "size": [
+        0.55,
+        7.56,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lower_chord",
+      "type": "box",
+      "center": [
+        7.2,
+        -0.1,
+        0.0
+      ],
+      "size": [
+        0.6,
+        0.57,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        6.7,
+        0.15,
+        0.0
+      ],
+      "size": [
+        0.2,
+        0.52,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "upper_chord",
+      "type": "box",
+      "center": [
+        7.2,
+        5.805,
+        0.0
+      ],
+      "size": [
+        0.57,
+        0.39,
+        12.0
+      ],
+      "rot_x_deg": -0.0
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.95,
+        -4.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": -66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.95,
+        -1.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": 66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.95,
+        1.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": -66.82567707469867
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.95,
+        4.5
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.2003
+      ],
+      "rot_x_deg": 66.82567707469867
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        2.83,
+        -3.0
+      ],
+      "size": [
+        0.22,
+        5.66,
+        0.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        2.83,
+        3.0
+      ],
+      "size": [
+        0.22,
+        5.66,
+        0.23
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.68,
+        -4.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.68,
+        -1.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.68,
+        1.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.68,
+        4.5
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_leg",
+      "type": "box",
+      "center": [
+        7.2,
+        3.78,
+        -2.0
+      ],
+      "size": [
+        0.55,
+        7.56,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_joint",
+      "type": "box",
+      "center": [
+        -7.2,
+        7.67,
+        -2.0
+      ],
+      "size": [
+        0.5,
+        0.86,
+        0.55
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_joint",
+      "type": "box",
+      "center": [
+        7.2,
+        7.67,
+        -2.0
+      ],
+      "size": [
+        0.5,
+        0.86,
+        0.55
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_flange",
+      "type": "box",
+      "center": [
+        0.0,
+        7.67,
+        -2.0
+      ],
+      "size": [
+        14.94,
+        0.32,
+        0.54
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_flange",
+      "type": "box",
+      "center": [
+        0.0,
+        8.82,
+        -2.0
+      ],
+      "size": [
+        14.94,
+        0.32,
+        0.54
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          -7.1482,
+          8.8755
+        ],
+        [
+          -5.3482,
+          7.7855
+        ],
+        [
+          -5.4518,
+          7.6145
+        ],
+        [
+          -7.2518,
+          8.7045
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          -5.4518,
+          7.7855
+        ],
+        [
+          -3.6518,
+          8.8755
+        ],
+        [
+          -3.5482,
+          8.7045
+        ],
+        [
+          -5.3482,
+          7.6145
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          -3.5482,
+          8.8755
+        ],
+        [
+          -1.7482,
+          7.7855
+        ],
+        [
+          -1.8518,
+          7.6145
+        ],
+        [
+          -3.6518,
+          8.7045
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          -1.8518,
+          7.7855
+        ],
+        [
+          -0.0518,
+          8.8755
+        ],
+        [
+          0.0518,
+          8.7045
+        ],
+        [
+          -1.7482,
+          7.6145
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          0.0518,
+          8.8755
+        ],
+        [
+          1.8518,
+          7.7855
+        ],
+        [
+          1.7482,
+          7.6145
+        ],
+        [
+          -0.0518,
+          8.7045
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          1.7482,
+          7.7855
+        ],
+        [
+          3.5482,
+          8.8755
+        ],
+        [
+          3.6518,
+          8.7045
+        ],
+        [
+          1.8518,
+          7.6145
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          3.6518,
+          8.8755
+        ],
+        [
+          5.4518,
+          7.7855
+        ],
+        [
+          5.3482,
+          7.6145
+        ],
+        [
+          3.5482,
+          8.7045
+        ]
+      ]
+    },
+    {
+      "name": "portal_lacing",
+      "type": "prism",
+      "axis": "z",
+      "center": -2,
+      "depth": 0.24,
+      "outline": [
+        [
+          5.3482,
+          7.7855
+        ],
+        [
+          7.1482,
+          8.8755
+        ],
+        [
+          7.2518,
+          8.7045
+        ],
+        [
+          5.4518,
+          7.6145
+        ]
+      ]
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_lift_span.py"
+}

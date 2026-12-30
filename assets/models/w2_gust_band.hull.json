@@ -1,0 +1,36 @@
+{
+  "kind": "w2_gust_band",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "gust",
+      "kind": "trigger",
+      "center": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "size": [
+        24.0,
+        12.0,
+        30.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "no_collision": "Suspended sand in the crosswind. The level drives the trigger.",
+  "source": "art/blender/models/w2_gust_band.py"
+}

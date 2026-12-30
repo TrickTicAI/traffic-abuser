@@ -1,0 +1,179 @@
+{
+  "kind": "w1_lift_boom_broken",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "anchor_foot",
+      "type": "box",
+      "center": [
+        -1.7,
+        0.08,
+        -0.18
+      ],
+      "size": [
+        0.68,
+        0.16,
+        0.83
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "motor_pedestal",
+      "type": "prism",
+      "axis": "z",
+      "center": -0.3,
+      "depth": 0.51,
+      "outline": [
+        [
+          -1.96,
+          0.16
+        ],
+        [
+          -1.44,
+          0.16
+        ],
+        [
+          -1.5,
+          1.33
+        ],
+        [
+          -1.59,
+          1.42
+        ],
+        [
+          -1.88,
+          1.42
+        ]
+      ]
+    },
+    {
+      "name": "flash_housing",
+      "type": "box",
+      "center": [
+        -1.89,
+        1.48,
+        -0.28
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "flash_housing",
+      "type": "box",
+      "center": [
+        -1.51,
+        1.48,
+        -0.28
+      ],
+      "size": [
+        0.26,
+        0.26,
+        0.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "blade_stub",
+      "type": "box",
+      "center": [
+        -1.435,
+        1.15,
+        0.0
+      ],
+      "size": [
+        0.53,
+        0.3,
+        0.18
+      ],
+      "rot_x_deg": 0.0,
+      "part": "boom"
+    },
+    {
+      "name": "pivot_hub",
+      "type": "box",
+      "center": [
+        -1.7,
+        1.15,
+        0.1
+      ],
+      "size": [
+        0.38,
+        0.38,
+        0.2
+      ],
+      "rot_x_deg": 0.0,
+      "part": "boom"
+    },
+    {
+      "name": "balance_crank",
+      "type": "box",
+      "center": [
+        -1.88,
+        1.15,
+        -0.14
+      ],
+      "size": [
+        0.45,
+        0.14,
+        0.22
+      ],
+      "rot_x_deg": 0.0,
+      "part": "boom"
+    },
+    {
+      "name": "cast_weight",
+      "type": "box",
+      "center": [
+        -2.02,
+        1.15,
+        -0.29
+      ],
+      "size": [
+        0.35,
+        0.43,
+        0.35
+      ],
+      "rot_x_deg": 0.0,
+      "part": "boom"
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "boom": {
+      "pivot": [
+        -1.7,
+        1.15,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        85
+      ],
+      "parent": null,
+      "note": "Breakaway gate. The arm rises toward +y. Its down stop is zero degrees."
+    }
+  },
+  "source": "art/blender/models/w1_lift_boom_broken.py"
+}

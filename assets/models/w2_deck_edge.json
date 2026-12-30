@@ -1,0 +1,30 @@
+{
+  "file": "w2_deck_edge.glb",
+  "source": "art/blender/models/w2_deck_edge.py",
+  "dimensions_m_xyz": [
+    1.07,
+    2.8,
+    12.0
+  ],
+  "bytes": 117572,
+  "triangles": 1498,
+  "sha256": "ae5949ae6496f9d5c695469381154f60c8890c33bcd01bf8fd9d04efd8bfd5f9",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

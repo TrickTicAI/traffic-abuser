@@ -1,0 +1,56 @@
+{
+  "file": "carrier.glb",
+  "source": "art/blender/models/carrier.py",
+  "dimensions_m_xyz": [
+    2.8,
+    4.32,
+    18.229
+  ],
+  "bytes": 753896,
+  "triangles": 11898,
+  "sha256": "36679466f99250bd515235b01fe68280b1d51bfcf28fde53b8dda2c34de800f2",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "closures": {
+      "over_cab_gap": 18,
+      "between_decks_sides": 610,
+      "lower_sides": 180,
+      "bottoms": 1050,
+      "under_ramp_sides": 196
+    },
+    "tops": [
+      {
+        "top": "upper_deck",
+        "worst_m": 0.019,
+        "at_xz": [
+          -0.51,
+          -8.9
+        ],
+        "ok": true
+      },
+      {
+        "top": "ramp",
+        "worst_m": 0.019,
+        "at_xz": [
+          0.51,
+          8.95
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

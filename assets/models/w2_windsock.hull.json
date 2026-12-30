@@ -1,0 +1,86 @@
+{
+  "kind": "w2_windsock",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "footing",
+      "type": "box",
+      "center": [
+        0.0,
+        0.115,
+        0.0
+      ],
+      "size": [
+        0.67,
+        0.23,
+        0.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "mounting_flange",
+      "type": "box",
+      "center": [
+        0.0,
+        0.265,
+        0.0
+      ],
+      "size": [
+        0.43,
+        0.07,
+        0.42
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "mast",
+      "type": "box",
+      "center": [
+        0.0,
+        3.135,
+        0.0
+      ],
+      "size": [
+        0.14,
+        5.73,
+        0.14
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "sock": {
+      "pivot": [
+        0.0,
+        6.0,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        0,
+        360
+      ],
+      "parent": null,
+      "note": "Yaw to point the tail downwind."
+    }
+  },
+  "source": "art/blender/models/w2_windsock.py"
+}

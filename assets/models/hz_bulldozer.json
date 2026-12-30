@@ -1,0 +1,17 @@
+{
+  "file": "hz_bulldozer.glb",
+  "source": "art/blender/models/hz_bulldozer.py",
+  "dimensions_m_xyz": [
+    3.55,
+    3.736,
+    6.034
+  ],
+  "bytes": 697828,
+  "triangles": 9948,
+  "sha256": "044cfab0aa36affd02b44bf4daef1b8eb77005637bb488c7726ba6a52cd2b62d",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

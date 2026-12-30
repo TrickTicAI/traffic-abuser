@@ -1,0 +1,110 @@
+{
+  "kind": "w1_guard_hoop",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "anchor_0",
+      "type": "box",
+      "center": [
+        -0.715,
+        0.0285,
+        0.0
+      ],
+      "size": [
+        0.17,
+        0.057,
+        0.21
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "upright_0",
+      "type": "box",
+      "center": [
+        -0.755,
+        0.46,
+        0.0
+      ],
+      "size": [
+        0.085,
+        0.86,
+        0.085
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "anchor_1",
+      "type": "box",
+      "center": [
+        0.715,
+        0.0285,
+        0.0
+      ],
+      "size": [
+        0.17,
+        0.057,
+        0.21
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "upright_1",
+      "type": "box",
+      "center": [
+        0.755,
+        0.46,
+        0.0
+      ],
+      "size": [
+        0.085,
+        0.86,
+        0.085
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "crown",
+      "type": "box",
+      "center": [
+        0.0,
+        0.946,
+        0.0
+      ],
+      "size": [
+        1.42,
+        0.09,
+        0.09
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "mid",
+      "type": "box",
+      "center": [
+        0.0,
+        0.46,
+        0.0
+      ],
+      "size": [
+        1.51,
+        0.09,
+        0.09
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_guard_hoop.py"
+}

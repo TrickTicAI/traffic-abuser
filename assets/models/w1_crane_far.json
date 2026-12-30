@@ -1,0 +1,17 @@
+{
+  "file": "w1_crane_far.glb",
+  "source": "art/blender/models/w1_crane_far.py",
+  "dimensions_m_xyz": [
+    95.9,
+    73.673,
+    23.8
+  ],
+  "bytes": 68420,
+  "triangles": 984,
+  "sha256": "0d00e779afa5d41555ea3108c5cc336d9e5c83bbc695ef76ef682269886bf0cc",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Placed on the distant quay beyond every route and landing."
+  }
+}

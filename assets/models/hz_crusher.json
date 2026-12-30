@@ -1,0 +1,40 @@
+{
+  "file": "hz_crusher.glb",
+  "source": "art/blender/models/hz_crusher.py",
+  "dimensions_m_xyz": [
+    7.34,
+    8.0,
+    3.928
+  ],
+  "bytes": 667460,
+  "triangles": 9730,
+  "sha256": "bd93aae96602cb8e273ea76722ea93b34fb72516226630a04aa74ba8b5af4276",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "crosshead",
+        "worst_m": 0.015,
+        "at_xz": [
+          -1.71,
+          -0.86
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w1_cone_taper.glb",
+  "source": "art/blender/models/w1_cone_taper.py",
+  "dimensions_m_xyz": [
+    4.1,
+    0.9,
+    24.5
+  ],
+  "bytes": 53932,
+  "triangles": 1064,
+  "sha256": "ed626b58963216bf9f3e0622362b306887dacc068a73855afa1afe135c59d53d",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

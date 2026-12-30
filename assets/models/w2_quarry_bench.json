@@ -1,0 +1,17 @@
+{
+  "file": "w2_quarry_bench.glb",
+  "source": "art/blender/models/w2_quarry_bench.py",
+  "dimensions_m_xyz": [
+    120.0,
+    40.0,
+    51.598
+  ],
+  "bytes": 288620,
+  "triangles": 4384,
+  "sha256": "742d4ca1da89e863c01f03e1d4e7188f30f18b4d0cfe1a3f91ee5a23b3dec288",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Four distant quarry cuts beside the convoy; the road has its own collision."
+  }
+}

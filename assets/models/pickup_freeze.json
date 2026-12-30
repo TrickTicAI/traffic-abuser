@@ -1,0 +1,17 @@
+{
+  "file": "pickup_freeze.glb",
+  "source": "art/blender/models/pickup_freeze.py",
+  "dimensions_m_xyz": [
+    0.775,
+    1.184,
+    0.568
+  ],
+  "bytes": 182976,
+  "triangles": 2458,
+  "sha256": "fb269ac61e3ab46b387ef6bd892f076f23b0dada0fc35f61a88c8d694461db0a",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

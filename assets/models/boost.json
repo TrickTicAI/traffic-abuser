@@ -1,0 +1,49 @@
+{
+  "file": "boost.glb",
+  "source": "art/blender/models/boost.py",
+  "dimensions_m_xyz": [
+    2.78,
+    3.418,
+    9.063
+  ],
+  "bytes": 715132,
+  "triangles": 11072,
+  "sha256": "87cff3e9d7cf4bf70b834abda335376dc807673d29d91a61b68b7d4e59b4b977",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.018,
+        "at_xz": [
+          -0.71,
+          -1.08
+        ],
+        "ok": true
+      },
+      {
+        "top": "boost_pad",
+        "worst_m": 0.01,
+        "at_xz": [
+          -0.64,
+          -0.89
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

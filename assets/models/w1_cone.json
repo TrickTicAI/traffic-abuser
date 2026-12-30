@@ -1,0 +1,30 @@
+{
+  "file": "w1_cone.glb",
+  "source": "art/blender/models/w1_cone.py",
+  "dimensions_m_xyz": [
+    0.5,
+    0.9,
+    0.5
+  ],
+  "bytes": 10012,
+  "triangles": 152,
+  "sha256": "d42546d73ef65b10da7c6da7665c9acbb78f516721bfa04ba3037d5f7af835b9",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

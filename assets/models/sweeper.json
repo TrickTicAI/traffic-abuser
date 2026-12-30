@@ -1,0 +1,13 @@
+{
+  "file": "sweeper.glb",
+  "source": "the first version's sweeper.py (not published)",
+  "dimensions_m_xyz": [
+    3.1,
+    3.425,
+    5.58
+  ],
+  "bytes": 287944,
+  "triangles": 4432,
+  "sha256": "2a590b46a74ac273819c9217f07b771812167c3bd7ca923aa96227731e16240c",
+  "date": "2026-11-25"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "w1_joint_edge.glb",
+  "source": "art/blender/models/w1_joint_edge.py",
+  "dimensions_m_xyz": [
+    1.2,
+    0.018,
+    0.5
+  ],
+  "bytes": 8268,
+  "triangles": 88,
+  "sha256": "564fc73200467207e8cfc4c59551820b788a892da416d8ca7639c256493add57",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Flush expansion hardware; the level's road owns the surface."
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "pickup_magnet.glb",
+  "source": "art/blender/models/pickup_magnet.py",
+  "dimensions_m_xyz": [
+    0.874,
+    1.136,
+    0.72
+  ],
+  "bytes": 159440,
+  "triangles": 2476,
+  "sha256": "2ac8eb1311dfb4887d02b4bde07e28c304f20e5c9e5c0961ac3c182dd1a5a8c0",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

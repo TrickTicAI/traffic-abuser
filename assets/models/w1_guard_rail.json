@@ -1,0 +1,30 @@
+{
+  "file": "w1_guard_rail.glb",
+  "source": "art/blender/models/w1_guard_rail.py",
+  "dimensions_m_xyz": [
+    0.36,
+    0.8,
+    12.0
+  ],
+  "bytes": 80156,
+  "triangles": 1132,
+  "sha256": "2143c6d5f8c987bfba85dc067280d18942d22e7dd2737ced4bc3a74c3f1a2b92",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

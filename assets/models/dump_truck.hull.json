@@ -1,0 +1,16 @@
+{
+  "kind": "dump_truck",
+  "mass_kg": 13500,
+  "center_of_mass": [0.0, 1.0, 0.3],
+  "wheels": {"half_track": 1.05, "front_z": -3.4, "rear_z": 3.3},
+  "shapes": [
+    {"name": "cab", "type": "box", "center": [0.0, 1.75, -3.0], "size": [2.4, 2.7, 3.0], "rot_x_deg": 0.0},
+    {"name": "chassis", "type": "box", "center": [0.0, 0.925, 1.5], "size": [2.2, 1.05, 6.0], "rot_x_deg": 0.0}
+  ],
+  "tops": [
+    {"name": "cab", "x0": -1.15, "x1": 1.15, "z0": -4.5, "z1": -1.5, "y0": 3.1, "y1": 3.1},
+    {"name": "bed", "moving": true, "x0": -1.2, "x1": 1.2, "z0": -1.5, "z1": 4.5, "y0": 1.7, "y1": 1.7}
+  ],
+  "cargo": [],
+  "source": "built by the game (src/level/level_dump.gd) from the World 2 pieces contract (design notes): cab roof 3.0 m long at 3.1 m, bed floor 6.0 x 2.4 m at 1.7 m hinged at its rear. The bed is not a shape here: it moves, and the game builds it as its own body (DumpBed). Replace with the art card's hull when dump.glb has a node `bed`."
+}

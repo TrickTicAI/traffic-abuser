@@ -1,0 +1,35 @@
+{
+  "kind": "w2_rock_step",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "terrace_drop",
+      "type": "box",
+      "center": [
+        0.6,
+        -4.4,
+        0.0
+      ],
+      "size": [
+        1.2,
+        8.2,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w2_rock_step.py"
+}

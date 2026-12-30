@@ -1,0 +1,17 @@
+Traffic Abuser
+Copyright 2026 The Traffic Abuser Authors
+
+The code is licensed under the Apache License, Version 2.0 (see LICENSE).
+The art, sound and story are licensed under Creative Commons
+Attribution-NonCommercial 4.0 International (see LICENSE-ASSETS).
+
+The menus use the Anton typeface, Copyright 2020 The Anton Project Authors
+(https://github.com/googlefonts/AntonFont), under the SIL Open Font License,
+Version 1.1 (see assets/ui/fonts/Anton-OFL.txt).
+
+The game runs on Godot Engine (https://godotengine.org), under the MIT license.
+Its licence and those of its third-party parts ship in every download as
+LICENSES.txt.
+
+The narrator's voice, the loading and menu pictures and the reference pictures
+behind the models are AI-generated.

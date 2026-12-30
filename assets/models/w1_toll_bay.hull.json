@@ -1,0 +1,75 @@
+{
+  "kind": "w1_toll_bay",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        0.0,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        0.0,
+        4.4,
+        5.89
+      ],
+      "size": [
+        3.6,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "slab",
+      "type": "box",
+      "center": [
+        0.0,
+        4.7,
+        0.0
+      ],
+      "size": [
+        3.6,
+        0.4,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "roof",
+      "x0": -1.8,
+      "x1": 1.8,
+      "z0": -6,
+      "z1": 6,
+      "y0": 4.9,
+      "y1": 4.9
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_toll_bay.py"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_gore.glb",
+  "source": "art/blender/models/w1_mark_gore.py",
+  "dimensions_m_xyz": [
+    3.6,
+    0.0,
+    24.0
+  ],
+  "bytes": 6704,
+  "triangles": 123,
+  "sha256": "945193f7649dcbc972590dff88e0517bb14553d5898a2fde502417459517a0b3",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

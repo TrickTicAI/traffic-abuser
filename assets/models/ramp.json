@@ -1,0 +1,49 @@
+{
+  "file": "ramp.glb",
+  "source": "art/blender/models/ramp.py",
+  "dimensions_m_xyz": [
+    2.78,
+    4.187,
+    13.092
+  ],
+  "bytes": 710104,
+  "triangles": 10952,
+  "sha256": "e15460015b5a76b6d1fb996360ba2b91fc233cf614a0de195a5ee69786e22cc8",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "deck",
+        "worst_m": 0.014,
+        "at_xz": [
+          -1.08,
+          -1.56
+        ],
+        "ok": true
+      },
+      {
+        "top": "kicker",
+        "worst_m": 0.022,
+        "at_xz": [
+          -1.08,
+          -3.88
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

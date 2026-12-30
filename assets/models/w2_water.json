@@ -1,0 +1,17 @@
+{
+  "file": "w2_water.glb",
+  "source": "art/blender/models/w2_water.py",
+  "dimensions_m_xyz": [
+    400.0,
+    0.0,
+    400.0
+  ],
+  "bytes": 30508,
+  "triangles": 640,
+  "sha256": "879f7dbde79cd0304a404eb31c392a4cd7ce8ed9640b3d199b9650ac09f1fcd5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Unreachable reservoir below the crest road."
+  }
+}

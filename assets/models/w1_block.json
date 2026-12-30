@@ -1,0 +1,40 @@
+{
+  "file": "w1_block.glb",
+  "source": "art/blender/models/w1_block.py",
+  "dimensions_m_xyz": [
+    3.0,
+    1.2,
+    0.802
+  ],
+  "bytes": 75584,
+  "triangles": 1014,
+  "sha256": "3d3f6d9e062b3f7ab960d224525afbc71e30e16b3a08d6af41b0f85349d93da6",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "cap",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.94,
+          -0.15
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

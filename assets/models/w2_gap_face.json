@@ -1,0 +1,17 @@
+{
+  "file": "w2_gap_face.glb",
+  "source": "art/blender/models/w2_gap_face.py",
+  "dimensions_m_xyz": [
+    3.6,
+    2.688,
+    1.651
+  ],
+  "bytes": 73348,
+  "triangles": 1000,
+  "sha256": "84e55a220b65405f597ae0ffc4b6dd05e1963fb881c9e26933905a96000d5feb",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Sheared concrete and exposed reinforcement are below the lip inside the road gap."
+  }
+}

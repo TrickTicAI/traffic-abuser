@@ -1,0 +1,59 @@
+; Engine configuration file. Edit as text; Godot rewrites it if saved from the editor.
+config_version=5
+
+[application]
+
+config/name="Traffic Abuser"
+config/description="Traffic Abuser: run and jump across the roofs of driverless freight traffic. Touch the road and the attempt ends."
+config/version="0.1.0"
+run/main_scene="res://src/ui/boot.tscn"
+config/features=PackedStringArray("4.7", "Forward Plus")
+config/icon="res://assets/ui/face/icon.png"
+config/windows_native_icon="res://assets/ui/face/icon.ico"
+boot_splash/image="res://assets/ui/face/splash.png"
+boot_splash/bg_color=Color(0.02, 0.02, 0.06, 1)
+boot_splash/stretch_mode=4
+
+[display]
+
+window/size/viewport_width=1280
+window/size/viewport_height=720
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+
+[layer_names]
+
+3d_physics/layer_1="player"
+3d_physics/layer_2="vehicles"
+3d_physics/layer_3="wrecks_and_cargo"
+3d_physics/layer_4="static_safe"
+3d_physics/layer_5="deadly"
+3d_physics/layer_6="hazards"
+3d_physics/layer_7="triggers"
+3d_physics/layer_8="pickups"
+3d_physics/layer_9="scenery"
+3d_physics/layer_10="runner_only"
+
+[threading]
+
+worker_pool/max_threads=8
+
+[physics]
+
+3d/physics_engine="Jolt Physics"
+jolt_physics_3d/simulation/speculative_contact_distance=0.8
+3d/default_gravity=9.8
+common/physics_ticks_per_second=120
+common/max_physics_steps_per_frame=8
+common/physics_interpolation=true
+common/physics_jitter_fix=0.0
+
+[rendering]
+
+; Drawing the port twice costs more than the fragments it saves on WebGL.
+driver/depth_prepass/enable.web=false
+renderer/rendering_method="forward_plus"
+renderer/rendering_method.mobile="gl_compatibility"
+renderer/rendering_method.web="gl_compatibility"
+anti_aliasing/quality/msaa_3d=1

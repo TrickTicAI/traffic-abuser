@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_hinge.glb",
+  "source": "art/blender/models/w1_lift_hinge.py",
+  "dimensions_m_xyz": [
+    2.865,
+    23.0,
+    4.1
+  ],
+  "bytes": 145884,
+  "triangles": 2396,
+  "sha256": "7d58153a0f093f73b957ab697c4b595b7afffc69ea8b10c49a8b33ee19698713",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

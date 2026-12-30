@@ -1,0 +1,36 @@
+{
+  "kind": "w2_boulder",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "impact",
+      "kind": "kill",
+      "center": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "size": [
+        3.0,
+        3.0,
+        3.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "no_collision": "The level supplies the rolling and falling boulder's sphere collider.",
+  "source": "art/blender/models/w2_boulder.py"
+}

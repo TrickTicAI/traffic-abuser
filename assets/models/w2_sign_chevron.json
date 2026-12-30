@@ -1,0 +1,30 @@
+{
+  "file": "w2_sign_chevron.glb",
+  "source": "art/blender/models/w2_sign_chevron.py",
+  "dimensions_m_xyz": [
+    2.285,
+    2.6,
+    1.034
+  ],
+  "bytes": 68380,
+  "triangles": 920,
+  "sha256": "7d16148e937604f2eaeb59ca5c9faa51d7c124c09157046f33d0579d84c4778a",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w1_retaining_wall.glb",
+  "source": "art/blender/models/w1_retaining_wall.py",
+  "dimensions_m_xyz": [
+    0.5,
+    8.2,
+    12.0
+  ],
+  "bytes": 68308,
+  "triangles": 916,
+  "sha256": "4c075c4c1594766d39d286c43fc4a0a4161c20cd9868e4dcfb6686c40fb705aa",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

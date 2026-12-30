@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_merge_left.glb",
+  "source": "art/blender/models/w1_mark_merge_left.py",
+  "dimensions_m_xyz": [
+    3.03,
+    0.0,
+    7.0
+  ],
+  "bytes": 4540,
+  "triangles": 54,
+  "sha256": "4d43f4e4fb8fbd9af9597da7c41ef2a0cc844e2cce2fc7094ed4e84c89e438b5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "kind": "sweeper",
+  "mass_kg": 4000,
+  "center_of_mass": [0, 0.8, 0.1],
+  "wheels": {"half_track": 1.05, "front_z": -1.6, "rear_z": 1.7},
+  "shapes": [
+    {"name": "body", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.3, "outline": [[2.53, 0.3], [-2.53, 0.3], [-2.53, 1.1], [-2.22, 2.02], [-2.0, 2.2], [2.53, 2.2]]},
+    {"name": "beacon", "type": "box", "center": [0.0, 2.41, -1.3], "size": [0.3, 0.42, 0.3]},
+    {"name": "arrow_board", "type": "box", "center": [0.0, 2.95, 2.415], "size": [1.9, 0.95, 0.15]}
+  ],
+  "tops": [
+    {"name": "roof", "x0": -1.05, "x1": 1.05, "z0": -1.15, "z1": 2.34, "y0": 2.2, "y1": 2.2},
+    {"name": "roof_front_left", "x0": -1.05, "x1": -0.15, "z0": -1.84, "z1": -1.15, "y0": 2.2, "y1": 2.2},
+    {"name": "roof_front_right", "x0": 0.15, "x1": 1.05, "z0": -1.84, "z1": -1.15, "y0": 2.2, "y1": 2.2}
+  ],
+  "cargo": [],
+  "axles": [
+    {"group": "front", "z": -1.6, "half_track": 1.05, "radius": 0.45, "width": 0.32},
+    {"group": "rear", "z": 1.7, "half_track": 1.05, "radius": 0.45, "width": 0.32}
+  ],
+  "road_parts": [
+    {"name": "brushes", "min": [0.44, 0.0, -3.01], "max": [1.56, 0.3, -1.89], "mirror_x": true, "reason": "Bristle brushes sweeping the road under the front corners (0.01 to 0.27 m): like the wheels they sit below the 0.30 m hull bottom the vehicle rides on."}
+  ],
+  "looks_only": [
+    {"name": "sensor_bar", "min": [-1.1, 2.15, -1.95], "max": [1.1, 2.36, -1.45], "reason": "Sensor housing, cyan bar and roof blinkers on the cab roof: 0.14 m proud, too small to stand on or snag."},
+    {"name": "brush_hubs", "min": [0.75, 0.25, -2.7], "max": [1.25, 0.41, -2.2], "mirror_x": true, "reason": "Brush hubs 0.16 m ahead of the bumper, just above the hull bottom: 0.14 m discs."},
+    {"name": "board_posts", "min": [0.64, 2.2, 2.24], "max": [0.76, 2.48, 2.36], "mirror_x": true, "reason": "The two 0.1 m posts carrying the arrow board above the roof; the board itself has collision."}
+  ],
+  "closures": [
+    {"name": "bottoms", "min": [-2, 0.25, -3], "max": [2, 0.35, 3], "facing": "down", "reason": "Hull bottoms are closed at 0.30 m so nothing gets under the body between the wheels; the model is open underneath (chassis rails, axles)."},
+    {"name": "lower_sides", "min": [1.1, 0.25, -0.95], "max": [1.2, 0.45, 1.0], "mirror_x": true, "facing": "side", "reason": "Between the wheels the hopper body ends at 0.6 m; the side is closed down to the hull bottom."}
+  ]
+}

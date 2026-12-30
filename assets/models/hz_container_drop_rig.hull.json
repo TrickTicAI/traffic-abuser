@@ -1,0 +1,88 @@
+{
+  "kind": "hz_container_drop_rig",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "release_warning",
+      "kind": "warn",
+      "center": [
+        0.0,
+        0.15,
+        0.0
+      ],
+      "size": [
+        6.1,
+        0.3,
+        2.44
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "parts": {
+    "trolley": {
+      "pivot": [
+        0.0,
+        8.18,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        -3,
+        3
+      ],
+      "parent": null,
+      "note": ""
+    },
+    "falls": {
+      "pivot": [
+        0.0,
+        7.87,
+        0.0
+      ],
+      "motion": "scale",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": null,
+      "parent": "trolley",
+      "note": "Stretch Y from the fixed winch."
+    },
+    "spreader": {
+      "pivot": [
+        0.0,
+        6.18,
+        0.0
+      ],
+      "motion": "translate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": null,
+      "parent": "trolley",
+      "note": ""
+    }
+  },
+  "source": "art/blender/models/hz_container_drop_rig.py"
+}

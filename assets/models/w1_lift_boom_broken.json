@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_boom_broken.glb",
+  "source": "art/blender/models/w1_lift_boom_broken.py",
+  "dimensions_m_xyz": [
+    1.095,
+    1.617,
+    0.842
+  ],
+  "bytes": 108180,
+  "triangles": 1444,
+  "sha256": "25d16babb4298ea7d9fe50ad3f727caad9353b998186411c35abdb3c243c103d",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

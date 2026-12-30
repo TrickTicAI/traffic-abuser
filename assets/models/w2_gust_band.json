@@ -1,0 +1,17 @@
+{
+  "file": "w2_gust_band.glb",
+  "source": "art/blender/models/w2_gust_band.py",
+  "dimensions_m_xyz": [
+    24.0,
+    8.0,
+    30.0
+  ],
+  "bytes": 58644,
+  "triangles": 1392,
+  "sha256": "3b48e3c4a134fa43459809a08463b8b59576572dbfb2476854ef0d03dbf6471d",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Suspended sand in the crosswind. The level drives the trigger."
+  }
+}

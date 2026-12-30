@@ -1,0 +1,17 @@
+{
+  "file": "w1_joint.glb",
+  "source": "art/blender/models/w1_joint.py",
+  "dimensions_m_xyz": [
+    3.6,
+    0.018,
+    0.5
+  ],
+  "bytes": 16948,
+  "triangles": 252,
+  "sha256": "abe1f8d34b402dd440fe27343607f72762c17ff457aab0234065fe039685e228",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Flush expansion hardware; the level's road owns the surface."
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w1_toll_boom.glb",
+  "source": "art/blender/models/w1_toll_boom.py",
+  "dimensions_m_xyz": [
+    3.416,
+    1.17,
+    0.7
+  ],
+  "bytes": 65120,
+  "triangles": 804,
+  "sha256": "c80fd165016d4d9cf99d043fcb77f1687c085cabf2b9530ad0e691b189e9157f",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

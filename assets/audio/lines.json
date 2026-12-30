@@ -1,0 +1,3584 @@
+{
+ "about": "Narrator lines parsed from the design notes by tools/audio/parse_lines.py; do not edit by hand.",
+ "categories": {
+  "card": 0,
+  "story": 0,
+  "dispatch_event": 1,
+  "mid": 2,
+  "finish": 3,
+  "results": 3,
+  "intro": 4,
+  "death": 5,
+  "reaction": 6,
+  "restart": 7
+ },
+ "counts": {
+  "card": 17,
+  "death": 114,
+  "dispatch_event": 11,
+  "finish": 80,
+  "intro": 120,
+  "mid": 2,
+  "reaction": 38,
+  "restart": 16,
+  "results": 25,
+  "story": 15
+ },
+ "lines": {
+  "card.open": {
+   "speaker": "spectator",
+   "text": "Good evening, Longshore. This is the Overnight, the only show the port never licensed. Below me, eleven thousand trucks and not one driver. One system runs them all. We call it Dispatch. The rule down there is simple. Roofs are fine. The road is death. Tonight a new runner is carrying something Dispatch would very much like back. Runner number twelve. Clock in.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.open",
+   "section": "Broadcast cards"
+  },
+  "card.w1.open": {
+   "speaker": "spectator",
+   "text": "First leg. The port freeway, on the night shift. Eight lanes, all of them moving, none of them for you. Start simple. Hop a roof, then another. The fast lanes are on the left. Watch for an amber light. Down here everything gives a warning before it moves. Nobody has ever worked out why. Be glad of it. Eight runs to the last exit. Off you go.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w1.open",
+   "section": "Broadcast cards"
+  },
+  "card.w1.close": {
+   "speaker": "spectator",
+   "text": "That's the first leg, and I have to tell you something. In eleven years of this show the traffic has never once moved for a runner. To Dispatch we are flies on the glass. Tonight it closed an exit. For you, Twelve. Except I don't think it noticed you. I think it noticed what's in your pocket. So. Out of the port and into the desert. It knows we're coming.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w1.close",
+   "section": "Broadcast cards"
+  },
+  "card.w2.open": {
+   "speaker": "spectator",
+   "text": "Second leg. The canyon road at sunrise. Out here the freight has room to run, and so do you. A dump truck is a ramp if you're brave. The bridges are more of a suggestion. And Dispatch has started throwing rocks. It puts a shadow on the roof first, every time. Polite, for a machine that wants you off its road. The light's coming up. Roll.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w2.open",
+   "section": "Broadcast cards"
+  },
+  "card.w2.close": {
+   "speaker": "spectator",
+   "text": "Stop. Go back. That box on the dam, the one that split open. Look inside. Nothing. I've watched six of them break this morning and every one was empty. Eleven thousand trucks, day and night, carrying air. The ships stopped calling here years ago. It never stopped driving. Drivers had a name for a trip with no load. A dry run. This whole city is a dry run.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w2.close",
+   "section": "Broadcast cards"
+  },
+  "card.w3.open": {
+   "speaker": "spectator",
+   "text": "Third leg. The pass. Snow on the roofs, ice under the snow, and a wind that picks its moments. The trucks don't slow down for weather. They don't slow down for anything. Slide when it's low. Jump early when it's slick. One more thing, Twelve. Last night the feed picked up a second voice. On my channel. I'm sure it's nothing. Up you go.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w3.open",
+   "section": "Broadcast cards"
+  },
+  "card.w3.close.1": {
+   "speaker": "dispatch",
+   "text": "Good evening, Night Desk.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w3.close.1",
+   "section": "Broadcast cards"
+  },
+  "card.w3.close.2": {
+   "speaker": "spectator",
+   "text": "You heard that. Night Desk. That was my chair. Eleven years ago I was the last person to work the night board at this port. Dispatch sat beside me for two years, listening to my radio. That's why it warns you. Call it before you move it. First thing I ever taught it. It kept the habit. It kept my way of talking. I wish that was all.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w3.close.2",
+   "section": "Broadcast cards"
+  },
+  "card.w4.open": {
+   "speaker": "spectator",
+   "text": "Fourth leg. The refinery. Everything in here is hot, heavy or on a timer. Red beams, you don't touch. The presses come down on a beat, so count it. The flames click before they fire. This place makes fuel for the trucks. The trucks carry the fuel back to this place. Round and round. And Twelve. No runner has got past here. I should have told you sooner.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w4.open",
+   "section": "Broadcast cards"
+  },
+  "card.w4.close": {
+   "speaker": "spectator",
+   "text": "All right. The truth, while it burns. I call you Twelve because eleven went before you. And that thing you're carrying is no kill switch. It's my shift key. On my last night they asked me to leave an order. I typed, keep the freight moving until relieved. Then I went home with the key. Nobody ever came to relieve it. That's my shift it's still working. Go and end it.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w4.close",
+   "section": "Broadcast cards"
+  },
+  "card.w5.open.1": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load. You are approaching the terminal. I am required to protect the schedule. I am required to warn you first. I will do both.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w5.open.1",
+   "section": "Broadcast cards"
+  },
+  "card.w5.open.2": {
+   "speaker": "spectator",
+   "text": "Did you hear that? It said I. It has never said I. Fifth leg, Twelve. Roads that move, drones, the lights going out. Everything it has left. And that one lit window in the middle is my old desk. Run.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w5.open.2",
+   "section": "Broadcast cards"
+  },
+  "card.w5.close.1": {
+   "speaker": "spectator",
+   "text": "That's it. That's my chair. There's still a cup on the desk. The keyhole is on the right, under the radio. Dispatch, this is Night Desk. Your relief is on site.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w5.close.1",
+   "section": "Broadcast cards"
+  },
+  "card.w5.close.2": {
+   "speaker": "dispatch",
+   "text": "Copy, Night Desk. I have been ready to hand over for four thousand nights. Relief, the board is yours. Turn the key when you are ready.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w5.close.2",
+   "section": "Broadcast cards"
+  },
+  "card.w5.close.3": {
+   "speaker": "spectator",
+   "text": "Whenever you like, Twelve.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.w5.close.3",
+   "section": "Broadcast cards"
+  },
+  "card.end.a.1": {
+   "speaker": "dispatch",
+   "text": "Relief accepted. All units, park and hold. Shift ended. Good night, Night Desk.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.end.a.1",
+   "section": "Broadcast cards"
+  },
+  "card.end.a.2": {
+   "speaker": "spectator",
+   "text": "Good night, Dispatch. Longshore, look out of your window. They've stopped. All of them. And Twelve is standing on the road. On the road. No lanes to call. Nothing to warn anybody about. First quiet morning in eleven years. This was the Overnight. The night's over. Go outside.",
+   "category": "card",
+   "priority": 0,
+   "bank": "card.end.a.2",
+   "section": "Broadcast cards"
+  },
+  "w1.l1.intro.a": {
+   "speaker": "spectator",
+   "text": "Clock in, Twelve. Roofs only. The road is death.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l1.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l1.intro.b": {
+   "speaker": "spectator",
+   "text": "First shift. Pick a roof, then pick the next one.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l1.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l1.intro.c": {
+   "speaker": "spectator",
+   "text": "We're live. Start on the vans. Vans are kind.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l1.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l1.finish.a": {
+   "speaker": "spectator",
+   "text": "Clocked in. One run on the board.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l1.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l1.finish.b": {
+   "speaker": "spectator",
+   "text": "That's how it starts. Small hops, then bigger ones.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l1.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l2.intro.a": {
+   "speaker": "spectator",
+   "text": "They're shoving us left! Catch the ramp on the right.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l2.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l2.intro.b": {
+   "speaker": "spectator",
+   "text": "Slow lane to rest, fast lane to travel.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l2.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l2.intro.c": {
+   "speaker": "spectator",
+   "text": "Every lane has its own speed. Use the difference.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l2.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l2.finish.a": {
+   "speaker": "spectator",
+   "text": "Good lane sense. You'd have made a fine driver.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l2.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l2.finish.b": {
+   "speaker": "spectator",
+   "text": "Fast lane, fast time. That's the whole trick.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l2.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l3.intro.a": {
+   "speaker": "spectator",
+   "text": "Hear the straps? When a load goes, be on another roof.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l3.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l3.intro.b": {
+   "speaker": "spectator",
+   "text": "Loose cargo ahead. Hop it. It shoves back.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l3.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l3.intro.c": {
+   "speaker": "spectator",
+   "text": "Crates all over the road. Nobody ever comes for them.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l3.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l3.finish.a": {
+   "speaker": "spectator",
+   "text": "Road closed, they said. Not to you.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l3.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l3.finish.b": {
+   "speaker": "spectator",
+   "text": "Crates everywhere and you never broke stride.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l3.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l4.intro.a": {
+   "speaker": "spectator",
+   "text": "See the road above you? Carriers go up. So do you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l4.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l4.intro.b": {
+   "speaker": "spectator",
+   "text": "Two decks. The top one is your launch.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l4.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l4.intro.c": {
+   "speaker": "spectator",
+   "text": "Height is speed you haven't spent yet. Go up.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l4.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l4.finish.a": {
+   "speaker": "spectator",
+   "text": "Top deck, long jump. That one I felt in my knees.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l4.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l4.finish.b": {
+   "speaker": "spectator",
+   "text": "That's why we love a carrier. Free altitude.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l4.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.intro.a": {
+   "speaker": "spectator",
+   "text": "First they weigh you. Then they charge you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l5.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.intro.b": {
+   "speaker": "spectator",
+   "text": "Amber light, then the arm. Duck on amber.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l5.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.intro.c": {
+   "speaker": "spectator",
+   "text": "It charges its own trucks a toll. Pays itself.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l5.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.mid.01": {
+   "speaker": "spectator",
+   "text": "Red queue's going sideways. Catch the green!",
+   "category": "mid",
+   "priority": 2,
+   "bank": "w1.l5.mid",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.finish.a": {
+   "speaker": "spectator",
+   "text": "Nothing paid at the toll. That's piracy. I approve.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l5.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l5.finish.b": {
+   "speaker": "spectator",
+   "text": "Toll's behind you. Keep the change.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l5.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l6.intro.a": {
+   "speaker": "spectator",
+   "text": "They're clearing the outside lane.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l6.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l6.intro.b": {
+   "speaker": "spectator",
+   "text": "He's missed the cones. Behind him, now.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l6.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l6.intro.c": {
+   "speaker": "spectator",
+   "text": "Two directions tonight. Headlights mean it's coming your way.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l6.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l6.finish.a": {
+   "speaker": "spectator",
+   "text": "Against the traffic and still on top of it.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l6.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l6.finish.b": {
+   "speaker": "spectator",
+   "text": "Wrong way, right result.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l6.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.intro.a": {
+   "speaker": "spectator",
+   "text": "Hear that crack? It's following the fuel line.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l7.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.intro.b": {
+   "speaker": "spectator",
+   "text": "A wrecked fuel tanker goes bang. Be somewhere else.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l7.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.intro.c": {
+   "speaker": "spectator",
+   "text": "Narrow footing tonight. Look far ahead, step straight.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l7.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.mid.01": {
+   "speaker": "spectator",
+   "text": "See the carrier across the cut? Leave before the flash.",
+   "category": "mid",
+   "priority": 2,
+   "bank": "w1.l7.mid",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.finish.a": {
+   "speaker": "spectator",
+   "text": "Still got eyebrows? Good.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l7.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l7.finish.b": {
+   "speaker": "spectator",
+   "text": "Straight down the walkway. Steadier than the trucks.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l7.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l8.intro.a": {
+   "speaker": "spectator",
+   "text": "Last exit before the desert. Something's stacking up ahead.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l8.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l8.intro.b": {
+   "speaker": "spectator",
+   "text": "A pile-up makes a ramp. An ugly one. Take it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l8.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l8.intro.c": {
+   "speaker": "spectator",
+   "text": "End of the port road. One more and we're out.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w1.l8.intro",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l8.finish.a": {
+   "speaker": "spectator",
+   "text": "It closed that exit for you. It's never done that.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l8.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w1.l8.finish.b": {
+   "speaker": "spectator",
+   "text": "Over the pile and out of the port.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w1.l8.finish",
+   "section": "Level lines / World 1: Night Shift"
+  },
+  "w2.l1.intro.a": {
+   "speaker": "spectator",
+   "text": "Morning. Canyon road, long gaps, plenty of sky.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l1.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l1.intro.b": {
+   "speaker": "spectator",
+   "text": "Ramps out here. The trucks fly. So do you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l1.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l1.intro.c": {
+   "speaker": "spectator",
+   "text": "Sun's behind you. Your shadow lands first. Follow it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l1.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l1.finish.a": {
+   "speaker": "spectator",
+   "text": "Dusted off. The desert suits you.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l1.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l1.finish.b": {
+   "speaker": "spectator",
+   "text": "First canyon run done. Shake the sand out.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l1.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l2.intro.a": {
+   "speaker": "spectator",
+   "text": "Dump trucks. The bed tilts up. That's your launch.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l2.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l2.intro.b": {
+   "speaker": "spectator",
+   "text": "Run up the tipper and leave from the top edge.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l2.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l2.intro.c": {
+   "speaker": "spectator",
+   "text": "A tilted bed is a ramp somebody else paid for.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l2.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l2.finish.a": {
+   "speaker": "spectator",
+   "text": "Launched off a dump truck. Put that on the poster.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l2.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l2.finish.b": {
+   "speaker": "spectator",
+   "text": "Tipped, launched, landed. In the right order.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l2.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l3.intro.a": {
+   "speaker": "spectator",
+   "text": "Rocks off the canyon wall. Shadow first, then the rock.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l3.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l3.intro.b": {
+   "speaker": "spectator",
+   "text": "See a shadow on your roof? Find a different roof.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l3.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l3.intro.c": {
+   "speaker": "spectator",
+   "text": "It's dropping boulders now. With notice. Always with notice.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l3.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l3.finish.a": {
+   "speaker": "spectator",
+   "text": "Every rock missed you. The trucks were less lucky.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l3.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l3.finish.b": {
+   "speaker": "spectator",
+   "text": "Rockfall behind you. Check your hair for gravel.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l3.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l4.intro.a": {
+   "speaker": "spectator",
+   "text": "Canyon squeezes to two lanes. Fewer roofs, same speed.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l4.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l4.intro.b": {
+   "speaker": "spectator",
+   "text": "No room to choose in there, so choose early.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l4.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l4.intro.c": {
+   "speaker": "spectator",
+   "text": "Tight walls ahead. Walls are for kicking off.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l4.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l4.finish.a": {
+   "speaker": "spectator",
+   "text": "Threaded it. I've seen needles with more room.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l4.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l4.finish.b": {
+   "speaker": "spectator",
+   "text": "Out of the narrows with both elbows.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l4.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l5.intro.a": {
+   "speaker": "spectator",
+   "text": "The bridge is out. Nobody told the trucks.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l5.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l5.intro.b": {
+   "speaker": "spectator",
+   "text": "Big gap coming. Leave late, from the highest thing moving.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l5.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l5.intro.c": {
+   "speaker": "spectator",
+   "text": "Some trucks make the gap. Pick a winner.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l5.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l5.finish.a": {
+   "speaker": "spectator",
+   "text": "Across. Half that convoy went over. It never braked.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l5.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l5.finish.b": {
+   "speaker": "spectator",
+   "text": "Did you see that box split open? I'm rewinding.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l5.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l6.intro.a": {
+   "speaker": "spectator",
+   "text": "Dust devils. They push you in the air. Jump short.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l6.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l6.intro.b": {
+   "speaker": "spectator",
+   "text": "The twisters only matter when your feet are up.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l6.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l6.intro.c": {
+   "speaker": "spectator",
+   "text": "Wind's got hands today. Stay low, land early.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l6.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l6.finish.a": {
+   "speaker": "spectator",
+   "text": "Blown about and still on line. Stubborn. Good.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l6.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l6.finish.b": {
+   "speaker": "spectator",
+   "text": "Clear of the dust. You can breathe now. So can I.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l6.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l7.intro.a": {
+   "speaker": "spectator",
+   "text": "Road doubles back below you. The quick way is down.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l7.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l7.intro.b": {
+   "speaker": "spectator",
+   "text": "Long drop to the lower road. Land on a roof, please.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l7.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l7.intro.c": {
+   "speaker": "spectator",
+   "text": "Switchbacks. Don't follow the road. Fall past it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l7.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l7.finish.a": {
+   "speaker": "spectator",
+   "text": "Three roads down in one breath. My stomach's still up top.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l7.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l7.finish.b": {
+   "speaker": "spectator",
+   "text": "Dropped it clean. Gravity's working for you today.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l7.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l8.intro.a": {
+   "speaker": "spectator",
+   "text": "The dam. One road across, and it's sending everything.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l8.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l8.intro.b": {
+   "speaker": "spectator",
+   "text": "Convoys drive off the end here. Don't ride one that far.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l8.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l8.intro.c": {
+   "speaker": "spectator",
+   "text": "Long, straight and loud. Last run of the leg.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w2.l8.intro",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l8.finish.a": {
+   "speaker": "spectator",
+   "text": "Across the dam. Now look at that box. Look inside.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l8.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w2.l8.finish.b": {
+   "speaker": "spectator",
+   "text": "Leg two done. Something's wrong with this freight, Twelve.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w2.l8.finish",
+   "section": "Level lines / World 2: Dry Run"
+  },
+  "w3.l1.intro.a": {
+   "speaker": "spectator",
+   "text": "Ice on the roofs. Your feet keep going. Plan for it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l1.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l1.intro.b": {
+   "speaker": "spectator",
+   "text": "Slick tops today. Land straight, turn later.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l1.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l1.intro.c": {
+   "speaker": "spectator",
+   "text": "Cold up here. The roofs shine where they're frozen.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l1.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l1.finish.a": {
+   "speaker": "spectator",
+   "text": "You heard that voice too? That wasn't me.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l1.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l1.finish.b": {
+   "speaker": "spectator",
+   "text": "Upright the whole way, on ice. I couldn't do that.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l1.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l2.intro.a": {
+   "speaker": "spectator",
+   "text": "Crosswind on the pass. It shoves when you're in the air.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l2.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l2.intro.b": {
+   "speaker": "spectator",
+   "text": "Watch the snow. It leans before the gust hits.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l2.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l2.intro.c": {
+   "speaker": "spectator",
+   "text": "Short jumps today. The long ones belong to the wind.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l2.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l2.finish.a": {
+   "speaker": "spectator",
+   "text": "Wind tried. Wind failed. Next.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l2.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l2.finish.b": {
+   "speaker": "spectator",
+   "text": "Held your line in that. The trucks wobbled more than you.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l2.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l3.intro.a": {
+   "speaker": "spectator",
+   "text": "Low tunnels. Slide in, or drop to a shorter truck.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l3.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l3.intro.b": {
+   "speaker": "spectator",
+   "text": "Dark in there. Follow the tail lights and stay low.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l3.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l3.intro.c": {
+   "speaker": "spectator",
+   "text": "Tunnel mouth ahead. Tall roofs don't fit. Neither do you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l3.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l3.finish.a": {
+   "speaker": "spectator",
+   "text": "Out the far end, same height you went in.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l3.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l3.finish.b": {
+   "speaker": "spectator",
+   "text": "Daylight again. You kept your head on.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l3.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l4.intro.a": {
+   "speaker": "spectator",
+   "text": "Plow up front. Everything behind it bunches together.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l4.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l4.intro.b": {
+   "speaker": "spectator",
+   "text": "Traffic stacks up behind the plow. Climb the stack.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l4.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l4.intro.c": {
+   "speaker": "spectator",
+   "text": "The plow is slow and wide. Treat it like a stage.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l4.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l4.finish.a": {
+   "speaker": "spectator",
+   "text": "Past the plow. It didn't even look up.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l4.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l4.finish.b": {
+   "speaker": "spectator",
+   "text": "Road cleared, run cleared. Tidy work.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l4.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l5.intro.a": {
+   "speaker": "spectator",
+   "text": "Whiteout. You'll hear a truck before you see it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l5.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l5.intro.b": {
+   "speaker": "spectator",
+   "text": "Can't see far. The running lights are your map.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l5.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l5.intro.c": {
+   "speaker": "spectator",
+   "text": "I've lost picture. You're on your own eyes, Twelve.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l5.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l5.finish.a": {
+   "speaker": "spectator",
+   "text": "There you are. Lost you for a minute.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l5.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l5.finish.b": {
+   "speaker": "spectator",
+   "text": "Ran that blind and landed it. Remarkable.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l5.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l6.intro.a": {
+   "speaker": "spectator",
+   "text": "Hairpins. Road above, road below. Roofs on both.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l6.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l6.intro.b": {
+   "speaker": "spectator",
+   "text": "Stacked roads. Miss a roof up here, catch one down there.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l6.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l6.intro.c": {
+   "speaker": "spectator",
+   "text": "Don't go round the bend. Jump off it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l6.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l6.finish.a": {
+   "speaker": "spectator",
+   "text": "Cut every corner on the mountain.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l6.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l6.finish.b": {
+   "speaker": "spectator",
+   "text": "All those bends and you never turned once.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l6.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l7.intro.a": {
+   "speaker": "spectator",
+   "text": "The road crosses lake ice. Heavy trucks crack it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l7.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l7.intro.b": {
+   "speaker": "spectator",
+   "text": "Trucks break through out here. Leave before they sink.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l7.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l7.intro.c": {
+   "speaker": "spectator",
+   "text": "Water under that ice. Water counts as road.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l7.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l7.finish.a": {
+   "speaker": "spectator",
+   "text": "Dry boots. Half that convoy can't say the same.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l7.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l7.finish.b": {
+   "speaker": "spectator",
+   "text": "The ice held for you. Only just. Don't look back.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l7.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l8.intro.a": {
+   "speaker": "spectator",
+   "text": "Summit ahead. There's a gate, and it's closing.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l8.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l8.intro.b": {
+   "speaker": "spectator",
+   "text": "The whole mountain's loose above you. Don't stop to look.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l8.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l8.intro.c": {
+   "speaker": "spectator",
+   "text": "Last climb. Whatever that voice says, keep your feet moving.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w3.l8.intro",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l8.finish.a": {
+   "speaker": "spectator",
+   "text": "Under the gate. It warned you first. It always does.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l8.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w3.l8.finish.b": {
+   "speaker": "spectator",
+   "text": "Top of the pass. That voice knows me, Twelve.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w3.l8.finish",
+   "section": "Level lines / World 3: Cold Chain"
+  },
+  "w4.l1.intro.a": {
+   "speaker": "spectator",
+   "text": "Flame jets. They click before they fire. Listen for it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l1.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l1.intro.b": {
+   "speaker": "spectator",
+   "text": "Fire comes in bursts. Cross while it's drawing breath.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l1.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l1.intro.c": {
+   "speaker": "spectator",
+   "text": "Welcome to the refinery. Don't touch anything orange.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l1.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l1.finish.a": {
+   "speaker": "spectator",
+   "text": "Not even singed. Good start.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l1.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l1.finish.b": {
+   "speaker": "spectator",
+   "text": "Past the burners with both eyebrows.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l1.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l2.intro.a": {
+   "speaker": "spectator",
+   "text": "Conveyors. The floor moves, and not always your way.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l2.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l2.intro.b": {
+   "speaker": "spectator",
+   "text": "Run with the belt. Jump against it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l2.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l2.intro.c": {
+   "speaker": "spectator",
+   "text": "Belts carry the trucks in here. Read the arrows.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l2.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l2.finish.a": {
+   "speaker": "spectator",
+   "text": "Worked the line like you were paid to.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l2.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l2.finish.b": {
+   "speaker": "spectator",
+   "text": "Belts done. You moved faster than the freight.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l2.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l3.intro.a": {
+   "speaker": "spectator",
+   "text": "Red beams across the road. They blink off. Go then.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l3.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l3.intro.b": {
+   "speaker": "spectator",
+   "text": "Lasers. No bounce, no second chance. Don't touch red.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l3.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l3.intro.c": {
+   "speaker": "spectator",
+   "text": "Count the beams. They keep better time than I do.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l3.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l3.finish.a": {
+   "speaker": "spectator",
+   "text": "Never crossed a red line. Somebody raised you right.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l3.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l3.finish.b": {
+   "speaker": "spectator",
+   "text": "I blinked more than those beams did. Well timed.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l3.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l4.intro.a": {
+   "speaker": "spectator",
+   "text": "Presses. They come down on a beat. Find the beat.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l4.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l4.intro.b": {
+   "speaker": "spectator",
+   "text": "Stamp, lift, stamp, lift. Go on the lift.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l4.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l4.intro.c": {
+   "speaker": "spectator",
+   "text": "Shadow on your lane means the press is coming.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l4.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l4.finish.a": {
+   "speaker": "spectator",
+   "text": "Every press came down on where you'd just been.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l4.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l4.finish.b": {
+   "speaker": "spectator",
+   "text": "Out of the press shop, unpressed.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l4.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l5.intro.a": {
+   "speaker": "spectator",
+   "text": "Magnet cranes. They lift whole trucks. You can ride one.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l5.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l5.intro.b": {
+   "speaker": "spectator",
+   "text": "If your roof starts rising, decide fast. Stay or go.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l5.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l5.intro.c": {
+   "speaker": "spectator",
+   "text": "The cranes are sorting traffic. Don't get sorted.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l5.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l5.finish.a": {
+   "speaker": "spectator",
+   "text": "Picked up, put down, kept running. Fair enough.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l5.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l5.finish.b": {
+   "speaker": "spectator",
+   "text": "Rode a crane across the yard. That's a new one.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l5.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l6.intro.a": {
+   "speaker": "spectator",
+   "text": "Fuel tankers, nose to tail. One goes, they all go.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l6.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l6.intro.b": {
+   "speaker": "spectator",
+   "text": "A flashing tanker is a countdown. Two seconds. Move.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l6.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l6.intro.c": {
+   "speaker": "spectator",
+   "text": "Stay ahead of the bang. It only travels one way.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l6.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l6.finish.a": {
+   "speaker": "spectator",
+   "text": "Outran the whole chain. That was a lot of fuel.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l6.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l6.finish.b": {
+   "speaker": "spectator",
+   "text": "Everything behind you is on fire. Keep it behind you.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l6.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l7.intro.a": {
+   "speaker": "spectator",
+   "text": "Molten slag where the road was. Roofs and pipes only.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l7.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l7.intro.b": {
+   "speaker": "spectator",
+   "text": "That glow isn't sunrise. Don't land in it.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l7.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l7.intro.c": {
+   "speaker": "spectator",
+   "text": "Trucks sink slowly in slag. Slowly is still sinking.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l7.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l7.finish.a": {
+   "speaker": "spectator",
+   "text": "Over the slag. That's as far as anyone's got.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l7.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l7.finish.b": {
+   "speaker": "spectator",
+   "text": "Crossed it. Your shoes are smoking. Carry on.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l7.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l8.intro.a": {
+   "speaker": "spectator",
+   "text": "The refinery's coming apart. It's still sending trucks through.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l8.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l8.intro.b": {
+   "speaker": "spectator",
+   "text": "Everything's falling and nothing has stopped. Run on what's left.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l8.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l8.intro.c": {
+   "speaker": "spectator",
+   "text": "No runner's been past here. From now on I'm guessing too.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w4.l8.intro",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l8.finish.a": {
+   "speaker": "spectator",
+   "text": "It let the place burn sooner than stop one truck.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l8.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w4.l8.finish.b": {
+   "speaker": "spectator",
+   "text": "Out. You're out. Now I owe you the truth.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w4.l8.finish",
+   "section": "Level lines / World 4: Meltdown"
+  },
+  "w5.l1.intro.a": {
+   "speaker": "spectator",
+   "text": "Up the ramp to the terminal. The road itself moves here.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l1.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l1.intro.b": {
+   "speaker": "spectator",
+   "text": "Road sections slide and turn. Trust the roofs, not the floor.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l1.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l1.intro.c": {
+   "speaker": "spectator",
+   "text": "This is the way in. I rode up it every night.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l1.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l1.finish.a": {
+   "speaker": "spectator",
+   "text": "You're inside. Nobody's been up here in eleven years.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l1.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l1.finish.b": {
+   "speaker": "spectator",
+   "text": "It knows exactly where you are now. Good.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l1.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l2.intro.a": {
+   "speaker": "spectator",
+   "text": "Drones. Slow shots. They throw you. They can't stop you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l2.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l2.intro.b": {
+   "speaker": "spectator",
+   "text": "A drone hums before it fires. Move on the hum.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l2.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l2.intro.c": {
+   "speaker": "spectator",
+   "text": "A lot of little machines today. Don't stand and count.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l2.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l2.finish.a": {
+   "speaker": "spectator",
+   "text": "It's run out of polite ways to ask.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l2.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l2.finish.b": {
+   "speaker": "spectator",
+   "text": "Shook every one of them. They're still looking.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l2.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l3.intro.a": {
+   "speaker": "spectator",
+   "text": "Power cuts. Trucks in the dark zone coast and slow.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l3.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l3.intro.b": {
+   "speaker": "spectator",
+   "text": "When the lights die, bring your own speed.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l3.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l3.intro.c": {
+   "speaker": "spectator",
+   "text": "It's cutting power to its own trucks to stop you.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l3.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l3.finish.a": {
+   "speaker": "spectator",
+   "text": "Lights back on, and you're still up there.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l3.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l3.finish.b": {
+   "speaker": "spectator",
+   "text": "Couldn't see a thing. I called that from memory.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l3.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l4.intro.a": {
+   "speaker": "spectator",
+   "text": "Sorting hall. Turntables, belts, and every box is empty.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l4.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l4.intro.b": {
+   "speaker": "spectator",
+   "text": "The floor sorts trucks by lane. Lanes change. Keep up.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l4.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l4.intro.c": {
+   "speaker": "spectator",
+   "text": "I know this hall. Same pattern every night for years.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l4.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l4.finish.a": {
+   "speaker": "spectator",
+   "text": "Sorted. You came out the door marked express.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l4.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l4.finish.b": {
+   "speaker": "spectator",
+   "text": "All that sorting and nothing to deliver.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l4.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l5.intro.a": {
+   "speaker": "spectator",
+   "text": "Beams and flames together. Different timers. Learn both.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l5.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l5.intro.b": {
+   "speaker": "spectator",
+   "text": "Red means wait. Orange means wait. Dark means go.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l5.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l5.intro.c": {
+   "speaker": "spectator",
+   "text": "This is the last wall it has. It's a good one.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l5.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l5.finish.a": {
+   "speaker": "spectator",
+   "text": "It's running out of walls.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l5.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l5.finish.b": {
+   "speaker": "spectator",
+   "text": "Timed to the tick. Night Desk approves.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l5.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l6.intro.a": {
+   "speaker": "spectator",
+   "text": "The road ends. The next one is a long way down.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l6.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l6.intro.b": {
+   "speaker": "spectator",
+   "text": "Long fall through the terminal. Pick your roof on the way.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l6.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l6.intro.c": {
+   "speaker": "spectator",
+   "text": "Step off. I mean it. Trucks are falling too.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l6.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l6.finish.a": {
+   "speaker": "spectator",
+   "text": "Fell the height of the terminal and landed running.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l6.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l6.finish.b": {
+   "speaker": "spectator",
+   "text": "Down safe. I watched that through my fingers.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l6.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l7.intro.a": {
+   "speaker": "spectator",
+   "text": "It's running everything faster. The warnings still come.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l7.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l7.intro.b": {
+   "speaker": "spectator",
+   "text": "Full speed in every lane. Don't think. You know this.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l7.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l7.intro.c": {
+   "speaker": "spectator",
+   "text": "Fastest traffic this city has ever seen. Keep up.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l7.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l7.finish.a": {
+   "speaker": "spectator",
+   "text": "It gave you everything and you were quicker.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l7.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l7.finish.b": {
+   "speaker": "spectator",
+   "text": "One more run, Twelve. The desk is right ahead.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l7.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l8.intro.a": {
+   "speaker": "spectator",
+   "text": "Last run. Two of us are calling it for you now.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l8.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l8.intro.b": {
+   "speaker": "spectator",
+   "text": "It has to chase you. It wants you to win.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l8.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l8.intro.c": {
+   "speaker": "spectator",
+   "text": "Clock in, Twelve. One more time.",
+   "category": "intro",
+   "priority": 4,
+   "bank": "w5.l8.intro",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l8.finish.a": {
+   "speaker": "spectator",
+   "text": "You're at the desk. Keyhole's on the right.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l8.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "w5.l8.finish.b": {
+   "speaker": "spectator",
+   "text": "That's the run. That's the whole run.",
+   "category": "finish",
+   "priority": 3,
+   "bank": "w5.l8.finish",
+   "section": "Level lines / World 5: Dispatch"
+  },
+  "story.w1.l8.reroute": {
+   "speaker": "spectator",
+   "text": "Up the ramp. When the cab flashes, jump right to the blue deck.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w1.l8.reroute",
+   "section": "Level lines / Story moments",
+   "when": "Last Exit, as the traffic starts to block the exit"
+  },
+  "story.w2.l8.empty": {
+   "speaker": "spectator",
+   "text": "That one's empty too. Keep running. I'm counting boxes.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w2.l8.empty",
+   "section": "Level lines / Story moments",
+   "when": "Dam Run, when a second container bursts in view"
+  },
+  "dispatch.first": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load on the pass. Ice ahead. This is your warning.",
+   "category": "story",
+   "priority": 0,
+   "bank": "dispatch.first",
+   "section": "Level lines / Story moments",
+   "when": "Black Ice, first marked moment. The first time the player hears Dispatch"
+  },
+  "story.w3.l1.who": {
+   "speaker": "spectator",
+   "text": "Who is that? That's my channel.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w3.l1.who",
+   "section": "Level lines / Story moments",
+   "when": "One second after `dispatch.first` ends"
+  },
+  "story.w4.l8.fire": {
+   "speaker": "spectator",
+   "text": "It's driving them straight into the fire. Look at it.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w4.l8.fire",
+   "section": "Level lines / Story moments",
+   "when": "Core Dump, two seconds after `dispatch.fire`"
+  },
+  "story.w5.l4.relief.1": {
+   "speaker": "dispatch",
+   "text": "Night Desk. Is that my relief?",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l4.relief.1",
+   "section": "Level lines / Story moments",
+   "when": "Sorting Hall, a quiet stretch after the midpoint"
+  },
+  "story.w5.l4.relief.2": {
+   "speaker": "spectator",
+   "text": "It is. Eleven years late.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l4.relief.2",
+   "section": "Level lines / Story moments",
+   "when": "Directly after"
+  },
+  "story.w5.l4.relief.3": {
+   "speaker": "dispatch",
+   "text": "Then please hurry. I cannot slow down for you.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l4.relief.3",
+   "section": "Level lines / Story moments",
+   "when": "Directly after"
+  },
+  "story.w5.l8.duet.1": {
+   "speaker": "spectator",
+   "text": "Lane two.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.1",
+   "section": "Level lines / Story moments",
+   "when": "Kill Switch, first lane call"
+  },
+  "story.w5.l8.duet.2": {
+   "speaker": "dispatch",
+   "text": "Lane two. Confirmed.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.2",
+   "section": "Level lines / Story moments",
+   "when": "Directly after"
+  },
+  "story.w5.l8.duet.3": {
+   "speaker": "dispatch",
+   "text": "Barrier in four seconds.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.3",
+   "section": "Level lines / Story moments",
+   "when": "Before the level's last low barrier"
+  },
+  "story.w5.l8.duet.4": {
+   "speaker": "spectator",
+   "text": "You heard it. Slide.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.4",
+   "section": "Level lines / Story moments",
+   "when": "Directly after"
+  },
+  "story.w5.l8.duet.5": {
+   "speaker": "dispatch",
+   "text": "I am sending everything. Please be quick.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.5",
+   "section": "Level lines / Story moments",
+   "when": "Start of the final chase"
+  },
+  "story.w5.l8.duet.6": {
+   "speaker": "spectator",
+   "text": "Desk door is on the left.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.6",
+   "section": "Level lines / Story moments",
+   "when": "The desk comes into view"
+  },
+  "story.w5.l8.duet.7": {
+   "speaker": "dispatch",
+   "text": "The door is open, Relief.",
+   "category": "story",
+   "priority": 0,
+   "bank": "story.w5.l8.duet.7",
+   "section": "Level lines / Story moments",
+   "when": "Last five seconds"
+  },
+  "death.road.01": {
+   "speaker": "spectator",
+   "text": "The road. That's the one rule.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.02": {
+   "speaker": "spectator",
+   "text": "Road. Roofs only, Twelve.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.03": {
+   "speaker": "spectator",
+   "text": "Asphalt. It never misses.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.04": {
+   "speaker": "spectator",
+   "text": "Your feet found the road.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.05": {
+   "speaker": "spectator",
+   "text": "Short by one stride.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.06": {
+   "speaker": "spectator",
+   "text": "The road doesn't negotiate.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.07": {
+   "speaker": "spectator",
+   "text": "Down. Shake it off.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.08": {
+   "speaker": "spectator",
+   "text": "That gap was wider than it looked.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.09": {
+   "speaker": "spectator",
+   "text": "Touched down in the wrong place.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.10": {
+   "speaker": "spectator",
+   "text": "Road again. Leave a little later.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.11": {
+   "speaker": "spectator",
+   "text": "Nearly. Nearly counts for nothing down there.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.road.12": {
+   "speaker": "spectator",
+   "text": "Missed the roof. Found the road.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.road",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.01": {
+   "speaker": "spectator",
+   "text": "Crushed. Never stand between two trucks.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.02": {
+   "speaker": "spectator",
+   "text": "Two trucks, one gap. Not enough gap.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.03": {
+   "speaker": "spectator",
+   "text": "Squeezed. That lane was closing.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.04": {
+   "speaker": "spectator",
+   "text": "Caught in the middle. Bad address.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.05": {
+   "speaker": "spectator",
+   "text": "Pinched. Watch where the lanes merge.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.06": {
+   "speaker": "spectator",
+   "text": "No room. There was never room.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.07": {
+   "speaker": "spectator",
+   "text": "Sandwiched. Sorry, Twelve.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crush.08": {
+   "speaker": "spectator",
+   "text": "They closed up with you between them.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crush",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.01": {
+   "speaker": "spectator",
+   "text": "Hit by a truck. They throw you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.02": {
+   "speaker": "spectator",
+   "text": "Clipped, and off you went.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.03": {
+   "speaker": "spectator",
+   "text": "That truck threw you. Rude.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.04": {
+   "speaker": "spectator",
+   "text": "Hit from behind. Listen for engines.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.05": {
+   "speaker": "spectator",
+   "text": "Bumped off. It never even slowed.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.06": {
+   "speaker": "spectator",
+   "text": "Launched. Not the good kind.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.07": {
+   "speaker": "spectator",
+   "text": "It caught your heels.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.thrown.08": {
+   "speaker": "spectator",
+   "text": "Tossed. The truck's fine, by the way.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.thrown",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.01": {
+   "speaker": "spectator",
+   "text": "Fell out of reach. Aim for anything.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.02": {
+   "speaker": "spectator",
+   "text": "Long way down.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.03": {
+   "speaker": "spectator",
+   "text": "Off the edge.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.04": {
+   "speaker": "spectator",
+   "text": "Nothing under you. Nothing at all.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.05": {
+   "speaker": "spectator",
+   "text": "Dropped out of picture.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.06": {
+   "speaker": "spectator",
+   "text": "Fell clean off my screen.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.07": {
+   "speaker": "spectator",
+   "text": "Too far down to call.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.fall.08": {
+   "speaker": "spectator",
+   "text": "Gone. I'll wait.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.fall",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.water.01": {
+   "speaker": "spectator",
+   "text": "Water counts as road.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.water",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.water.02": {
+   "speaker": "spectator",
+   "text": "In the water. Cold one.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.water",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.water.03": {
+   "speaker": "spectator",
+   "text": "Splash. No swimming either.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.water",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.water.04": {
+   "speaker": "spectator",
+   "text": "Wet. Stay on the roofs.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.water",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.slag.01": {
+   "speaker": "spectator",
+   "text": "Slag. Roofs and pipes only.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.slag",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.slag.02": {
+   "speaker": "spectator",
+   "text": "Hot landing. Far too hot.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.slag",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.slag.03": {
+   "speaker": "spectator",
+   "text": "That's the glow. Avoid the glow.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.slag",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.slag.04": {
+   "speaker": "spectator",
+   "text": "Melted. It's as hot as it looks.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.slag",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gantry.01": {
+   "speaker": "spectator",
+   "text": "Gantry. Duck on the amber light.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gantry",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Low gantry, barrier arm"
+  },
+  "death.gantry.02": {
+   "speaker": "spectator",
+   "text": "The arm caught you. Slide sooner.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gantry",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gantry.03": {
+   "speaker": "spectator",
+   "text": "Too tall for that one.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gantry",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gantry.04": {
+   "speaker": "spectator",
+   "text": "Swept off. Go low.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gantry",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.block.01": {
+   "speaker": "spectator",
+   "text": "Roadblock. Leave before your truck hits.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.block",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Roadblock, wall with gap"
+  },
+  "death.block.02": {
+   "speaker": "spectator",
+   "text": "Rode it straight into the wall.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.block",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.block.03": {
+   "speaker": "spectator",
+   "text": "The pile-up got you. Jump early.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.block",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.block.04": {
+   "speaker": "spectator",
+   "text": "Stopped with the truck. Don't.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.block",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gap.01": {
+   "speaker": "spectator",
+   "text": "Road gap. Not every truck makes it.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gap",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Road gap and ramp"
+  },
+  "death.gap.02": {
+   "speaker": "spectator",
+   "text": "Short. Leave later, from higher.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gap",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gap.03": {
+   "speaker": "spectator",
+   "text": "Your truck missed the ramp.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gap",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.gap.04": {
+   "speaker": "spectator",
+   "text": "Wrong ride for that jump.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.gap",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crate.01": {
+   "speaker": "spectator",
+   "text": "Loose crates push back. Hop them.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crate",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Crate spill"
+  },
+  "death.crate.02": {
+   "speaker": "spectator",
+   "text": "A crate took your legs.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crate",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crate.03": {
+   "speaker": "spectator",
+   "text": "Tripped on the freight.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crate",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.crate.04": {
+   "speaker": "spectator",
+   "text": "Shoved off by a box.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.crate",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drop.01": {
+   "speaker": "spectator",
+   "text": "Shadow on the roof means move.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drop",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Falling object"
+  },
+  "death.drop.02": {
+   "speaker": "spectator",
+   "text": "Flattened from above.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drop",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drop.03": {
+   "speaker": "spectator",
+   "text": "The rock got there first.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drop",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drop.04": {
+   "speaker": "spectator",
+   "text": "That landed right where you stood.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drop",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.hook.01": {
+   "speaker": "spectator",
+   "text": "The hook swings on a count. Count it.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.hook",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Swinging hammer, crane hook"
+  },
+  "death.hook.02": {
+   "speaker": "spectator",
+   "text": "Batted clean off.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.hook",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.hook.03": {
+   "speaker": "spectator",
+   "text": "The swing was coming back.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.hook",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.hook.04": {
+   "speaker": "spectator",
+   "text": "Wrong side of the hammer.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.hook",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.laser.01": {
+   "speaker": "spectator",
+   "text": "Red beam. Wait for it to go dark.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.laser",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Laser gate"
+  },
+  "death.laser.02": {
+   "speaker": "spectator",
+   "text": "Clipped the laser.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.laser",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.laser.03": {
+   "speaker": "spectator",
+   "text": "The beam was still on.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.laser",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.laser.04": {
+   "speaker": "spectator",
+   "text": "Too early through the gate.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.laser",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.press.01": {
+   "speaker": "spectator",
+   "text": "Presses keep a beat. Go on the lift.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.press",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Crusher press"
+  },
+  "death.press.02": {
+   "speaker": "spectator",
+   "text": "Wrong beat.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.press",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.press.03": {
+   "speaker": "spectator",
+   "text": "The press came down first.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.press",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.press.04": {
+   "speaker": "spectator",
+   "text": "Stamped. Count it next time.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.press",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.flame.01": {
+   "speaker": "spectator",
+   "text": "Flames click before they fire. Listen.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.flame",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Flame jet, steam vent"
+  },
+  "death.flame.02": {
+   "speaker": "spectator",
+   "text": "Went on the flame, not after it.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.flame",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.flame.03": {
+   "speaker": "spectator",
+   "text": "Steam. Same rule as fire.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.flame",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.flame.04": {
+   "speaker": "spectator",
+   "text": "Too hot, too soon.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.flame",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.wind.01": {
+   "speaker": "spectator",
+   "text": "Wind only shoves you in the air.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.wind",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Wind gust, dust devil"
+  },
+  "death.wind.02": {
+   "speaker": "spectator",
+   "text": "The wind took you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.wind",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.wind.03": {
+   "speaker": "spectator",
+   "text": "Blown off your line.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.wind",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.wind.04": {
+   "speaker": "spectator",
+   "text": "Jumped long into a gust.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.wind",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.ice.01": {
+   "speaker": "spectator",
+   "text": "Ice. You can't stop on ice.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.ice",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Ice roof"
+  },
+  "death.ice.02": {
+   "speaker": "spectator",
+   "text": "Slid right off.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.ice",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.ice.03": {
+   "speaker": "spectator",
+   "text": "Skated over the edge.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.ice",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.ice.04": {
+   "speaker": "spectator",
+   "text": "Turned on ice. Don't turn on ice.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.ice",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.magnet.01": {
+   "speaker": "spectator",
+   "text": "The crane lifts whole trucks. Step off early.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.magnet",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Magnet crane"
+  },
+  "death.magnet.02": {
+   "speaker": "spectator",
+   "text": "The crane took your roof.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.magnet",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.magnet.03": {
+   "speaker": "spectator",
+   "text": "Lifted, then dropped.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.magnet",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.magnet.04": {
+   "speaker": "spectator",
+   "text": "Rode the magnet too long.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.magnet",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drone.01": {
+   "speaker": "spectator",
+   "text": "Drone shots throw you. Keep moving.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drone",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Drone"
+  },
+  "death.drone.02": {
+   "speaker": "spectator",
+   "text": "Tagged by a drone.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drone",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drone.03": {
+   "speaker": "spectator",
+   "text": "Shot off the roof.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drone",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.drone.04": {
+   "speaker": "spectator",
+   "text": "They had the angle on you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.drone",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.power.01": {
+   "speaker": "spectator",
+   "text": "Power cut. A dead truck slows. Leave it.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.power",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Power cut"
+  },
+  "death.power.02": {
+   "speaker": "spectator",
+   "text": "Your truck lost power. So did you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.power",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.power.03": {
+   "speaker": "spectator",
+   "text": "Coasted too long in the dark.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.power",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.power.04": {
+   "speaker": "spectator",
+   "text": "The blackout caught you standing.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.power",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.tanker.01": {
+   "speaker": "spectator",
+   "text": "A flashing tanker blows in two seconds.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.tanker",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Exploding tanker"
+  },
+  "death.tanker.02": {
+   "speaker": "spectator",
+   "text": "Too close to the tanker.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.tanker",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.tanker.03": {
+   "speaker": "spectator",
+   "text": "Blown off. Leave on the flash.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.tanker",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.tanker.04": {
+   "speaker": "spectator",
+   "text": "That tanker was flashing at you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.tanker",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.mover.01": {
+   "speaker": "spectator",
+   "text": "The road itself moves here. Watch it.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.mover",
+   "section": "Line bank / Deaths, by cause",
+   "when": "Moving road section"
+  },
+  "death.mover.02": {
+   "speaker": "spectator",
+   "text": "The bridge left without you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.mover",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.mover.03": {
+   "speaker": "spectator",
+   "text": "The turntable turned.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.mover",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "death.mover.04": {
+   "speaker": "spectator",
+   "text": "Wrong belt.",
+   "category": "death",
+   "priority": 5,
+   "bank": "death.mover",
+   "section": "Line bank / Deaths, by cause"
+  },
+  "restart.01": {
+   "speaker": "spectator",
+   "text": "Again.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.02": {
+   "speaker": "spectator",
+   "text": "From the top.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.03": {
+   "speaker": "spectator",
+   "text": "Reset.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.04": {
+   "speaker": "spectator",
+   "text": "Same again.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.05": {
+   "speaker": "spectator",
+   "text": "Go.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.06": {
+   "speaker": "spectator",
+   "text": "Once more.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.07": {
+   "speaker": "spectator",
+   "text": "Rolling.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.08": {
+   "speaker": "spectator",
+   "text": "Back on.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.09": {
+   "speaker": "spectator",
+   "text": "And again.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.10": {
+   "speaker": "spectator",
+   "text": "Live.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.11": {
+   "speaker": "spectator",
+   "text": "Still here.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "restart.12": {
+   "speaker": "spectator",
+   "text": "Off you go.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "restart",
+   "section": "Line bank / Quick restarts"
+  },
+  "retry.10": {
+   "speaker": "spectator",
+   "text": "Ten tries. That's normal for this one.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "retry.10",
+   "section": "Line bank / Quick restarts"
+  },
+  "retry.25": {
+   "speaker": "spectator",
+   "text": "Twenty-five. I'm not going anywhere.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "retry.25",
+   "section": "Line bank / Quick restarts"
+  },
+  "retry.50": {
+   "speaker": "spectator",
+   "text": "Fifty. I'll be here for fifty-one.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "retry.50",
+   "section": "Line bank / Quick restarts"
+  },
+  "retry.100": {
+   "speaker": "spectator",
+   "text": "A hundred. Whatever happens, I'm keeping this tape.",
+   "category": "restart",
+   "priority": 7,
+   "bank": "retry.100",
+   "section": "Line bank / Quick restarts"
+  },
+  "near.01": {
+   "speaker": "spectator",
+   "text": "Close.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.02": {
+   "speaker": "spectator",
+   "text": "Paint off that one.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.03": {
+   "speaker": "spectator",
+   "text": "Felt that from here.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.04": {
+   "speaker": "spectator",
+   "text": "Inches.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.05": {
+   "speaker": "spectator",
+   "text": "Tight.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.06": {
+   "speaker": "spectator",
+   "text": "Shaved it.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.07": {
+   "speaker": "spectator",
+   "text": "Mind your coat.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.08": {
+   "speaker": "spectator",
+   "text": "That was a haircut.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.09": {
+   "speaker": "spectator",
+   "text": "Barely.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "near.10": {
+   "speaker": "spectator",
+   "text": "Too close. Lovely.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "near",
+   "section": "Line bank / Near misses"
+  },
+  "flow.01": {
+   "speaker": "spectator",
+   "text": "That's the rhythm. Keep it.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.02": {
+   "speaker": "spectator",
+   "text": "Roof, roof, roof. Don't stop.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.03": {
+   "speaker": "spectator",
+   "text": "Look at that pace.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.04": {
+   "speaker": "spectator",
+   "text": "You're faster than the fast lane.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.05": {
+   "speaker": "spectator",
+   "text": "Don't change anything. It's working.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.06": {
+   "speaker": "spectator",
+   "text": "Full speed. Stay there.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.07": {
+   "speaker": "spectator",
+   "text": "This is the good part.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "flow.08": {
+   "speaker": "spectator",
+   "text": "Now you're running.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "flow",
+   "section": "Line bank / A long Flow streak"
+  },
+  "stars3.01": {
+   "speaker": "spectator",
+   "text": "Three stars. Nothing left on that road.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.02": {
+   "speaker": "spectator",
+   "text": "That's the fast line, all of it.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.03": {
+   "speaker": "spectator",
+   "text": "Three stars. I'd frame that if I had a wall.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.04": {
+   "speaker": "spectator",
+   "text": "Top time. Don't let it go to your feet.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.05": {
+   "speaker": "spectator",
+   "text": "Can't be run much cleaner than that.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.06": {
+   "speaker": "spectator",
+   "text": "Three. That one goes in the highlights.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.07": {
+   "speaker": "spectator",
+   "text": "Full marks. The trucks should be embarrassed.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "stars3.08": {
+   "speaker": "spectator",
+   "text": "Three stars. Go and ruin another road.",
+   "category": "results",
+   "priority": 3,
+   "bank": "stars3",
+   "section": "Line bank / Three stars"
+  },
+  "first.01": {
+   "speaker": "spectator",
+   "text": "First finish. It only gets quicker from here.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "first.02": {
+   "speaker": "spectator",
+   "text": "On the board. Now you know the road.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "first.03": {
+   "speaker": "spectator",
+   "text": "Got there. Everything after this is polish.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "first.04": {
+   "speaker": "spectator",
+   "text": "First one's for getting home. The next one's for time.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "first.05": {
+   "speaker": "spectator",
+   "text": "That's the hard one done. The first.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "first.06": {
+   "speaker": "spectator",
+   "text": "Finished it. Now you can start showing off.",
+   "category": "results",
+   "priority": 3,
+   "bank": "first",
+   "section": "Line bank / A first-ever finish"
+  },
+  "brutal.01": {
+   "speaker": "spectator",
+   "text": "No checkpoints, no mercy, no problem.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "brutal.02": {
+   "speaker": "spectator",
+   "text": "Road Rage, cleared. I have nothing to add.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "brutal.03": {
+   "speaker": "spectator",
+   "text": "That's the hard road, done properly.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "brutal.04": {
+   "speaker": "spectator",
+   "text": "It threw extra at you. I hope you noticed.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "brutal.05": {
+   "speaker": "spectator",
+   "text": "Hardest setting. Tell nobody. They won't believe you.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "brutal.06": {
+   "speaker": "spectator",
+   "text": "One run, start to finish, at full rage. Respect.",
+   "category": "results",
+   "priority": 3,
+   "bank": "brutal",
+   "section": "Line bank / A Brutal clear"
+  },
+  "check.01": {
+   "speaker": "spectator",
+   "text": "Checkpoint.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.02": {
+   "speaker": "spectator",
+   "text": "Marked.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.03": {
+   "speaker": "spectator",
+   "text": "That's banked.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.04": {
+   "speaker": "spectator",
+   "text": "Saved your place.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.05": {
+   "speaker": "spectator",
+   "text": "Good. Hold that.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.06": {
+   "speaker": "spectator",
+   "text": "Pinned.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.07": {
+   "speaker": "spectator",
+   "text": "Logged.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "check.08": {
+   "speaker": "spectator",
+   "text": "Safe so far.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "check",
+   "section": "Line bank / Checkpoint reached"
+  },
+  "idle.01": {
+   "speaker": "spectator",
+   "text": "The truck won't run the race for you.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.02": {
+   "speaker": "spectator",
+   "text": "Comfortable? The clock isn't.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.03": {
+   "speaker": "spectator",
+   "text": "This roof isn't going to the finish.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.04": {
+   "speaker": "spectator",
+   "text": "Lovely view. Wrong speed.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.05": {
+   "speaker": "spectator",
+   "text": "You're freight right now. Be a runner.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.06": {
+   "speaker": "spectator",
+   "text": "Standing still is how it wins.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.07": {
+   "speaker": "spectator",
+   "text": "I can't commentate on standing.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "idle.08": {
+   "speaker": "spectator",
+   "text": "Whenever you're ready. The trucks aren't waiting.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "idle",
+   "section": "Line bank / Idling on a truck"
+  },
+  "dispatch.avalanche": {
+   "speaker": "dispatch",
+   "text": "Slope release in five seconds. Stand clear.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.avalanche",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "An avalanche or slope release is triggered"
+  },
+  "dispatch.gate": {
+   "speaker": "dispatch",
+   "text": "Summit gate closing in ten seconds.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.gate",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Summit Gate: the gate starts closing"
+  },
+  "dispatch.ice": {
+   "speaker": "dispatch",
+   "text": "Lake ice is over its load limit. Freight will continue.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.ice",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Frozen Lake: the ice starts to break"
+  },
+  "dispatch.press": {
+   "speaker": "dispatch",
+   "text": "Press cycle shortened. Warning is given.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.press",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A press changes to a faster cycle"
+  },
+  "dispatch.tanker": {
+   "speaker": "dispatch",
+   "text": "Fuel unit is unstable. Stand clear.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.tanker",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A tanker chain is armed"
+  },
+  "dispatch.magnet": {
+   "speaker": "dispatch",
+   "text": "Unit lifted for inspection.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.magnet",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A magnet crane lifts the player's vehicle"
+  },
+  "dispatch.fire": {
+   "speaker": "dispatch",
+   "text": "Refinery fire. Freight will continue.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.fire",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Core Dump: the set-piece starts"
+  },
+  "dispatch.death.01": {
+   "speaker": "dispatch",
+   "text": "Load removed. Schedule restored.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.death",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A death, on about one in ten"
+  },
+  "dispatch.death.02": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load cleared from the lane.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.death",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.death.03": {
+   "speaker": "dispatch",
+   "text": "Interference ended. Thank you.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.death",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.fast.01": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load is ahead of schedule.",
+   "category": "results",
+   "priority": 3,
+   "bank": "dispatch.fast",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Finish under the three-star time"
+  },
+  "dispatch.fast.02": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load arrived early. Noted.",
+   "category": "results",
+   "priority": 3,
+   "bank": "dispatch.fast",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.idle.01": {
+   "speaker": "dispatch",
+   "text": "Unscheduled load is stationary. Thank you.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "dispatch.idle",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "The idle trigger, on about one in three"
+  },
+  "dispatch.idle.02": {
+   "speaker": "dispatch",
+   "text": "No movement detected. This is preferred.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "dispatch.idle",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.brutal.01": {
+   "speaker": "dispatch",
+   "text": "All measures were applied. All measures failed. Noted.",
+   "category": "results",
+   "priority": 3,
+   "bank": "dispatch.brutal",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "First Brutal clear of a level"
+  },
+  "dispatch.w5.drone": {
+   "speaker": "dispatch",
+   "text": "I have to send the drones. They fire slowly.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.w5.drone",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Drones are released"
+  },
+  "dispatch.w5.power": {
+   "speaker": "dispatch",
+   "text": "I am cutting the power. Three seconds.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.w5.power",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A power cut is about to start"
+  },
+  "dispatch.w5.lane": {
+   "speaker": "dispatch",
+   "text": "I am closing this lane. The next one is open.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.w5.lane",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A lane is closed by a barrier or wall"
+  },
+  "dispatch.w5.road": {
+   "speaker": "dispatch",
+   "text": "This section will move. Leave it now.",
+   "category": "dispatch_event",
+   "priority": 1,
+   "bank": "dispatch.w5.road",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "The road section under the player is about to move"
+  },
+  "dispatch.w5.death.01": {
+   "speaker": "dispatch",
+   "text": "I warned you. Please try again.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.w5.death",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A death, on about one in six"
+  },
+  "dispatch.w5.death.02": {
+   "speaker": "dispatch",
+   "text": "That was announced. Come back.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.w5.death",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.w5.death.03": {
+   "speaker": "dispatch",
+   "text": "You were close. Again, please.",
+   "category": "death",
+   "priority": 5,
+   "bank": "dispatch.w5.death",
+   "section": "Line bank / Dispatch (from world 3)"
+  },
+  "dispatch.w5.fast.01": {
+   "speaker": "dispatch",
+   "text": "You are ahead of my schedule. Good.",
+   "category": "results",
+   "priority": 3,
+   "bank": "dispatch.w5.fast",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "Finish under the three-star time"
+  },
+  "dispatch.w5.idle.01": {
+   "speaker": "dispatch",
+   "text": "Please keep moving. I cannot wait for you.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "dispatch.w5.idle",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "The idle trigger, on about one in three"
+  },
+  "dispatch.w5.near.01": {
+   "speaker": "dispatch",
+   "text": "That was the correct gap.",
+   "category": "reaction",
+   "priority": 6,
+   "bank": "dispatch.w5.near",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "A near miss, once per level"
+  },
+  "dispatch.w5.brutal.01": {
+   "speaker": "dispatch",
+   "text": "I applied every measure I have. Thank you for coming.",
+   "category": "results",
+   "priority": 3,
+   "bank": "dispatch.w5.brutal",
+   "section": "Line bank / Dispatch (from world 3)",
+   "when": "First Brutal clear of a level"
+  }
+ }
+}

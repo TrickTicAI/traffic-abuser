@@ -1,0 +1,12 @@
+{
+ "id": "w1.l1.intro.a",
+ "speaker": "spectator",
+ "text": "Clock in, Twelve. Roofs only. The road is death.",
+ "voice": "cedar",
+ "model": "gpt-4o-mini-tts-2025-12-15",
+ "instruction": "A pirate late-night radio commentator, fifty-five to sixty-five, low to middle register with some grain: a late-night radio voice, not a stadium announcer. American English. Short declarative sentences, dry humour stated plainly, no laughter, no smile in the voice by default. It is three in the morning, you have done this for years and you like this runner; say it quietly and mean it. A level start: quick and clean, under four seconds.",
+ "generated": "2026-12-07",
+ "seconds": 4.2,
+ "provisional": true,
+ "note": "AI-generated voice (OpenAI text to speech)"
+}

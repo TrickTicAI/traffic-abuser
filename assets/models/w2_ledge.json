@@ -1,0 +1,40 @@
+{
+  "file": "w2_ledge.glb",
+  "source": "art/blender/models/w2_ledge.py",
+  "dimensions_m_xyz": [
+    9.617,
+    6.019,
+    70.854
+  ],
+  "bytes": 201384,
+  "triangles": 2736,
+  "sha256": "73a7b8910f9a001da0010736461339a56bfad7a73bf900ba213dadbfd7069c71",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "deck",
+        "worst_m": 0.019,
+        "at_xz": [
+          3.28,
+          -67.79
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

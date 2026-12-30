@@ -1,0 +1,90 @@
+{
+  "kind": "w1_toll_boom",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "operator",
+      "type": "box",
+      "center": [
+        -1.6,
+        0.585,
+        -0.31
+      ],
+      "size": [
+        0.38,
+        1.17,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_blade",
+      "type": "prism",
+      "axis": "z",
+      "center": 0,
+      "depth": 0.105,
+      "outline": [
+        [
+          -1.6,
+          0.884
+        ],
+        [
+          -1.17,
+          0.884
+        ],
+        [
+          1.6,
+          0.939
+        ],
+        [
+          1.6,
+          1.069
+        ],
+        [
+          -1.16,
+          1.113
+        ],
+        [
+          -1.6,
+          1.113
+        ]
+      ],
+      "part": "boom"
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "boom": {
+      "pivot": [
+        -1.6,
+        1.0,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        85
+      ],
+      "parent": null,
+      "note": "Lift from horizontal or detach at the hinge."
+    }
+  },
+  "source": "art/blender/models/w1_toll_boom.py"
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w1_barrel.glb",
+  "source": "art/blender/models/w1_barrel.py",
+  "dimensions_m_xyz": [
+    0.8,
+    1.221,
+    0.6
+  ],
+  "bytes": 75028,
+  "triangles": 1300,
+  "sha256": "7f2dd3037c699cfc2f0718987e0119f1d9c17e0c9a351bd7a169dde013c1e148",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

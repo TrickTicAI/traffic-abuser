@@ -1,0 +1,26 @@
+{
+  "kind": "van",
+  "mass_kg": 5000,
+  "center_of_mass": [0, 0.9, 0.2],
+  "wheels": {"half_track": 1.12, "front_z": -2.6, "rear_z": 2.4},
+  "shapes": [
+    {"name": "cab", "type": "prism", "axis": "x", "center": 0.0, "depth": 2.44, "outline": [[-1.6, 0.3], [-3.53, 0.3], [-3.53, 1.1], [-3.22, 2.32], [-3.0, 2.5], [-1.6, 2.5]]},
+    {"name": "cargo", "type": "box", "center": [0.0, 1.75, 0.965], "size": [2.5, 2.9, 5.13]}
+  ],
+  "tops": [
+    {"name": "roof", "x0": -1.25, "x1": 1.25, "z0": -1.6, "z1": 3.5, "y0": 3.2, "y1": 3.2},
+    {"name": "cab_roof", "x0": -1.12, "x1": 1.12, "z0": -2.9, "z1": -1.6, "y0": 2.5, "y1": 2.5}
+  ],
+  "cargo": [],
+  "axles": [
+    {"group": "front", "z": -2.6, "half_track": 1.12, "radius": 0.5, "width": 0.36},
+    {"group": "rear", "z": 2.4, "half_track": 1.12, "radius": 0.5, "width": 0.36}
+  ],
+  "looks_only": [
+    {"name": "sensor_bar", "min": [-1.2, 2.45, -2.95], "max": [1.2, 2.66, -2.45], "reason": "Sensor housing, cyan bar and roof blinkers on the cab roof: 0.14 m proud, too small to stand on or snag."}
+  ],
+  "closures": [
+    {"name": "bottoms", "min": [-2, 0.25, -4], "max": [2, 0.35, 4], "facing": "down", "reason": "Hull bottoms are closed at 0.30 m so nothing gets under the body between the wheels; the model is open underneath (chassis rails, axles)."},
+    {"name": "rear_low_corners", "min": [1.2, 0.3, 2.9], "max": [1.3, 0.45, 3.4], "mirror_x": true, "reason": "Lowest 0.15 m of the body sides behind the rear wheel: the model's arch and guard end just above; closed down to the hull bottom."}
+  ]
+}

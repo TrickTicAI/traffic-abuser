@@ -1,0 +1,17 @@
+{
+  "file": "w2_slab_fallen.glb",
+  "source": "art/blender/models/w2_slab_fallen.py",
+  "dimensions_m_xyz": [
+    15.043,
+    12.017,
+    24.308
+  ],
+  "bytes": 558648,
+  "triangles": 7669,
+  "sha256": "8ec1cf7164d57e0d5129b4bf3e33bdd63d980c9f02ab2ee968c8dc81dd921179",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Fallen concrete and rubble lie in the gorge below the road, out of reach."
+  }
+}

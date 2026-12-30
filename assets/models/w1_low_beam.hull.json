@@ -1,0 +1,61 @@
+{
+  "kind": "w1_low_beam",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "clearance_beam",
+      "type": "prism",
+      "axis": "x",
+      "center": 0,
+      "depth": 3.6,
+      "outline": [
+        [
+          -0.255,
+          4.4
+        ],
+        [
+          0.255,
+          4.4
+        ],
+        [
+          0.3,
+          4.445
+        ],
+        [
+          0.3,
+          4.94
+        ],
+        [
+          0.24,
+          5.0
+        ],
+        [
+          -0.24,
+          5.0
+        ],
+        [
+          -0.3,
+          4.94
+        ],
+        [
+          -0.3,
+          4.445
+        ]
+      ]
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_low_beam.py"
+}

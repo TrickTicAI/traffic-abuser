@@ -1,0 +1,17 @@
+{
+  "file": "w1_block_low.glb",
+  "source": "art/blender/models/w1_block_low.py",
+  "dimensions_m_xyz": [
+    17.075,
+    19.98,
+    60.0
+  ],
+  "bytes": 136348,
+  "triangles": 1944,
+  "sha256": "9f53892bb2eea5601f99a008021776667c72948e01299ecd67b4590a2709bb18",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: The row lies below the freeway parapet."
+  }
+}

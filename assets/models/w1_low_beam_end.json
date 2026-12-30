@@ -1,0 +1,30 @@
+{
+  "file": "w1_low_beam_end.glb",
+  "source": "art/blender/models/w1_low_beam_end.py",
+  "dimensions_m_xyz": [
+    0.64,
+    2.255,
+    0.745
+  ],
+  "bytes": 82036,
+  "triangles": 1096,
+  "sha256": "1133d3a478e1300f110bbd4566ef15fc916359b7f06fa89cad413db8d13ed33f",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

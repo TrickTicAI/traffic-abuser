@@ -1,0 +1,49 @@
+{
+  "file": "crane_truck.glb",
+  "source": "art/blender/models/crane_truck.py",
+  "dimensions_m_xyz": [
+    2.761,
+    3.724,
+    16.664
+  ],
+  "bytes": 754896,
+  "triangles": 11772,
+  "sha256": "5657081783cca34552b14fa7a30017664dcacca5ece268f92397ce6733be3c1a",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "cab",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.02,
+          -4.75
+        ],
+        "ok": true
+      },
+      {
+        "top": "boom",
+        "worst_m": 0.012,
+        "at_xz": [
+          0.54,
+          -8.35
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

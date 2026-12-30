@@ -1,0 +1,30 @@
+{
+  "file": "w1_water_barrier.glb",
+  "source": "art/blender/models/w1_water_barrier.py",
+  "dimensions_m_xyz": [
+    0.86,
+    1.255,
+    12.0
+  ],
+  "bytes": 90244,
+  "triangles": 1476,
+  "sha256": "05e33c92cfd0297808c776721f690789353cd3ac60d75c26849126e96d677994",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

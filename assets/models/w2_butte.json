@@ -1,0 +1,17 @@
+{
+  "file": "w2_butte.glb",
+  "source": "art/blender/models/w2_butte.py",
+  "dimensions_m_xyz": [
+    160.0,
+    180.0,
+    94.57
+  ],
+  "bytes": 34896,
+  "triangles": 470,
+  "sha256": "6c82eebc79c5b60dd2b64a03b8f1ead96abc0913a561946a78fde55cee1b2d84",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Butte and satellite spire on the skyline, at least 1 km away."
+  }
+}

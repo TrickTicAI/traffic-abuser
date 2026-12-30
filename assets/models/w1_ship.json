@@ -1,0 +1,17 @@
+{
+  "file": "w1_ship.glb",
+  "source": "art/blender/models/w1_ship.py",
+  "dimensions_m_xyz": [
+    30.326,
+    30.85,
+    190.208
+  ],
+  "bytes": 556364,
+  "triangles": 7580,
+  "sha256": "1c020348b9dbac56a5279b29915536e49b73d59117ce4bee253bb4dd86dc6adb",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Moored in the distant harbour outside the course."
+  }
+}

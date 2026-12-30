@@ -1,0 +1,170 @@
+{
+  "kind": "w1_guard_rail_end",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "beam",
+      "type": "box",
+      "center": [
+        0.09,
+        0.6,
+        1.81
+      ],
+      "size": [
+        0.18,
+        0.4,
+        3.62
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cartridge",
+      "type": "box",
+      "center": [
+        0.3825,
+        0.606,
+        3.65
+      ],
+      "size": [
+        0.415,
+        0.366,
+        0.3
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_0",
+      "type": "box",
+      "center": [
+        0.0864,
+        0.6,
+        3.6987
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_1",
+      "type": "box",
+      "center": [
+        0.165,
+        0.6,
+        3.835
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_2",
+      "type": "box",
+      "center": [
+        0.3013,
+        0.6,
+        3.9136
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_3",
+      "type": "box",
+      "center": [
+        0.4587,
+        0.6,
+        3.9136
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_4",
+      "type": "box",
+      "center": [
+        0.595,
+        0.6,
+        3.835
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_5",
+      "type": "box",
+      "center": [
+        0.6736,
+        0.6,
+        3.6987
+      ],
+      "size": [
+        0.17,
+        0.38,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "anchor_0",
+      "type": "box",
+      "center": [
+        0.228,
+        0.345,
+        1.0
+      ],
+      "size": [
+        0.19,
+        0.69,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "anchor_1",
+      "type": "box",
+      "center": [
+        0.228,
+        0.345,
+        3.0
+      ],
+      "size": [
+        0.19,
+        0.69,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_guard_rail_end.py"
+}

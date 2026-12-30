@@ -1,0 +1,116 @@
+{
+  "file": "flatbed.glb",
+  "source": "art/blender/models/flatbed.py",
+  "dimensions_m_xyz": [
+    2.8,
+    3.451,
+    14.214
+  ],
+  "bytes": 867388,
+  "triangles": 13472,
+  "sha256": "c6f30d93392a72eade1346bd0f19786519741cf17f8c78b6f157a35355e261f8",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "closures": {
+      "under_deck_sides": 78,
+      "bottoms": 566
+    },
+    "tops": [
+      {
+        "top": "deck",
+        "worst_m": 0.021,
+        "at_xz": [
+          -1.2,
+          -2.08
+        ],
+        "ok": true
+      },
+      {
+        "top": "cab_roof",
+        "worst_m": 0.01,
+        "at_xz": [
+          -0.68,
+          -5.94
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_0",
+        "worst_m": 0.031,
+        "at_xz": [
+          0.55,
+          -3.63
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_1",
+        "worst_m": 0.031,
+        "at_xz": [
+          0.55,
+          -2.28
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_2",
+        "worst_m": 0.031,
+        "at_xz": [
+          0.18,
+          -0.88
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_3",
+        "worst_m": 0.031,
+        "at_xz": [
+          -0.55,
+          0.52
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_4",
+        "worst_m": 0.031,
+        "at_xz": [
+          -0.55,
+          1.92
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_5",
+        "worst_m": 0.031,
+        "at_xz": [
+          -0.55,
+          3.32
+        ],
+        "ok": true
+      },
+      {
+        "top": "crate_rear",
+        "worst_m": 0.031,
+        "at_xz": [
+          -0.18,
+          4.72
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

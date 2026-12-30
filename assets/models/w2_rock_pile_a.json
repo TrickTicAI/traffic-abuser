@@ -1,0 +1,30 @@
+{
+  "file": "w2_rock_pile_a.glb",
+  "source": "art/blender/models/w2_rock_pile_a.py",
+  "dimensions_m_xyz": [
+    7.2,
+    5.0,
+    12.0
+  ],
+  "bytes": 268488,
+  "triangles": 3864,
+  "sha256": "5a0080948a750b0cf5e227fee0dded66bc7462fcc032fdc6280e96ea78e479fe",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

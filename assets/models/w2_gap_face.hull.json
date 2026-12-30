@@ -1,0 +1,20 @@
+{
+  "kind": "w2_gap_face",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "no_collision": "Sheared concrete and exposed reinforcement are below the lip inside the road gap.",
+  "source": "art/blender/models/w2_gap_face.py"
+}

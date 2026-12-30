@@ -1,0 +1,467 @@
+{
+  "kind": "dump",
+  "mass_kg": 13500,
+  "center_of_mass": [
+    0.0,
+    1.11,
+    0.24
+  ],
+  "wheels": {
+    "half_track": 1.015,
+    "front_z": -3.78,
+    "rear_z": 3.55
+  },
+  "shapes": [
+    {
+      "name": "cab_shell",
+      "type": "prism",
+      "axis": "x",
+      "center": 0.0,
+      "depth": 2.34,
+      "outline": [
+        [
+          -1.5,
+          0.42
+        ],
+        [
+          -4.3,
+          0.42
+        ],
+        [
+          -4.4,
+          0.54
+        ],
+        [
+          -4.4,
+          1.05
+        ],
+        [
+          -4.06,
+          2.66
+        ],
+        [
+          -3.91,
+          2.84
+        ],
+        [
+          -3.72,
+          2.88
+        ],
+        [
+          -1.5,
+          2.88
+        ]
+      ]
+    },
+    {
+      "name": "sensor_brow",
+      "type": "box",
+      "center": [
+        0.0,
+        2.8,
+        -4.2
+      ],
+      "size": [
+        2.04,
+        0.16,
+        0.42
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cab_deck",
+      "type": "box",
+      "center": [
+        0.0,
+        2.99,
+        -3.0
+      ],
+      "size": [
+        2.4,
+        0.22,
+        3.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "chassis",
+      "type": "box",
+      "center": [
+        0.0,
+        0.72,
+        1.43
+      ],
+      "size": [
+        2.25,
+        0.5,
+        5.86
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_rail_-1",
+      "type": "box",
+      "center": [
+        -0.8,
+        1.12,
+        1.42
+      ],
+      "size": [
+        0.19,
+        0.34,
+        5.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_rail_1",
+      "type": "box",
+      "center": [
+        0.8,
+        1.12,
+        1.42
+      ],
+      "size": [
+        0.19,
+        0.34,
+        5.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_tie_0",
+      "type": "box",
+      "center": [
+        0.0,
+        1.05,
+        -1.21
+      ],
+      "size": [
+        1.68,
+        0.2,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_tie_1",
+      "type": "box",
+      "center": [
+        0.0,
+        1.05,
+        0.6
+      ],
+      "size": [
+        1.68,
+        0.2,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_tie_2",
+      "type": "box",
+      "center": [
+        0.0,
+        1.05,
+        2.09
+      ],
+      "size": [
+        1.68,
+        0.2,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "frame_tie_3",
+      "type": "box",
+      "center": [
+        0.0,
+        1.05,
+        4.13
+      ],
+      "size": [
+        1.68,
+        0.2,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "guard",
+      "type": "box",
+      "center": [
+        0.0,
+        0.5,
+        4.36
+      ],
+      "size": [
+        2.28,
+        0.38,
+        0.18
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "ram_saddle",
+      "type": "box",
+      "center": [
+        0.0,
+        1.077,
+        1.2
+      ],
+      "size": [
+        0.44,
+        0.24,
+        1.34
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "tray",
+      "type": "box",
+      "center": [
+        0.0,
+        1.605,
+        1.5
+      ],
+      "size": [
+        2.4,
+        0.19,
+        6.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "bed"
+    },
+    {
+      "name": "cheek_-1",
+      "type": "prism",
+      "axis": "x",
+      "center": -1.228,
+      "depth": 0.056,
+      "outline": [
+        [
+          -1.5,
+          1.65
+        ],
+        [
+          -1.23,
+          1.09
+        ],
+        [
+          -0.96,
+          1.01
+        ],
+        [
+          4.29,
+          1.01
+        ],
+        [
+          4.5,
+          1.17
+        ],
+        [
+          4.5,
+          1.88
+        ],
+        [
+          4.35,
+          1.97
+        ],
+        [
+          -1.36,
+          1.97
+        ],
+        [
+          -1.5,
+          1.9
+        ]
+      ],
+      "part": "bed"
+    },
+    {
+      "name": "cheek_1",
+      "type": "prism",
+      "axis": "x",
+      "center": 1.228,
+      "depth": 0.056,
+      "outline": [
+        [
+          -1.5,
+          1.65
+        ],
+        [
+          -1.23,
+          1.09
+        ],
+        [
+          -0.96,
+          1.01
+        ],
+        [
+          4.29,
+          1.01
+        ],
+        [
+          4.5,
+          1.17
+        ],
+        [
+          4.5,
+          1.88
+        ],
+        [
+          4.35,
+          1.97
+        ],
+        [
+          -1.36,
+          1.97
+        ],
+        [
+          -1.5,
+          1.9
+        ]
+      ],
+      "part": "bed"
+    },
+    {
+      "name": "hanging_flap",
+      "type": "prism",
+      "axis": "z",
+      "center": 4.37,
+      "depth": 0.1,
+      "outline": [
+        [
+          -1.18,
+          1.685
+        ],
+        [
+          -1.18,
+          1.14
+        ],
+        [
+          -1.01,
+          1.01
+        ],
+        [
+          1.01,
+          1.01
+        ],
+        [
+          1.18,
+          1.14
+        ],
+        [
+          1.18,
+          1.685
+        ]
+      ],
+      "part": "bed"
+    },
+    {
+      "name": "upper_clevis",
+      "type": "box",
+      "center": [
+        0.0,
+        1.43,
+        2.1
+      ],
+      "size": [
+        0.49,
+        0.18,
+        0.43
+      ],
+      "rot_x_deg": 0.0,
+      "part": "bed"
+    }
+  ],
+  "tops": [
+    {
+      "name": "cab",
+      "x0": -1.2,
+      "x1": 1.2,
+      "z0": -4.5,
+      "z1": -1.5,
+      "y0": 3.1,
+      "y1": 3.1
+    },
+    {
+      "name": "bed",
+      "x0": -1.2,
+      "x1": 1.2,
+      "z0": -1.5,
+      "z1": 4.5,
+      "y0": 1.7,
+      "y1": 1.7,
+      "part": "bed"
+    },
+    {
+      "name": "pad",
+      "x0": -1.2,
+      "x1": 1.2,
+      "z0": -1.5,
+      "z1": 0.5,
+      "y0": 1.7,
+      "y1": 1.7,
+      "part": "bed"
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "ram_outer": {
+      "pivot": [
+        0.0,
+        1.0,
+        0.6
+      ],
+      "motion": "rotate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": null,
+      "parent": null,
+      "note": "Aim along the line to the opposite ram eye."
+    },
+    "bed": {
+      "pivot": [
+        0.0,
+        1.7,
+        4.5
+      ],
+      "motion": "rotate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        0,
+        35
+      ],
+      "parent": null,
+      "note": "Rear hinge. Tip 30 degrees; kick 35."
+    },
+    "ram_inner": {
+      "pivot": [
+        0.0,
+        1.48,
+        2.1
+      ],
+      "motion": "rotate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": null,
+      "parent": "bed",
+      "note": "Aim along the line to the opposite ram eye."
+    }
+  },
+  "source": "art/blender/models/dump.py"
+}

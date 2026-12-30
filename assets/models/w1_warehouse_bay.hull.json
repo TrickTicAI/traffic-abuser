@@ -1,0 +1,259 @@
+{
+  "kind": "w1_warehouse_bay",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "shell",
+      "type": "prism",
+      "axis": "z",
+      "center": 0,
+      "depth": 12,
+      "outline": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          14.0,
+          0.0
+        ],
+        [
+          14.0,
+          9.0
+        ],
+        [
+          7.0,
+          11.0
+        ],
+        [
+          0.0,
+          9.0
+        ]
+      ]
+    },
+    {
+      "name": "ridge_vent",
+      "type": "box",
+      "center": [
+        5.13,
+        10.56,
+        0.0
+      ],
+      "size": [
+        1.05,
+        0.37,
+        2.49
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "downpipe",
+      "type": "box",
+      "center": [
+        -0.125,
+        4.43,
+        -5.84
+      ],
+      "size": [
+        0.17,
+        8.6,
+        0.17
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "guide_rail_-1",
+      "type": "box",
+      "center": [
+        -0.13,
+        3.04,
+        -2.2
+      ],
+      "size": [
+        0.26,
+        4.68,
+        0.25
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "dock_bumper_-1",
+      "type": "box",
+      "center": [
+        -0.25,
+        0.645,
+        -1.8
+      ],
+      "size": [
+        0.5,
+        0.69,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "guide_rail_1",
+      "type": "box",
+      "center": [
+        -0.13,
+        3.04,
+        2.2
+      ],
+      "size": [
+        0.26,
+        4.68,
+        0.25
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "dock_bumper_1",
+      "type": "box",
+      "center": [
+        -0.25,
+        0.645,
+        1.8
+      ],
+      "size": [
+        0.5,
+        0.69,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "leveller",
+      "type": "box",
+      "center": [
+        -0.255,
+        0.38,
+        0.0
+      ],
+      "size": [
+        0.51,
+        0.76,
+        4.84
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rubber_-1",
+      "type": "box",
+      "center": [
+        -0.44,
+        0.97,
+        -2.1
+      ],
+      "size": [
+        0.12,
+        0.6,
+        0.47
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "rubber_1",
+      "type": "box",
+      "center": [
+        -0.44,
+        0.97,
+        2.1
+      ],
+      "size": [
+        0.12,
+        0.6,
+        0.47
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_guard_-1",
+      "type": "box",
+      "center": [
+        -0.14,
+        1.76,
+        -2.3
+      ],
+      "size": [
+        0.26,
+        2.16,
+        0.43
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "portal_guard_1",
+      "type": "box",
+      "center": [
+        -0.14,
+        1.76,
+        2.3
+      ],
+      "size": [
+        0.26,
+        2.16,
+        0.43
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "dock_hood",
+      "type": "box",
+      "center": [
+        -0.29,
+        5.61,
+        0.0
+      ],
+      "size": [
+        0.58,
+        0.25,
+        5.42
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "lamp_socket",
+      "type": "box",
+      "center": [
+        -0.124,
+        5.32,
+        0.0
+      ],
+      "size": [
+        0.25,
+        0.33,
+        1.16
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "number_plate",
+      "type": "box",
+      "center": [
+        -0.07,
+        2.01,
+        3.05
+      ],
+      "size": [
+        0.14,
+        0.81,
+        0.6
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_warehouse_bay.py"
+}

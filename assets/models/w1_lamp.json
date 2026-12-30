@@ -1,0 +1,30 @@
+{
+  "file": "w1_lamp.glb",
+  "source": "art/blender/models/w1_lamp.py",
+  "dimensions_m_xyz": [
+    5.606,
+    12.252,
+    3.344
+  ],
+  "bytes": 112700,
+  "triangles": 1568,
+  "sha256": "e511dd040b4e1ef981fdb289a4530e08c6b34075280096ab6979c504bc0124bb",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

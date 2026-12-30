@@ -1,0 +1,36 @@
+{
+  "kind": "w2_boulder_ring",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "warn",
+      "kind": "warn",
+      "center": [
+        0.0,
+        0.015,
+        0.0
+      ],
+      "size": [
+        10.0,
+        0.03,
+        10.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "no_collision": "Projected boulder shadow and throw-radius warning on the target surface.",
+  "source": "art/blender/models/w2_boulder_ring.py"
+}

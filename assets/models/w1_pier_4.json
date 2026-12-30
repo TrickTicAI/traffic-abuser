@@ -1,0 +1,30 @@
+{
+  "file": "w1_pier_4.glb",
+  "source": "art/blender/models/w1_pier_4.py",
+  "dimensions_m_xyz": [
+    16.8,
+    32.2,
+    2.273
+  ],
+  "bytes": 98636,
+  "triangles": 1264,
+  "sha256": "b9b9c819ba3f70353646c06fc377d2322f43987f77bb8b17d39e43871c6a2a75",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

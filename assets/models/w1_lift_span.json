@@ -1,0 +1,30 @@
+{
+  "file": "w1_lift_span.glb",
+  "source": "art/blender/models/w1_lift_span.py",
+  "dimensions_m_xyz": [
+    15.0,
+    9.365,
+    12.0
+  ],
+  "bytes": 240100,
+  "triangles": 3256,
+  "sha256": "3ff1b6441d2b4bdffd511d9eb9b784e5da979094878d72b2bd66394ed2a238c5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

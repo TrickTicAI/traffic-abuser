@@ -1,0 +1,180 @@
+{
+  "kind": "w1_cone_row",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "foot_1",
+      "type": "box",
+      "center": [
+        0.0,
+        0.035,
+        -4.5
+      ],
+      "size": [
+        0.5,
+        0.07,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cone_1",
+      "type": "prism",
+      "axis": "z",
+      "center": -4.5,
+      "depth": 0.17,
+      "outline": [
+        [
+          -0.17,
+          0.07
+        ],
+        [
+          0.17,
+          0.07
+        ],
+        [
+          0.048,
+          0.9
+        ],
+        [
+          -0.048,
+          0.9
+        ]
+      ]
+    },
+    {
+      "name": "foot_2",
+      "type": "box",
+      "center": [
+        0.0,
+        0.035,
+        -1.5
+      ],
+      "size": [
+        0.5,
+        0.07,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cone_2",
+      "type": "prism",
+      "axis": "z",
+      "center": -1.5,
+      "depth": 0.17,
+      "outline": [
+        [
+          -0.17,
+          0.07
+        ],
+        [
+          0.17,
+          0.07
+        ],
+        [
+          0.048,
+          0.9
+        ],
+        [
+          -0.048,
+          0.9
+        ]
+      ]
+    },
+    {
+      "name": "foot_3",
+      "type": "box",
+      "center": [
+        0.0,
+        0.035,
+        1.5
+      ],
+      "size": [
+        0.5,
+        0.07,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cone_3",
+      "type": "prism",
+      "axis": "z",
+      "center": 1.5,
+      "depth": 0.17,
+      "outline": [
+        [
+          -0.17,
+          0.07
+        ],
+        [
+          0.17,
+          0.07
+        ],
+        [
+          0.048,
+          0.9
+        ],
+        [
+          -0.048,
+          0.9
+        ]
+      ]
+    },
+    {
+      "name": "foot_4",
+      "type": "box",
+      "center": [
+        0.0,
+        0.035,
+        4.5
+      ],
+      "size": [
+        0.5,
+        0.07,
+        0.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "cone_4",
+      "type": "prism",
+      "axis": "z",
+      "center": 4.5,
+      "depth": 0.17,
+      "outline": [
+        [
+          -0.17,
+          0.07
+        ],
+        [
+          0.17,
+          0.07
+        ],
+        [
+          0.048,
+          0.9
+        ],
+        [
+          -0.048,
+          0.9
+        ]
+      ]
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_cone_row.py"
+}

@@ -1,0 +1,186 @@
+{
+  "kind": "w1_toll_end",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -0.2,
+        4.4,
+        -5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fascia",
+      "type": "box",
+      "center": [
+        -0.2,
+        4.4,
+        5.89
+      ],
+      "size": [
+        2.0,
+        0.2,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "return_lip",
+      "type": "box",
+      "center": [
+        0.69,
+        4.4,
+        0.0
+      ],
+      "size": [
+        0.22,
+        0.2,
+        11.56
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "pillar_1",
+      "type": "box",
+      "center": [
+        0.45,
+        2.25,
+        -3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_1",
+      "type": "prism",
+      "axis": "x",
+      "center": 0.45,
+      "depth": 0.42,
+      "outline": [
+        [
+          -4.38,
+          4.5
+        ],
+        [
+          -4.38,
+          4.4
+        ],
+        [
+          -3.83,
+          3.96
+        ],
+        [
+          -3.17,
+          3.96
+        ],
+        [
+          -2.62,
+          4.4
+        ],
+        [
+          -2.62,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "pillar_2",
+      "type": "box",
+      "center": [
+        0.45,
+        2.25,
+        3.5
+      ],
+      "size": [
+        0.5,
+        4.5,
+        0.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "capital_2",
+      "type": "prism",
+      "axis": "x",
+      "center": 0.45,
+      "depth": 0.42,
+      "outline": [
+        [
+          2.62,
+          4.5
+        ],
+        [
+          2.62,
+          4.4
+        ],
+        [
+          3.17,
+          3.96
+        ],
+        [
+          3.83,
+          3.96
+        ],
+        [
+          4.38,
+          4.4
+        ],
+        [
+          4.38,
+          4.5
+        ]
+      ]
+    },
+    {
+      "name": "slab",
+      "type": "box",
+      "center": [
+        -0.2,
+        4.7,
+        0.0
+      ],
+      "size": [
+        2.0,
+        0.4,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "roof",
+      "x0": -1.2,
+      "x1": 0.8,
+      "z0": -6,
+      "z1": 6,
+      "y0": 4.9,
+      "y1": 4.9
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_toll_end.py"
+}

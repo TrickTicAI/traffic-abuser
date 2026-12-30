@@ -1,0 +1,17 @@
+{
+  "file": "w2_rock_net.glb",
+  "source": "art/blender/models/w2_rock_net.py",
+  "dimensions_m_xyz": [
+    7.365,
+    6.809,
+    4.182
+  ],
+  "bytes": 364396,
+  "triangles": 4938,
+  "sha256": "8e5024122ad58d6181b396db5ab1af1e49208cea77adda4a8ed20e69822a3ea5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Dispatch's release net is fixed to the rim 32 m above the road."
+  }
+}

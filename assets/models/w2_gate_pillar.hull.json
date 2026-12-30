@@ -1,0 +1,174 @@
+{
+  "kind": "w2_gate_pillar",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "gate_course_0",
+      "type": "box",
+      "center": [
+        8.0,
+        1.9,
+        0.0
+      ],
+      "size": [
+        16.0,
+        3.8,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_1",
+      "type": "box",
+      "center": [
+        7.86,
+        4.9,
+        0.0
+      ],
+      "size": [
+        15.48,
+        2.2,
+        11.6
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_2",
+      "type": "box",
+      "center": [
+        8.05,
+        10.5,
+        0.0
+      ],
+      "size": [
+        15.9,
+        5.0,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_3",
+      "type": "box",
+      "center": [
+        7.865,
+        13.75,
+        0.0
+      ],
+      "size": [
+        15.37,
+        1.5,
+        11.5
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_4",
+      "type": "box",
+      "center": [
+        8.11,
+        17.25,
+        0.0
+      ],
+      "size": [
+        15.58,
+        5.5,
+        11.2
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_5",
+      "type": "box",
+      "center": [
+        7.67,
+        22.0,
+        0.0
+      ],
+      "size": [
+        15.06,
+        4.0,
+        11.7
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_6",
+      "type": "box",
+      "center": [
+        7.96,
+        24.9,
+        0.0
+      ],
+      "size": [
+        15.88,
+        1.8,
+        11.88
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "gate_course_7",
+      "type": "box",
+      "center": [
+        7.385,
+        27.9,
+        0.0
+      ],
+      "size": [
+        14.23,
+        4.2,
+        10.8
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "tooth_foot",
+      "type": "box",
+      "center": [
+        13.41,
+        28.4,
+        3.585
+      ],
+      "size": [
+        5.02,
+        3.2,
+        4.49
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "painted_bed",
+      "type": "box",
+      "center": [
+        7.955,
+        7.0,
+        0.0
+      ],
+      "size": [
+        15.79,
+        2.0,
+        11.8
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "out_of_reach": {
+    "above_y": 30.0,
+    "reason": "The finish volume reaches 30 m. The crown rises above it."
+  },
+  "source": "art/blender/models/w2_gate_pillar.py"
+}

@@ -1,0 +1,17 @@
+{
+  "file": "hz_falling_girder.glb",
+  "source": "art/blender/models/hz_falling_girder.py",
+  "dimensions_m_xyz": [
+    7.2,
+    1.345,
+    0.88
+  ],
+  "bytes": 89736,
+  "triangles": 1172,
+  "sha256": "3589976d81fe4197a4174ba1020b9a02a634d93020d6776a3d9c303fbdb0dfd5",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

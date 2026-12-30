@@ -1,0 +1,155 @@
+{
+  "kind": "w1_sign_chevron",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "stake",
+      "type": "box",
+      "center": [
+        0.6007,
+        1.17,
+        -0.3044
+      ],
+      "size": [
+        0.16,
+        2.34,
+        0.16
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "foot",
+      "type": "box",
+      "center": [
+        0.6007,
+        0.045,
+        -0.3044
+      ],
+      "size": [
+        0.3,
+        0.105,
+        0.32
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "stake",
+      "type": "box",
+      "center": [
+        2.0666,
+        1.17,
+        0.2292
+      ],
+      "size": [
+        0.16,
+        2.34,
+        0.16
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "foot",
+      "type": "box",
+      "center": [
+        2.0666,
+        0.045,
+        0.2292
+      ],
+      "size": [
+        0.3,
+        0.105,
+        0.32
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "panel_0",
+      "type": "box",
+      "center": [
+        0.4179,
+        2.2,
+        -0.3283
+      ],
+      "size": [
+        0.4511,
+        0.8,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "panel_1",
+      "type": "box",
+      "center": [
+        0.8689,
+        2.2,
+        -0.1642
+      ],
+      "size": [
+        0.4511,
+        0.8,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "panel_2",
+      "type": "box",
+      "center": [
+        1.32,
+        2.2,
+        0.0
+      ],
+      "size": [
+        0.4511,
+        0.8,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "panel_3",
+      "type": "box",
+      "center": [
+        1.7711,
+        2.2,
+        0.1642
+      ],
+      "size": [
+        0.4511,
+        0.8,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "panel_4",
+      "type": "box",
+      "center": [
+        2.2221,
+        2.2,
+        0.3283
+      ],
+      "size": [
+        0.4511,
+        0.8,
+        0.15
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_sign_chevron.py"
+}

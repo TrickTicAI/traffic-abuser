@@ -1,0 +1,30 @@
+{
+  "file": "hz_roadblock_post.glb",
+  "source": "art/blender/models/hz_roadblock_post.py",
+  "dimensions_m_xyz": [
+    0.76,
+    3.515,
+    0.979
+  ],
+  "bytes": 179868,
+  "triangles": 2676,
+  "sha256": "d1b7a85449f570a32951ee918c2fa4329d73f5cf17c880e7072d2a35e9901edb",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

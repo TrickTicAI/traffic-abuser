@@ -1,0 +1,30 @@
+{
+  "file": "w2_rubble_wall_3.glb",
+  "source": "art/blender/models/w2_rubble_wall_3.py",
+  "dimensions_m_xyz": [
+    18.0,
+    8.282,
+    6.0
+  ],
+  "bytes": 322916,
+  "triangles": 4670,
+  "sha256": "705aec2eb113588e2d6aae1350578cbe7c91b45dfc6eb364ec4fd51711c8c0f2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

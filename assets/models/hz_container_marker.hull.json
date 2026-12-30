@@ -1,0 +1,35 @@
+{
+  "kind": "hz_container_marker",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [],
+  "tops": [],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "warn",
+      "kind": "warn",
+      "center": [
+        0.0,
+        2.4,
+        0.0
+      ],
+      "size": [
+        6.1,
+        4.8,
+        2.44
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "source": "art/blender/models/hz_container_marker.py"
+}

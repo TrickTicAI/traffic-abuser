@@ -1,0 +1,17 @@
+{
+  "file": "w2_rocks_small.glb",
+  "source": "art/blender/models/w2_rocks_small.py",
+  "dimensions_m_xyz": [
+    3.9,
+    0.571,
+    2.675
+  ],
+  "bytes": 27804,
+  "triangles": 330,
+  "sha256": "66404be2534fed6e0ddbda2f3b0d185d1f12b5ed857012909ba8aa6a9f9a120d",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Five loose stones on the outside of the rail."
+  }
+}

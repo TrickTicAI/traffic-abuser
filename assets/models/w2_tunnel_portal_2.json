@@ -1,0 +1,30 @@
+{
+  "file": "w2_tunnel_portal_2.glb",
+  "source": "art/blender/models/w2_tunnel_portal_2.py",
+  "dimensions_m_xyz": [
+    30.0,
+    20.0,
+    24.0
+  ],
+  "bytes": 188124,
+  "triangles": 2168,
+  "sha256": "0bc7f3b5bb12e95bf2e779f7113e395ac599921d9ae8b3d7b4dcaa64bb62082b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

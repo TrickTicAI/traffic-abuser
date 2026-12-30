@@ -1,0 +1,139 @@
+{
+  "file": "checkpoint_pad.glb",
+  "source": "art/blender/models/checkpoint_pad.py",
+  "dimensions_m_xyz": [
+    3.021,
+    6.3,
+    3.0
+  ],
+  "bytes": 307168,
+  "triangles": 4380,
+  "sha256": "63ae252ba2bd558c5c7aaaef63cbf908cb47b4c66219b78736c61cbd18b18c38",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "deck_2",
+        "worst_m": 0.015,
+        "at_xz": [
+          0.61,
+          -1.35
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_3",
+        "worst_m": 0.006,
+        "at_xz": [
+          -0.85,
+          -1.15
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_4",
+        "worst_m": 0.006,
+        "at_xz": [
+          -1.06,
+          -0.96
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_5",
+        "worst_m": 0.008,
+        "at_xz": [
+          -0.87,
+          -0.73
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_6",
+        "worst_m": 0.006,
+        "at_xz": [
+          -1.34,
+          -0.39
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_7",
+        "worst_m": 0.015,
+        "at_xz": [
+          0.0,
+          -0.1
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_8",
+        "worst_m": 0.015,
+        "at_xz": [
+          0.0,
+          0.1
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_9",
+        "worst_m": 0.006,
+        "at_xz": [
+          -1.34,
+          0.39
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_10",
+        "worst_m": 0.008,
+        "at_xz": [
+          0.87,
+          0.73
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_11",
+        "worst_m": 0.006,
+        "at_xz": [
+          1.06,
+          0.96
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_12",
+        "worst_m": 0.006,
+        "at_xz": [
+          -0.85,
+          1.15
+        ],
+        "ok": true
+      },
+      {
+        "top": "deck_13",
+        "worst_m": 0.015,
+        "at_xz": [
+          -0.61,
+          1.35
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

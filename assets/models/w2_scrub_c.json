@@ -1,0 +1,17 @@
+{
+  "file": "w2_scrub_c.glb",
+  "source": "art/blender/models/w2_scrub_c.py",
+  "dimensions_m_xyz": [
+    1.068,
+    1.518,
+    0.979
+  ],
+  "bytes": 23744,
+  "triangles": 292,
+  "sha256": "ff3e5ff483fc1a6064617cd35475ac4ea99413959b8401432da1a470e5592594",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Dry vegetation on the outer verge, beyond the paved surface."
+  }
+}

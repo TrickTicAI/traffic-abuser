@@ -1,0 +1,17 @@
+{
+  "file": "w1_lift_gate.glb",
+  "source": "art/blender/models/w1_lift_gate.py",
+  "dimensions_m_xyz": [
+    20.0,
+    41.83,
+    2.78
+  ],
+  "bytes": 374976,
+  "triangles": 5066,
+  "sha256": "63ccd9369a9fc1be96116f00c21849d0734e35287399843c1c241602ea729c59",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: The portal marks the finish plane. The player passes through its opening."
+  }
+}

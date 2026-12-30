@@ -1,0 +1,66 @@
+## Leave a marked roof before the boulder hits, then outrun the rockslide.
+extends RefCounted
+
+const Merge = preload("res://src/level/rolling_merge.gd")
+
+func define(b: LevelBuilder) -> void:
+	b.level("w2-03-rockfall", "Rockfall").world(2, 3).rules("build3")
+	b.idea("Leave a marked roof before the boulder hits, then outrun the rockslide.")
+	b.look("dry_run").music("w2").random_seed(203)
+	b.dress("canyon_right").dress("gorge", 220).dress("canyon_left", 535).dress("quarry", 820)
+	b.road().lanes(3).straight(570).arc(43, 110).straight(182).arc(-57, 108).straight(485) \
+		.gap("slide", 340, 387, "none") \
+		.upper("shelf", "right", 1, 177, 558, [[177, 0.4], [290, 0.4], [340, 2.2], [410, 0.4], [558, 0.4]])
+	b.stars(48, 50, 67).kill_depth(7)
+	b.dare("no-checkpoint", "Finish without a restart")
+	b.section("approach").at(40)
+	var m := Merge.new(b, 16, 45)
+	m.add("approach", "carrier", 2, 0).leaves("brake")
+	b.start_on("approach", 0)
+	b.extreme_beam(135, [2, 3], 2.4)
+	m.add("pit", "van", 2, 3.4).leaves("tip")
+	m.add("scout", "carrier", 3, 6.8, 5.9).leaves("tip")
+	b.coin_arc_on("arc_scout", "scout", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("target", "van", 2, 10.2).swerve(194, 3, -1, 1.5).leaves("brake")
+	m.add("shelf_run", "carrier", 4, 13.5).leaves("tip")
+	m.add("gate", "van", 4, 16.7).leaves("tip")
+	m.add("catch", "carrier", 4, 20.6).leaves("brake")
+	b.coin_arc_on("arc_catch", "catch", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("slab", "van", 3, 23.8, 5.5).leaves("tip")
+	m.add("haul", "carrier", 2, 26.3).leaves("tip")
+	m.add("out", "van", 1, 28.6).swerve(785, 2, -1, 1.5).leaves("brake")
+	m.add("return", "carrier", 2, 32.4).leaves("tip")
+	b.coin_arc_on("arc_return", "return", 0, -10, -3, 3, 4.5, 0.5)
+	m.add("chase", "van", 3, 35.8).leaves("tip")
+	m.add("grit", "carrier", 3, 39.2, 5.5).leaves("brake")
+	m.add("shale", "van", 2, 43.1).leaves("tip")
+	m.add("over", "carrier", 1, 46.8).leaves("tip")
+	b.coin_arc_on("arc_over", "over", 0, -10, -3, 3, 4.5, 0.5)
+	b.vehicle("outrider", "van", 1, 81, 16).off_map(138, "left", 1.6).leaves("tip")
+	b.hazard("debris", "rock_pile").at(277).lanes([1, 2]).param("height", 9).param("depth", 50)
+	b.finish(m.at("over", 1.2))
+
+	b.board("net", 92, "RINGS   /   LEAVE THE ROOF", "", [3])
+	b.board("bank", 347, "JUMP LEFT", "shelf")
+	b.hazard("first", "falling_object").at(210).lanes([2]).param("target", "pit#0").warn(3.55).on("easy", {"warn": 4.05})
+	b.event("loose").at_time(4.6).hazard("first", "fire")
+	b.vehicle("marked", "van", 1, 162, 10).leaves("tip")
+	b.hazard("chute", "falling_object").at(249).lanes([1]).param("stays", 0).param("size", 6.4).warn(3.55)
+	b.event("net_break").at_time(5.35).hazard("chute", "fire")
+	b.hazard("roll", "falling_object").at(905).lanes([3]).param("size", 4.5).param("roll", 7.0).warn(3.6)
+	b.event("rolling").when_player_passes(735).hazard("roll", "fire")
+	b.line("required", "safe").step(40, 2, "Pit road").step(155, 3, "Leave the ring").step(344, 4, "High shelf").step(558, 3, "Drop back")
+	b.line("coins", "fast").needs("Double jump").step(40, 2, "Pit road").step(410, 4, "Catch coins").step(912, 2, "Shale bend")
+	# Pickups (level rule: each opens a faster or riskier line; the safe line and three stars never need one).
+	# A Shield over the scout truck: one rock forgiven, a runner can keep to the road under the first rock
+	# and the chute instead of leaping for the shelf.
+	b.pickup("p_shield", "shield", 186.7, 3.02, 4.8)
+	# A Freeze on the grit carrier: held, the rolling rock lets a runner ride lane 3 through it.
+	b.pickup("p_freeze", "freeze", 890.7, 2.86, 4.8)
+	b.moment("signature", m.at("target", 0.6), "signature", "Leap right onto the shelf as the rock chute fills the road below")
+	b.event("intro").at_start().narrate("w2.l3.intro.a")
+	b.event("sprint").when_player_passes(m.at("over") - 135).music("last_stretch")
+	b.event("out").at_finish().narrate("w2.l3.finish.a")
+	b.say("w2.l3.intro.a", "spectator", "Rocks off the canyon wall. Shadow first, then the rock.")
+	b.say("w2.l3.finish.a", "spectator", "Every rock missed you. The trucks were less lucky.")
+	m.checkpoint("slab_stop", "slab", -1.2)

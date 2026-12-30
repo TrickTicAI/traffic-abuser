@@ -1,0 +1,40 @@
+{
+  "file": "w1_gantry_3.glb",
+  "source": "art/blender/models/w1_gantry_3.py",
+  "dimensions_m_xyz": [
+    17.1,
+    12.278,
+    2.83
+  ],
+  "bytes": 331624,
+  "triangles": 4367,
+  "sha256": "b91cf57e8b05e384971c2ef3309952ed27083679c38071ca5bb6eeff6b605a54",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "catwalk",
+        "worst_m": 0.0,
+        "at_xz": [
+          -7.5,
+          -0.94
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

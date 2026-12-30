@@ -1,0 +1,40 @@
+{
+  "file": "w2_tank.glb",
+  "source": "art/blender/models/w2_tank.py",
+  "dimensions_m_xyz": [
+    5.99,
+    16.0,
+    4.91
+  ],
+  "bytes": 164964,
+  "triangles": 2102,
+  "sha256": "3a43f444ca1c9d8710fb5323bc5e84677c6c2655face9b7b1e0ea2f04c4237d2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "tank_ridge",
+        "worst_m": 0.016,
+        "at_xz": [
+          -0.3,
+          -2.05
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

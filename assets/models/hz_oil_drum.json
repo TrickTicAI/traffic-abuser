@@ -1,0 +1,17 @@
+{
+  "file": "hz_oil_drum.glb",
+  "source": "art/blender/models/hz_oil_drum.py",
+  "dimensions_m_xyz": [
+    2.413,
+    1.834,
+    1.834
+  ],
+  "bytes": 170052,
+  "triangles": 2780,
+  "sha256": "62b518310982498558b1836086feb7359f708fcc82f2903b648cd8b59ab2d37a",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

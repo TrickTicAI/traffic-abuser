@@ -1,0 +1,17 @@
+{
+  "file": "w2_mark_kicker.glb",
+  "source": "art/blender/models/w2_mark_kicker.py",
+  "dimensions_m_xyz": [
+    3.04,
+    0.0,
+    9.0
+  ],
+  "bytes": 4820,
+  "triangles": 72,
+  "sha256": "688319a1c398f976ceed43b3af7976cd4631caa7e2058fd7e5d8325c18df4396",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Paint follows the ramp's driving surface."
+  }
+}

@@ -1,0 +1,12 @@
+{
+ "id": "death.crush.01",
+ "speaker": "spectator",
+ "text": "Crushed. Never stand between two trucks.",
+ "voice": "cedar",
+ "model": "gpt-4o-mini-tts-2025-12-15",
+ "instruction": "A pirate late-night radio commentator, fifty-five to sixty-five, low to middle register with some grain: a late-night radio voice, not a stadium announcer. American English. Short declarative sentences, dry humour stated plainly, no laughter, no smile in the voice by default. It is three in the morning, you have done this for years and you like this runner; say it quietly and mean it. Right after a wipeout: deadpan, sympathetic, quick.",
+ "generated": "2026-12-07",
+ "seconds": 2.695,
+ "provisional": true,
+ "note": "AI-generated voice (OpenAI text to speech)"
+}

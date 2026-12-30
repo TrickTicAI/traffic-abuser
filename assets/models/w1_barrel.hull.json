@@ -1,0 +1,50 @@
+{
+  "kind": "w1_barrel",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "drum",
+      "type": "box",
+      "center": [
+        0.0,
+        0.4375,
+        0.0
+      ],
+      "size": [
+        0.4653,
+        0.875,
+        0.4653
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "flasher",
+      "type": "box",
+      "center": [
+        0.0,
+        0.984,
+        0.073
+      ],
+      "size": [
+        0.22,
+        0.232,
+        0.11
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_barrel.py"
+}

@@ -1,0 +1,1257 @@
+{
+  "kind": "w1_lift_leaf",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "moving_road",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.225,
+        -20.0
+      ],
+      "size": [
+        13.2,
+        0.45,
+        40.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lower_chord",
+      "type": "box",
+      "center": [
+        -7.2,
+        -0.1,
+        -20.0
+      ],
+      "size": [
+        0.6,
+        0.57,
+        40.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        -6.7,
+        0.15,
+        -20.0
+      ],
+      "size": [
+        0.2,
+        0.52,
+        40.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "upper_chord",
+      "type": "box",
+      "center": [
+        -7.2,
+        4.305,
+        -20.0
+      ],
+      "size": [
+        0.57,
+        0.39,
+        40.0625
+      ],
+      "rot_x_deg": -4.294501410276394,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.6,
+        -38.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.5644
+      ],
+      "rot_x_deg": -41.09145570554057,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.6,
+        -34.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.5644
+      ],
+      "rot_x_deg": 41.09145570554057,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.9,
+        -30.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.9793
+      ],
+      "rot_x_deg": -46.30195267257889,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.9,
+        -26.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.9793
+      ],
+      "rot_x_deg": 46.30195267257889,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.2,
+        -22.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.429
+      ],
+      "rot_x_deg": -50.680890817965974,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.2,
+        -18.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.429
+      ],
+      "rot_x_deg": 50.680890817965974,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.5,
+        -14.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.9054
+      ],
+      "rot_x_deg": -54.372092708579075,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.5,
+        -10.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.9054
+      ],
+      "rot_x_deg": 54.372092708579075,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.8,
+        -6.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.4026
+      ],
+      "rot_x_deg": -57.501354055520366,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.8,
+        -2.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.4026
+      ],
+      "rot_x_deg": 57.501354055520366,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.48,
+        -36.0
+      ],
+      "size": [
+        0.22,
+        2.96,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.78,
+        -28.0
+      ],
+      "size": [
+        0.22,
+        3.56,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.08,
+        -20.0
+      ],
+      "size": [
+        0.22,
+        4.16,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.38,
+        -12.0
+      ],
+      "size": [
+        0.22,
+        4.76,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.68,
+        -4.0
+      ],
+      "size": [
+        0.22,
+        5.36,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.83,
+        -38.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        3.13,
+        -34.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        3.43,
+        -30.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        3.73,
+        -26.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        4.03,
+        -22.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        4.33,
+        -18.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        4.63,
+        -14.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        4.93,
+        -10.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.23,
+        -6.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        -7.2,
+        5.53,
+        -2.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "end_post",
+      "type": "box",
+      "center": [
+        -7.2,
+        1.4166,
+        -39.69
+      ],
+      "size": [
+        0.56,
+        2.8333,
+        0.51
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "end_post",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.8934,
+        -0.31
+      ],
+      "size": [
+        0.56,
+        5.7867,
+        0.51
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lower_chord",
+      "type": "box",
+      "center": [
+        7.2,
+        -0.1,
+        -20.0
+      ],
+      "size": [
+        0.6,
+        0.57,
+        40.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "kerb",
+      "type": "box",
+      "center": [
+        6.7,
+        0.15,
+        -20.0
+      ],
+      "size": [
+        0.2,
+        0.52,
+        40.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "upper_chord",
+      "type": "box",
+      "center": [
+        7.2,
+        4.305,
+        -20.0
+      ],
+      "size": [
+        0.57,
+        0.39,
+        40.0625
+      ],
+      "rot_x_deg": -4.294501410276394,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        1.6,
+        -38.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.5644
+      ],
+      "rot_x_deg": -41.09145570554057,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        1.6,
+        -34.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.5644
+      ],
+      "rot_x_deg": 41.09145570554057,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        1.9,
+        -30.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.9793
+      ],
+      "rot_x_deg": -46.30195267257889,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        1.9,
+        -26.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        4.9793
+      ],
+      "rot_x_deg": 46.30195267257889,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.2,
+        -22.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.429
+      ],
+      "rot_x_deg": -50.680890817965974,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.2,
+        -18.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.429
+      ],
+      "rot_x_deg": 50.680890817965974,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.5,
+        -14.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.9054
+      ],
+      "rot_x_deg": -54.372092708579075,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.5,
+        -10.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        5.9054
+      ],
+      "rot_x_deg": 54.372092708579075,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.8,
+        -6.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.4026
+      ],
+      "rot_x_deg": -57.501354055520366,
+      "part": "leaf"
+    },
+    {
+      "name": "warren_diagonal",
+      "type": "box",
+      "center": [
+        7.2,
+        2.8,
+        -2.0
+      ],
+      "size": [
+        0.42,
+        0.52,
+        6.4026
+      ],
+      "rot_x_deg": 57.501354055520366,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        1.48,
+        -36.0
+      ],
+      "size": [
+        0.22,
+        2.96,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        1.78,
+        -28.0
+      ],
+      "size": [
+        0.22,
+        3.56,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        2.08,
+        -20.0
+      ],
+      "size": [
+        0.22,
+        4.16,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        2.38,
+        -12.0
+      ],
+      "size": [
+        0.22,
+        4.76,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "vertical_tie",
+      "type": "box",
+      "center": [
+        7.2,
+        2.68,
+        -4.0
+      ],
+      "size": [
+        0.22,
+        5.36,
+        0.23
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        2.83,
+        -38.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        3.13,
+        -34.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        3.43,
+        -30.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        3.73,
+        -26.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        4.03,
+        -22.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        4.33,
+        -18.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        4.63,
+        -14.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        4.93,
+        -10.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.23,
+        -6.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "lamp_saddle",
+      "type": "box",
+      "center": [
+        7.2,
+        5.53,
+        -2.0
+      ],
+      "size": [
+        0.6,
+        0.43,
+        0.93
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "end_post",
+      "type": "box",
+      "center": [
+        7.2,
+        1.4166,
+        -39.69
+      ],
+      "size": [
+        0.56,
+        2.8333,
+        0.51
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "end_post",
+      "type": "box",
+      "center": [
+        7.2,
+        2.8934,
+        -0.31
+      ],
+      "size": [
+        0.56,
+        5.7867,
+        0.51
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -1.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -5.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -9.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -13.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -17.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -21.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -25.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -29.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -33.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "transverse_floorbeam",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.65,
+        -37.9
+      ],
+      "size": [
+        14.6,
+        0.57,
+        0.32
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "longitudinal_stringer",
+      "type": "box",
+      "center": [
+        -3.8,
+        -0.72,
+        -20.0
+      ],
+      "size": [
+        0.28,
+        0.55,
+        39.8
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "longitudinal_stringer",
+      "type": "box",
+      "center": [
+        3.8,
+        -0.72,
+        -20.0
+      ],
+      "size": [
+        0.28,
+        0.55,
+        39.8
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "striped_nose",
+      "type": "box",
+      "center": [
+        0.0,
+        -0.38,
+        -39.75
+      ],
+      "size": [
+        15.0,
+        0.65,
+        0.35
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "tip_repeater",
+      "type": "box",
+      "center": [
+        -7.2,
+        2.7,
+        -39.7
+      ],
+      "size": [
+        0.6,
+        0.68,
+        0.54
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    },
+    {
+      "name": "tip_repeater",
+      "type": "box",
+      "center": [
+        7.2,
+        2.7,
+        -39.7
+      ],
+      "size": [
+        0.6,
+        0.68,
+        0.54
+      ],
+      "rot_x_deg": 0.0,
+      "part": "leaf"
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "leaf": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "motion": "rotate",
+      "axis": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "range": [
+        0,
+        45
+      ],
+      "parent": null,
+      "note": "Entire model rotates with the road, lifting its -z tip."
+    }
+  },
+  "source": "art/blender/models/w1_lift_leaf.py"
+}

@@ -1,0 +1,57 @@
+## After Hours • Clock In. The quay is flooded. Sprint along the opposite
+## loading arm and clear a scanner as the last ferry truck drops away.
+extends RefCounted
+
+const Merge = preload("res://src/level/rolling_merge.gd")
+
+func define(b: LevelBuilder) -> void:
+	b.level("w1-09-black-tide", "Black Tide").after_hours(1).rules("build3")
+	b.idea("Jump left onto the loading arm. Run above the flood and drop right before the pier ends.")
+	b.look("night_port").music("w1").random_seed(109)
+	b.dress("container_yard").dress("viaduct_water", 270).dress("port_approach", 760)
+	b.road().lanes(3).straight(145).arc(-38, 115).straight(816).arc(47, 104).straight(274) \
+		.gap("flood", 482, 611, "water") \
+		.upper("loading_arm", "left", 1, 288, 738, [[288, 0.4], [388, 0.4], [530, 2.5], [648, 2.5], [738, 0.5]], 3.2)
+	b.stars(48, 53, 68).kill_depth(7)
+	b.ranks(0, 5000, 8500, 12000)
+	b.dare("coin-line", "Take the four coins above the flood", "flood_arc")
+	b.section("yard").at(40)
+	var m := Merge.new(b, 16, 45)
+	m.add("dispatch", "carrier", 3, 0).leaves("brake")
+	b.start_on("dispatch", 0)
+	m.add("fork", "van", 2, 3.4, 5.3).leaves("tip")
+	m.add("sealed", "carrier", 3, 6.8, 5.5).leaves("tip")
+	m.add("customs", "van", 2, 10.2).leaves("tip")
+	m.add("pier", "carrier", 1, 13.6).leaves("brake")
+	m.add("cut", "van", 1, 17, 7.1).leaves("road_end")
+	m.add("arm", "carrier", 0, 20.4).leaves("tip")
+	m.add("hook", "van", 0, 23.8, 5.5).leaves("tip")
+	m.add("ferry", "carrier", 0, 26.3, 5.5).leaves("brake")
+	m.add("mast", "van", 0, 28.6).leaves("tip")
+	m.add("catch", "carrier", 1, 32.3, 7.0).leaves("tip")
+	m.add("bank", "van", 2, 35.9).leaves("tip")
+	m.add("return", "carrier", 3, 39.4).leaves("brake")
+	m.add("clock", "van", 2, 43.1, 5.4).leaves("tip")
+	m.add("exit", "carrier", 1, 46.8).leaves("tip")
+	b.finish(m.at("exit", 1.2))
+	b.vehicle("lost", "van", 2, 298, 11).leaves("road_end")
+	b.board("left", 270, "FLOOD   /   LEFT TO PIER", "", [1, 2])
+	b.board("right", 552, "DROP  >>", "loading_arm")
+	b.board("last_van", 634, "RIGHT   >>", "loading_arm")
+	m.scanner("quay_light", "pier", 358, [1, 2], 4.1, 0.35)
+	m.scanner("clock_light", "bank", 747, [1, 2], 3.85, 0.35)
+	b.extreme_beam(162, [2, 3], 4.5)
+	# Shield on the sealed truck for a late cut through the pier scanner.
+	b.pickup("p_shield", "shield", m.at("sealed"), 3, 4.8)
+	# Take the bank coins while cutting straight from the catch to the van.
+	b.pickup("p_magnet", "coin_magnet", m.at("catch"), 1, 4.8)
+	b.coin_arc_on("fork_arc", "sealed", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("pier_arc", "pier", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("flood_arc", "ferry", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("bank_arc", "catch", 0, -10, -3, 4, 4.5, 0.5)
+	b.coin_arc_on("end_arc", "exit", 0, -10, -3, 4, 4.5, 0.5)
+	b.line("required", "safe").step(40, 3, "Gate").step(238, 2, "Customs").step(308, 1, "Left").step(411, 0, "Loading arm").step(693, 1, "Bank")
+	b.line("coins", "fast").needs("Double jump").step(40, 3, "Gate").step(587, 0, "Jump the beam").step(705, 1, "Drop right")
+	b.moment("signature", m.at("mast", 0.4), "signature", "Take the last van and jump right off the loading arm over the flood")
+	b.event("sprint").when_player_passes(850).music("last_stretch")
+	m.checkpoint("pier_stop", "hook", -1.2)

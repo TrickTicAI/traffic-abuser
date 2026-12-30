@@ -1,0 +1,30 @@
+{
+  "file": "w1_beacon_post.glb",
+  "source": "art/blender/models/w1_beacon_post.py",
+  "dimensions_m_xyz": [
+    2.0,
+    3.43,
+    0.64
+  ],
+  "bytes": 68112,
+  "triangles": 1176,
+  "sha256": "a69036169567ccbb6d23f3d0e1cb17294095a34ae423f11cdcc0971fb82958c3",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

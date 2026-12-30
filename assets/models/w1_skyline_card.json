@@ -1,0 +1,17 @@
+{
+  "file": "w1_skyline_card.glb",
+  "source": "art/blender/models/w1_skyline_card.py",
+  "dimensions_m_xyz": [
+    1200.0,
+    307.812,
+    0.0
+  ],
+  "bytes": 766220,
+  "triangles": 2,
+  "sha256": "a060162aa61856c7785b95abaa3848a0773c60fed6bfae656232545c93b2bca5",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Distant image plane 1.5 km beyond the road."
+  }
+}

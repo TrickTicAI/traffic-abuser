@@ -1,0 +1,40 @@
+{
+  "file": "w1_toll_plaza_3.glb",
+  "source": "art/blender/models/w1_toll_plaza_3.py",
+  "dimensions_m_xyz": [
+    14.8,
+    5.0,
+    16.0
+  ],
+  "bytes": 756144,
+  "triangles": 9820,
+  "sha256": "7d55ccea3b2447f32a01d619ce323c41139c0e2abcacb02ced8c9a0447a4b403",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.008,
+        "at_xz": [
+          -3.65,
+          -5.29
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,67 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      full:
+        description: Run every headless test (about two hours of machine time)
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  GODOT_VERSION: 4.7.2-stable
+  GODOT_SHA512: 9aa00f7a605200940bce3027a567b782f49bd8e940dd06ae9e987bd65aee1b1467edd56ed84fcdcbdd44354bf613bdbb4e5d2913e925850368e150c59ed54c65
+
+jobs:
+  check:
+    name: Check
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Godot
+        run: .github/install-godot.sh
+      - name: Every test runs in exactly one shard
+        run: python3 tests/shard.py check
+      - name: Core headless tests
+        env:
+          TA_ONLY: >-
+            smoke models feel hands hulls movement_table solid checkpoints tracks
+            save_versions ui/menus ui/build_list ui/run readme
+            level/test_builder level/test_validator level/test_bot_levels_0
+            look/test_dressing audio
+        run: tests/run-headless.sh
+
+  full:
+    name: Full suite (${{ matrix.shard }}/8)
+    if: inputs.full
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    env:
+      TA_SHARDS: 8
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4, 5, 6, 7, 8]
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Install Godot
+        run: .github/install-godot.sh
+      - name: Headless tests
+        env:
+          TA_SHARD: ${{ matrix.shard }}/${{ env.TA_SHARDS }}
+        run: tests/run-headless.sh

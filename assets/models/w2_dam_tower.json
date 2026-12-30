@@ -1,0 +1,17 @@
+{
+  "file": "w2_dam_tower.glb",
+  "source": "art/blender/models/w2_dam_tower.py",
+  "dimensions_m_xyz": [
+    15.89,
+    26.0,
+    8.981
+  ],
+  "bytes": 352236,
+  "triangles": 4604,
+  "sha256": "19d2a40f63a22301d4134f0fd918d024eecdf8c9dfb71d9246351a7479a298c2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Intake tower stands off the road in the reservoir."
+  }
+}

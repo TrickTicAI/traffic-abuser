@@ -1,0 +1,17 @@
+{
+  "file": "w1_tower_a.glb",
+  "source": "art/blender/models/w1_tower_a.py",
+  "dimensions_m_xyz": [
+    30.0,
+    96.91,
+    30.0
+  ],
+  "bytes": 92608,
+  "triangles": 1284,
+  "sha256": "868964b612783d380dc9a1794a19b9d207c7daa0dfc096a7a71504a64af961c0",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Office district beyond the viaduct."
+  }
+}

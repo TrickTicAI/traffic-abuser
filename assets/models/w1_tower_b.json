@@ -1,0 +1,17 @@
+{
+  "file": "w1_tower_b.glb",
+  "source": "art/blender/models/w1_tower_b.py",
+  "dimensions_m_xyz": [
+    48.0,
+    60.07,
+    16.78
+  ],
+  "bytes": 212616,
+  "triangles": 2808,
+  "sha256": "ea36d9e9e89ad89d1d78365a46bc243e29fd64bb690194bb32db951cdd8b24e8",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Residential slab beyond the viaduct."
+  }
+}

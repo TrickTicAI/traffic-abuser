@@ -1,0 +1,177 @@
+{
+  "kind": "w1_low_beam_end",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "saddle",
+      "type": "box",
+      "center": [
+        0.0,
+        5.035,
+        0.0
+      ],
+      "size": [
+        0.59,
+        0.18,
+        0.66
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "clevis_ear",
+      "type": "prism",
+      "axis": "z",
+      "center": -0.21,
+      "depth": 0.15,
+      "outline": [
+        [
+          -0.145,
+          5.07
+        ],
+        [
+          0.145,
+          5.07
+        ],
+        [
+          0.215,
+          5.14
+        ],
+        [
+          0.215,
+          5.4
+        ],
+        [
+          0.145,
+          5.47
+        ],
+        [
+          -0.145,
+          5.47
+        ],
+        [
+          -0.215,
+          5.4
+        ],
+        [
+          -0.215,
+          5.14
+        ]
+      ]
+    },
+    {
+      "name": "clevis_ear",
+      "type": "prism",
+      "axis": "z",
+      "center": 0.21,
+      "depth": 0.15,
+      "outline": [
+        [
+          -0.145,
+          5.07
+        ],
+        [
+          0.145,
+          5.07
+        ],
+        [
+          0.215,
+          5.14
+        ],
+        [
+          0.215,
+          5.4
+        ],
+        [
+          0.145,
+          5.47
+        ],
+        [
+          -0.145,
+          5.47
+        ],
+        [
+          -0.215,
+          5.4
+        ],
+        [
+          -0.215,
+          5.14
+        ]
+      ]
+    },
+    {
+      "name": "pin",
+      "type": "box",
+      "center": [
+        0.0,
+        5.3,
+        0.0
+      ],
+      "size": [
+        0.17,
+        0.18,
+        0.64
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "drop_link",
+      "type": "box",
+      "center": [
+        0.0,
+        6.1,
+        0.0
+      ],
+      "size": [
+        0.22,
+        1.72,
+        0.22
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "upper_socket",
+      "type": "box",
+      "center": [
+        0.0,
+        6.99,
+        0.0
+      ],
+      "size": [
+        0.38,
+        0.31,
+        0.39
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "mounting_flange",
+      "type": "box",
+      "center": [
+        0.0,
+        7.135,
+        0.0
+      ],
+      "size": [
+        0.64,
+        0.13,
+        0.59
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/w1_low_beam_end.py"
+}

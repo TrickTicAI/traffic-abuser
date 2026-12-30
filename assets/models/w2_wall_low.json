@@ -1,0 +1,30 @@
+{
+  "file": "w2_wall_low.glb",
+  "source": "art/blender/models/w2_wall_low.py",
+  "dimensions_m_xyz": [
+    10.0,
+    12.0,
+    24.0
+  ],
+  "bytes": 142532,
+  "triangles": 1623,
+  "sha256": "45e7bc12336c12e29c5a608aedf1865d8ca091523914c73f729bd142e3c11181",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

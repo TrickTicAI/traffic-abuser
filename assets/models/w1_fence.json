@@ -1,0 +1,30 @@
+{
+  "file": "w1_fence.glb",
+  "source": "art/blender/models/w1_fence.py",
+  "dimensions_m_xyz": [
+    0.93,
+    3.31,
+    12.0
+  ],
+  "bytes": 98744,
+  "triangles": 1384,
+  "sha256": "ff695c919c4b1e592167f81db5be9e410cf1087d1f8df5ab7d9f524d17015c90",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

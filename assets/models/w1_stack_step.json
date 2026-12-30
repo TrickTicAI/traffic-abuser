@@ -1,0 +1,58 @@
+{
+  "file": "w1_stack_step.glb",
+  "source": "art/blender/models/w1_stack_step.py",
+  "dimensions_m_xyz": [
+    2.44,
+    7.8,
+    18.5
+  ],
+  "bytes": 214048,
+  "triangles": 2928,
+  "sha256": "fea5600241d0202e0ca1a6f80d7e4f60bb8c9059e84e608b7f24fb404bbb65b6",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "step_1",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.8,
+          3.87
+        ],
+        "ok": true
+      },
+      {
+        "top": "step_2",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.8,
+          -2.33
+        ],
+        "ok": true
+      },
+      {
+        "top": "step_3",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.8,
+          -8.53
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

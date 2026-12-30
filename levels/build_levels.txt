@@ -1,0 +1,26 @@
+# The build list: the levels an exported build lets the menus start, one level
+# id per line. A level not on it shows "Not in this build yet" and is locked,
+# exactly as a level held back from the build (LevelBuilder.hold_back) is.
+# An absent or empty list (only comments) opens every level.
+#
+# Only the exported game reads this file (src/ui/ui_data.gd, UiData.BUILD_LIST);
+# the editor, the tests, the bot suites, --level starts and the tools ignore it.
+# the release checks prints it in VERSION.txt.
+w1-01-clock-in
+w1-02-fast-lane
+w1-03-spill
+w1-04-double-decker
+w1-05-toll
+w1-06-contraflow
+w1-07-tanker-run
+w1-08-last-exit
+w1-09-black-tide
+w2-01-dust-off
+w2-02-tipper
+w2-03-rockfall
+w2-04-narrows
+w2-05-bridge-out
+w2-06-devils-draft
+w2-07-terraces
+w2-08-dam-run
+w2-09-freefall

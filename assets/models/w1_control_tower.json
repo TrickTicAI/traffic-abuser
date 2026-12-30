@@ -1,0 +1,30 @@
+{
+  "file": "w1_control_tower.glb",
+  "source": "art/blender/models/w1_control_tower.py",
+  "dimensions_m_xyz": [
+    14.0,
+    43.03,
+    10.193
+  ],
+  "bytes": 704804,
+  "triangles": 9712,
+  "sha256": "7a3a496f3c90a0951ad0e847194a8a176c7f64e9c40d83ae079f954ef979c0be",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

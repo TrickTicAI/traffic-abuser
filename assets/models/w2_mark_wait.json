@@ -1,0 +1,17 @@
+{
+  "file": "w2_mark_wait.glb",
+  "source": "art/blender/models/w2_mark_wait.py",
+  "dimensions_m_xyz": [
+    3.38,
+    0.0,
+    12.0
+  ],
+  "bytes": 9668,
+  "triangles": 232,
+  "sha256": "0a61907d2ac8adf8a272bff89a68450499bc341879b2fd3f909b2c46956d51dc",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Paint stencil on the pier road surface."
+  }
+}

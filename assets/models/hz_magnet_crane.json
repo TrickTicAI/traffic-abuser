@@ -1,0 +1,30 @@
+{
+  "file": "hz_magnet_crane.glb",
+  "source": "art/blender/models/hz_magnet_crane.py",
+  "dimensions_m_xyz": [
+    15.36,
+    10.125,
+    6.4
+  ],
+  "bytes": 592964,
+  "triangles": 9294,
+  "sha256": "ddec24b6a46f423953a439d4891544b0cc582d5580e7c5c15af7f223752c63ee",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

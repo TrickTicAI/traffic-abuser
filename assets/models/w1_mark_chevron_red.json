@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_chevron_red.glb",
+  "source": "art/blender/models/w1_mark_chevron_red.py",
+  "dimensions_m_xyz": [
+    3.2,
+    0.0,
+    10.42
+  ],
+  "bytes": 5224,
+  "triangles": 63,
+  "sha256": "a6fca996125688afd13e740651e83dd3777f65aaf6cafa60a3790e02b83304a3",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

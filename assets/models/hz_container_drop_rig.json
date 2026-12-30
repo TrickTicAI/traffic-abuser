@@ -1,0 +1,17 @@
+{
+  "file": "hz_container_drop_rig.glb",
+  "source": "art/blender/models/hz_container_drop_rig.py",
+  "dimensions_m_xyz": [
+    13.796,
+    9.55,
+    3.618
+  ],
+  "bytes": 295596,
+  "triangles": 4068,
+  "sha256": "f560d1b1a8a2b80ea042c0f7adf04d942bbf790d817f297c1ae3dc6dc6a2ac06",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "file": "w2_mesa_b.glb",
+  "source": "art/blender/models/w2_mesa_b.py",
+  "dimensions_m_xyz": [
+    800.0,
+    110.0,
+    386.0
+  ],
+  "bytes": 54028,
+  "triangles": 722,
+  "sha256": "1a44f0f28efe42fa490f8031550793d7c2fe92cabc3d30b84f7ce9f42c46ee04",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Horizon mesa placed 1–3 km from the highway."
+  }
+}

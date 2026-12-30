@@ -1,0 +1,203 @@
+# Seconds each suite test takes on a GitHub runner, for tests/shard.py.
+# The larger of two green main runs (47745775851, 47743570403; 2026-12-07).
+# The level/test_levels_N and level/test_contraflow lines are from a local run on
+# 2026-12-07, scaled so that the five levels the one old line held add up to its
+# 367 s; slot 7 is empty until Last Exit lands and is given the default.
+# A test missing here costs 60 s. Refresh from a shard log's TA_TIME lines.
+smoke 5
+models 11
+hazard_models 1
+feel 2
+# hands: 85 s on a local cluster runner (2026-12-08, check 74cdf10b) since the test plays a seeded input
+# storm and a bot run; refresh from the first green shard log.
+hands 85
+hand_moments 12
+hulls 10
+movement_table 2
+roof_chain 3
+driver_input 3
+edge_jumps 40
+left_body_freed 5
+never_inside 86
+solid 18
+checkpoints 87
+level/hazards3/test_clock_in_threats 17
+level/upper/test_road_shell 20
+level/upper/test_clock_support 26
+# The contact lines and the two look lines: the first green shard log with them (run 48218496353, 2026-12-09).
+contact_faces 47
+contact_faces_2 75
+contact_faces_3 60
+contact_faces_4 124
+contact_roadside 68
+look/test_dressing 253
+look/test_look 100
+# look/test_signal_palette: 6 s on the shared validation runner (2026-12-16).
+look/test_signal_palette 8
+tracks 124
+ui/menus 1
+ui/best_times 1
+ui/build_list 2
+ui/slow_notice 1
+ui/menu_bot 30
+ui/run 5
+ui/loading 10
+readme 1
+hud_layout 3
+save_versions 1
+ui/first_run 1
+# the first-run screen; the gamepad (1-1 played on a pad plus the lab), from a local run (2026-12-16).
+ui/first_launch 3
+pad_input 120
+teach_prompts 30
+ui/loop 3
+abilities 5
+collectibles 3
+level/test_builder 1
+level/test_catalog 1
+level/test_plan 12
+level/test_crash 2
+level/test_reach 1
+level/test_tuning 80
+level/test_upper 30
+# test_last_exit: the lift bridge on its fixture (tests/level/fixtures/lift_last_exit.gd), the short ride; ~25 s locally (2026-12-09).
+level/test_last_exit 30
+# test_lift_bot: one bot run on the lift fixture from cp_lift, 37 s on the validation runner (2026-12-09).
+level/test_lift_bot 45
+level/test_quay_restart 40
+level/test_transfer 150
+level/test_updraft 87
+# test_lift_last_truck: the last-truck fixture's plan checks and one bot run from the start, 13 s locally (2026-12-09).
+level/test_lift_last_truck 30
+level/test_spill 18
+level/test_contraflow 90
+level/crossing/test_plan 3
+level/crossing/test_reach 3
+level/crossing/test_routes 4
+level/crossing/test_findings 5
+level/crossing/test_map 3
+level/test_toll 9
+# World 2 measured with the Faster rebuild on the cluster (2026-12-14).
+level/w2/test_board 2
+level/w2/test_taper 13
+level/w2/test_panel 1
+level/w2/test_04_narrows 25
+level/test_map 53
+level/test_validator 129
+# test_rules: 52 s on a local machine with the hold merged (2026-12-09), plus three report-tool runs; a guess for a runner until a shard log has it.
+level/test_rules 80
+level/test_levels_0 26
+level/test_levels_1 31
+level/test_levels_2 85
+level/test_levels_3 164
+level/test_levels_4 62
+level/test_levels_5 73
+level/test_levels_6 90
+level/test_levels_7 60
+level/test_finish_0 60
+level/test_finish_1 60
+level/test_finish_2 60
+level/test_finish_3 60
+level/test_progress 1
+level/test_run 4
+level/test_ramps 20
+level/w2/test_flight 3
+level/w2/test_01_dust_off 27
+level/test_score 1
+level/test_replay 3
+level/test_play 1
+level/test_hazards 4
+level/test_powers 1
+# The bot lines: local runs on a loaded cluster runner (2026-12-07, checks af781d62 and
+# 49725382), three runs a level; slots 0, 1, 2 and 4 are three quarters of a four-run time.
+# Slot 5 (Contraflow, not played until it passes at the shipped preset) and slot 7 (empty
+# until level 1-8 lands) are a guess of what they will take.
+level/test_bot 283
+level/test_bot_levels_0 166
+level/test_bot_levels_1 195
+level/test_bot_levels_2 210
+level/test_bot_levels_3 231
+level/test_bot_levels_4 215
+level/test_bot_levels_5 200
+level/test_bot_levels_6 162
+level/test_bot_levels_7 200
+level/test_spill_wall 107
+level/test_held_back 5
+level/crossing/test_run 6
+level/crossing/test_carry 4
+level/crossing/test_dressed 40
+level/crossing/test_slide_plan 10
+level/crossing/test_slide_run 8
+level/crossing/test_bot 80
+level/crossing/test_bot_restarts 100
+# The hold tests: a local cluster validation run took 9, 17 and 21 s; doubled for a GitHub runner.
+level/hold/test_hold_plan 20
+level/hold/test_hold_run 35
+# test_hold_cue: four stands to the signal (standard twice, easy, brutal); a guess from test_hold_run until a shard log has it.
+level/hold/test_hold_cue 30
+level/hold/test_hold_bot 45
+# The cluster and sideways words: local cluster runner, 2026-12-09.
+level/sideways/test_cluster 10
+# The road hazards: a local run took about 12, 15 and 30 s (2026-12-09); doubled for a GitHub runner.
+level/hazards3/test_dozer_plan 25
+level/hazards3/test_dozer_run 30
+level/hazards3/test_dozer_bot 60
+level/hazards3/test_barrels_plan 25
+level/hazards3/test_barrels_run 30
+level/hazards3/test_barrels_bot 60
+level/hazards3/test_roof_drum_plan 10
+level/hazards3/test_roof_drum_run 15
+level/hazards3/test_roof_drum_bot 45
+level/hazards3/test_ram_plan 25
+level/hazards3/test_ram_run 30
+level/hazards3/test_ram_bot 60
+level/sideways/test_plan 15
+level/sideways/test_run 15
+level/sideways/test_bot 70
+level/upper/test_upper_end 15
+level/gap/test_gap_held 40
+level/gap/test_gap_edges 15
+audio 2
+audio_events 43
+# The tight-bend vehicle tests: TA_TIME on a cluster validation runner, 2026-12-07.
+vehicle/test_bend 50
+vehicle/test_bend_rails 25
+vehicle/test_lean 15
+vehicle/test_slide 10
+# Hazards from above: local runs took about 8, 12 and 25 s; doubled-plus for a GitHub runner.
+level/hazards3/test_above_laser 20
+level/hazards3/test_above_laser_run 30
+level/hazards3/test_above_laser_bot 60
+level/hazards3/test_above_drop_ball 20
+level/hazards3/test_above_drop_ball_run 35
+level/hazards3/test_above_drop_ball_bot 80
+# Over an upper road (local cluster checks c51d9823 and e8d0f0ad: about 3, 4 and 25 s), doubled-plus.
+level/hazards3/test_above_upper 15
+level/hazards3/test_above_upper_run 15
+level/hazards3/test_above_upper_bot 60
+level/w2/test_relay 5
+level/w2/test_collapse 2
+level/w2/test_shell 1
+level/w2/test_05_bridge_out 29
+level/w2/test_boulder 3
+level/w2/test_leaf 43
+level/w2/test_08_dam_run 29
+level/w2/test_03_rockfall 24
+level/w2/test_terraces 12
+level/w2/test_dump 10
+level/w2/test_02_tipper 25
+level/w2/test_gust 1
+level/w2/test_gorge 65
+level/w2/test_06_devils_draft 28
+level/w2/test_07_terraces 25
+# Local arena checks, 2026-12-16. Includes the three input wins and press retry.
+level/arena/loop 3
+level/arena/shells 3
+level/arena/cannon 3
+level/arena/stages 134
+level/arena/contact 3
+# Rush took 59 s on a local cluster runner on 2026-12-17.
+level/arena/rush 59
+# The pickup lines: local runs on 2026-12-16; refresh from the first green shard log.
+level/test_pickups 100
+level/test_bot_pickups 155

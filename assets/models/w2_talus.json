@@ -1,0 +1,30 @@
+{
+  "file": "w2_talus.glb",
+  "source": "art/blender/models/w2_talus.py",
+  "dimensions_m_xyz": [
+    6.0,
+    3.0,
+    14.0
+  ],
+  "bytes": 87984,
+  "triangles": 954,
+  "sha256": "cb3f558ae1a1b71c0f3b0e437aea572baf68c21f919c4ddc06c8509356671cd0",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "hz_hook.glb",
+  "source": "art/blender/models/hz_hook.py",
+  "dimensions_m_xyz": [
+    15.28,
+    9.08,
+    2.382
+  ],
+  "bytes": 646780,
+  "triangles": 9512,
+  "sha256": "2a1a9791e590c73eb76b3c05f46503e2b520e8f926f188d99ebaad18a9d5f981",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

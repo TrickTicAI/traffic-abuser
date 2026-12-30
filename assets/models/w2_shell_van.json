@@ -1,0 +1,58 @@
+{
+  "file": "w2_shell_van.glb",
+  "source": "art/blender/models/w2_shell_van.py",
+  "dimensions_m_xyz": [
+    2.5,
+    2.2,
+    5.1
+  ],
+  "bytes": 153888,
+  "triangles": 2016,
+  "sha256": "3bfbd11498648ee8d4ca5c197330198046182f59dcff36ccf591af93bf56308c",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "floor",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.33,
+          -1.63
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_l",
+        "worst_m": 0.023,
+        "at_xz": [
+          -0.8,
+          -0.92
+        ],
+        "ok": true
+      },
+      {
+        "top": "roof_r",
+        "worst_m": 0.023,
+        "at_xz": [
+          0.1,
+          -0.92
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

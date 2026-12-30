@@ -1,0 +1,30 @@
+{
+  "file": "w1_guard_hoop.glb",
+  "source": "art/blender/models/w1_guard_hoop.py",
+  "dimensions_m_xyz": [
+    1.6,
+    1.0,
+    0.21
+  ],
+  "bytes": 49956,
+  "triangles": 700,
+  "sha256": "84fe3fe6ee156f91ac7b10e4bf14dd89b5602150aa237897333eb6f9798499c9",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

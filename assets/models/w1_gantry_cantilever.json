@@ -1,0 +1,30 @@
+{
+  "file": "w1_gantry_cantilever.glb",
+  "source": "art/blender/models/w1_gantry_cantilever.py",
+  "dimensions_m_xyz": [
+    7.715,
+    9.384,
+    2.17
+  ],
+  "bytes": 156068,
+  "triangles": 2062,
+  "sha256": "b43acabb39ad4290e6a04f2f0e16bd2bec345a55926d4ef816b53457bd2581d2",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

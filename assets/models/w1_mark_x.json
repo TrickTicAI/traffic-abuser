@@ -1,0 +1,17 @@
+{
+  "file": "w1_mark_x.glb",
+  "source": "art/blender/models/w1_mark_x.py",
+  "dimensions_m_xyz": [
+    3.0,
+    0.0,
+    6.0
+  ],
+  "bytes": 4928,
+  "triangles": 68,
+  "sha256": "a556f3ecccbb7f8a517fe3cbfaf7a0ad98b874afdbacff29f51b9d0ef6c52122",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: a road marking: flush with the surface"
+  }
+}

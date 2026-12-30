@@ -1,0 +1,40 @@
+{
+  "file": "w1_port_gate_3.glb",
+  "source": "art/blender/models/w1_port_gate_3.py",
+  "dimensions_m_xyz": [
+    22.985,
+    8.37,
+    10.48
+  ],
+  "bytes": 767316,
+  "triangles": 10332,
+  "sha256": "a9d03f198dffe319a682b446d8a7003bd3642b09c3b56eb8ea5df0268c520c0b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "roof",
+        "worst_m": 0.009,
+        "at_xz": [
+          -7.9,
+          -3.9
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

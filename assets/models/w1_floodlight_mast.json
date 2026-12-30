@@ -1,0 +1,30 @@
+{
+  "file": "w1_floodlight_mast.glb",
+  "source": "art/blender/models/w1_floodlight_mast.py",
+  "dimensions_m_xyz": [
+    19.1,
+    34.35,
+    19.1
+  ],
+  "bytes": 169716,
+  "triangles": 2296,
+  "sha256": "48a94377a9a619b98fcbe4040d194cc5dd3319e7520a5dfece2a172f51044ac8",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "file": "w2_span_2.glb",
+  "source": "art/blender/models/w2_span_2.py",
+  "dimensions_m_xyz": [
+    9.6,
+    1.55,
+    12.0
+  ],
+  "bytes": 60672,
+  "triangles": 980,
+  "sha256": "e9c4282b6592b6229adefa94b48d275279462ed7be911b9f26e100d96a2fbf42",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

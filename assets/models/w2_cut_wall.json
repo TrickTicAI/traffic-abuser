@@ -1,0 +1,30 @@
+{
+  "file": "w2_cut_wall.glb",
+  "source": "art/blender/models/w2_cut_wall.py",
+  "dimensions_m_xyz": [
+    4.2,
+    16.0,
+    12.0
+  ],
+  "bytes": 107060,
+  "triangles": 1170,
+  "sha256": "710d374ab3aead72f8302669165907dd598f30799285e5a7717610075a656a9e",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

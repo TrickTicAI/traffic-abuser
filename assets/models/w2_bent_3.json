@@ -1,0 +1,30 @@
+{
+  "file": "w2_bent_3.glb",
+  "source": "art/blender/models/w2_bent_3.py",
+  "dimensions_m_xyz": [
+    13.2,
+    38.4,
+    2.4
+  ],
+  "bytes": 186760,
+  "triangles": 2696,
+  "sha256": "22af7db57e6b989d8dc9b2a6023fbb592311e67fd3060be757bafbbcd62a4b6b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

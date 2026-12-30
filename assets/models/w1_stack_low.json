@@ -1,0 +1,76 @@
+{
+  "file": "w1_stack_low.glb",
+  "source": "art/blender/models/w1_stack_low.py",
+  "dimensions_m_xyz": [
+    3.04,
+    5.2,
+    24.65
+  ],
+  "bytes": 223392,
+  "triangles": 3046,
+  "sha256": "2ba292ff5381035581c055239ee6e6182583a3ae37cb358155c295224ead3bca",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "ledge_1",
+        "worst_m": 0.002,
+        "at_xz": [
+          -1.42,
+          -12.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "ledge_2",
+        "worst_m": 0.002,
+        "at_xz": [
+          -1.42,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "upper_1",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.5,
+          -11.58
+        ],
+        "ok": true
+      },
+      {
+        "top": "upper_2",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.5,
+          0.77
+        ],
+        "ok": true
+      },
+      {
+        "top": "upper_3",
+        "worst_m": 0.026,
+        "at_xz": [
+          -0.5,
+          6.97
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

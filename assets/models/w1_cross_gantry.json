@@ -1,0 +1,17 @@
+{
+  "file": "w1_cross_gantry.glb",
+  "source": "art/blender/models/w1_cross_gantry.py",
+  "dimensions_m_xyz": [
+    18.67,
+    15.89,
+    0.67
+  ],
+  "bytes": 219324,
+  "triangles": 2900,
+  "sha256": "f0861991884fe3fb81fdb9a343f874b4a954ea4343ec886b4ea33bad77be8a4e",
+  "date": "2026-12-12",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Crossing signal only. Posts stand beyond the clear zone and the suspended frame is above the runner and traffic."
+  }
+}

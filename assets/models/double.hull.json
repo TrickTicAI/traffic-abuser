@@ -1,0 +1,351 @@
+{
+  "kind": "double",
+  "mass_kg": 24500,
+  "center_of_mass": [
+    0.0,
+    1.08,
+    0.42
+  ],
+  "wheels": {
+    "half_track": 1.12,
+    "front_z": -10.82,
+    "rear_z": 11.049999999999999
+  },
+  "shapes": [
+    {
+      "name": "cab_shell",
+      "type": "prism",
+      "axis": "x",
+      "center": 0.0,
+      "depth": 2.36,
+      "outline": [
+        [
+          -9.63,
+          0.42
+        ],
+        [
+          -11.84,
+          0.42
+        ],
+        [
+          -11.94,
+          0.54
+        ],
+        [
+          -11.94,
+          1.05
+        ],
+        [
+          -11.6,
+          2.72
+        ],
+        [
+          -11.45,
+          2.9
+        ],
+        [
+          -11.26,
+          2.94
+        ],
+        [
+          -9.63,
+          2.94
+        ]
+      ]
+    },
+    {
+      "name": "tractor_spine",
+      "type": "box",
+      "center": [
+        0.0,
+        0.825,
+        -8.51
+      ],
+      "size": [
+        1.86,
+        0.55,
+        3.37
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "fifth_wheel",
+      "type": "box",
+      "center": [
+        0.0,
+        1.155,
+        -8.27
+      ],
+      "size": [
+        1.59,
+        0.23,
+        1.24
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "saddle_box_-1",
+      "type": "box",
+      "center": [
+        -0.99,
+        0.79,
+        -9.24
+      ],
+      "size": [
+        0.26,
+        0.51,
+        0.86
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "saddle_box_1",
+      "type": "box",
+      "center": [
+        0.99,
+        0.79,
+        -9.24
+      ],
+      "size": [
+        0.26,
+        0.51,
+        0.86
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "trailer_1_shell",
+      "type": "box",
+      "center": [
+        0.0,
+        2.645,
+        -4.095
+      ],
+      "size": [
+        2.46,
+        2.71,
+        9.89
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_1"
+    },
+    {
+      "name": "trailer_1_spine",
+      "type": "box",
+      "center": [
+        0.0,
+        1.09,
+        -4.095
+      ],
+      "size": [
+        1.4,
+        0.47,
+        9.63
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_1"
+    },
+    {
+      "name": "trailer_1_locker",
+      "type": "box",
+      "center": [
+        0.0,
+        0.98,
+        -4.75
+      ],
+      "size": [
+        2.12,
+        0.62,
+        3.9
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_1"
+    },
+    {
+      "name": "tow_socket",
+      "type": "box",
+      "center": [
+        0.0,
+        0.86,
+        0.81
+      ],
+      "size": [
+        0.45,
+        0.23,
+        0.55
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_1"
+    },
+    {
+      "name": "trailer_2_shell",
+      "type": "box",
+      "center": [
+        0.0,
+        2.645,
+        6.995
+      ],
+      "size": [
+        2.46,
+        2.71,
+        9.89
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    },
+    {
+      "name": "trailer_2_spine",
+      "type": "box",
+      "center": [
+        0.0,
+        1.09,
+        6.995
+      ],
+      "size": [
+        1.4,
+        0.47,
+        9.63
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    },
+    {
+      "name": "trailer_2_locker",
+      "type": "box",
+      "center": [
+        0.0,
+        0.98,
+        6.34
+      ],
+      "size": [
+        2.12,
+        0.62,
+        3.9
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    },
+    {
+      "name": "dolly_tongue",
+      "type": "box",
+      "center": [
+        0.0,
+        0.86,
+        1.73
+      ],
+      "size": [
+        0.49,
+        0.18,
+        1.53
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    },
+    {
+      "name": "dolly_frame",
+      "type": "box",
+      "center": [
+        0.0,
+        0.94,
+        2.46
+      ],
+      "size": [
+        1.81,
+        0.46,
+        1.44
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    },
+    {
+      "name": "guard",
+      "type": "box",
+      "center": [
+        0.0,
+        0.5,
+        11.85
+      ],
+      "size": [
+        2.4,
+        0.38,
+        0.18
+      ],
+      "rot_x_deg": 0.0,
+      "part": "trailer_2"
+    }
+  ],
+  "tops": [
+    {
+      "name": "cab",
+      "x0": -1.1199999999999999,
+      "x1": 1.1199999999999999,
+      "z0": -10.85,
+      "z1": -9.629999999999999,
+      "y0": 2.94,
+      "y1": 2.94
+    },
+    {
+      "name": "trailer_1_roof",
+      "x0": -1.19,
+      "x1": 1.19,
+      "z0": -9.0,
+      "z1": 0.8099999999999996,
+      "y0": 4.0,
+      "y1": 4.0,
+      "part": "trailer_1"
+    },
+    {
+      "name": "trailer_2_roof",
+      "x0": -1.19,
+      "x1": 1.19,
+      "z0": 2.09,
+      "z1": 11.899999999999999,
+      "y0": 4.0,
+      "y1": 4.0,
+      "part": "trailer_2"
+    }
+  ],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "trailer_1": {
+      "pivot": [
+        0.0,
+        1.2,
+        -8.27
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -25,
+        25
+      ],
+      "parent": null,
+      "note": "Yaw at tractor fifth wheel"
+    },
+    "trailer_2": {
+      "pivot": [
+        0.0,
+        0.86,
+        1.01
+      ],
+      "motion": "rotate",
+      "axis": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "range": [
+        -26,
+        26
+      ],
+      "parent": "trailer_1",
+      "note": "Yaw at converter dolly drawbar"
+    }
+  },
+  "source": "art/blender/models/double.py"
+}

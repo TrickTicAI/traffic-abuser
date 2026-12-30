@@ -1,0 +1,17 @@
+{
+  "file": "w2_climb_sign.glb",
+  "source": "art/blender/models/w2_climb_sign.py",
+  "dimensions_m_xyz": [
+    1.54,
+    2.5,
+    0.634
+  ],
+  "bytes": 130612,
+  "triangles": 2284,
+  "sha256": "f1b1da687302cd34da09663d043fa4878c427baf6567cb81b8bba09216fb8074",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Hangs outside the kick lane from the upper terrace edge."
+  }
+}

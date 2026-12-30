@@ -1,0 +1,30 @@
+{
+  "file": "w1_delineator.glb",
+  "source": "art/blender/models/w1_delineator.py",
+  "dimensions_m_xyz": [
+    0.4,
+    1.2,
+    0.36
+  ],
+  "bytes": 43392,
+  "triangles": 612,
+  "sha256": "33993e48d941ae5677535c9dfc3afb3db25cd6d79ef4c103f2d59cfd44ffbedc",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

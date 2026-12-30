@@ -1,0 +1,17 @@
+{
+  "file": "w2_wall_top.glb",
+  "source": "art/blender/models/w2_wall_top.py",
+  "dimensions_m_xyz": [
+    5.4,
+    8.0,
+    24.0
+  ],
+  "bytes": 126908,
+  "triangles": 1495,
+  "sha256": "58f92234e276ad1ff6c45012311cb49e7b09789dd704519da5a21f8d78f8a2b1",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Rim cap mounted at 36 m above the canyon floor."
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "hz_roadblock_post",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "shoe",
+      "type": "box",
+      "center": [
+        0.0,
+        0.145,
+        0.0
+      ],
+      "size": [
+        0.76,
+        0.29,
+        0.92
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "bumper",
+      "type": "prism",
+      "axis": "z",
+      "center": 0,
+      "depth": 0.81,
+      "outline": [
+        [
+          -0.355,
+          0.25
+        ],
+        [
+          0.355,
+          0.25
+        ],
+        [
+          0.278,
+          0.56
+        ],
+        [
+          -0.278,
+          0.56
+        ]
+      ]
+    },
+    {
+      "name": "stanchion",
+      "type": "box",
+      "center": [
+        0.0,
+        1.585,
+        0.0
+      ],
+      "size": [
+        0.54,
+        2.59,
+        0.72
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "head",
+      "type": "box",
+      "center": [
+        0.0,
+        3.01,
+        0.0
+      ],
+      "size": [
+        0.68,
+        0.38,
+        0.85
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "light_beacon_housing",
+      "type": "box",
+      "center": [
+        0.0,
+        3.3575,
+        0.0
+      ],
+      "size": [
+        0.269,
+        0.315,
+        0.269
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "source": "art/blender/models/hz_roadblock_post.py"
+}

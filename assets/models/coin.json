@@ -1,0 +1,17 @@
+{
+  "file": "coin.glb",
+  "source": "art/blender/models/coin.py",
+  "dimensions_m_xyz": [
+    0.718,
+    1.259,
+    0.66
+  ],
+  "bytes": 132612,
+  "triangles": 2384,
+  "sha256": "8ba4f9dc136097adc018bab4da33eb4547ac8cbc22fbe0ea1313aa4b85ae6925",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

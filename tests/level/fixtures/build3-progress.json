@@ -1,0 +1,62 @@
+{
+	"bot_save": true,
+	"coins": 500,
+	"coins_found": {
+		"w1-01-clock-in": [
+			"deck.0",
+			"deck.1",
+			"bend",
+			"quay.0",
+			"quay.1",
+			"gate"
+		]
+	},
+	"format": 1,
+	"levels": {
+		"w1-01-clock-in": {
+			"difficulties": {
+				"standard": {
+					"attempts": 1,
+					"badges": {
+						"dare": true,
+						"no_deaths": true
+					},
+					"best_score": 12000,
+					"best_score_loadout": {
+						"ability": "air_dash",
+						"tool": "slow_motion"
+					},
+					"best_time": 33.95833333333205,
+					"best_time_build": "0.1.0",
+					"best_time_loadout": {
+						"ability": "air_dash",
+						"tool": "slow_motion"
+					},
+					"best_time_seed": 101,
+					"deaths": 0,
+					"finished": true,
+					"splits": [
+						{
+							"checkpoint": "quayside",
+							"t": 9.333333333333444
+						}
+					],
+					"stars": 3,
+					"top_times": [
+						33.95833333333205
+					]
+				}
+			},
+			"index": 1,
+			"world": 1
+		}
+	},
+	"loadout": {
+		"ability": "air_dash",
+		"tool": "slow_motion"
+	},
+	"owned": [
+		"air_dash",
+		"slow_motion"
+	]
+}

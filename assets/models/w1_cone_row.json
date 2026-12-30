@@ -1,0 +1,30 @@
+{
+  "file": "w1_cone_row.glb",
+  "source": "art/blender/models/w1_cone_row.py",
+  "dimensions_m_xyz": [
+    0.5,
+    0.9,
+    9.5
+  ],
+  "bytes": 35448,
+  "triangles": 608,
+  "sha256": "6879f2b8ea901618716e4165997747fd37753f7e9f7d516255818fb6104dc9dc",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

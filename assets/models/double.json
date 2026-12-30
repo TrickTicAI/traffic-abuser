@@ -1,0 +1,52 @@
+{
+  "file": "double.glb",
+  "source": "art/blender/models/double.py",
+  "dimensions_m_xyz": [
+    2.74,
+    4.005,
+    24.054
+  ],
+  "bytes": 651476,
+  "triangles": 11776,
+  "sha256": "70da2d16138e316748fa6a890e4a21200ec0cbcf9669c9cdb8b88266c1647bf1",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "cab",
+        "worst_m": 0.0,
+        "at_xz": [
+          -1.02,
+          -10.75
+        ],
+        "ok": true
+      },
+      {
+        "top": "trailer_1_roof",
+        "worst_m": 0.0,
+        "at_xz": null,
+        "ok": true
+      },
+      {
+        "top": "trailer_2_roof",
+        "worst_m": 0.0,
+        "at_xz": null,
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

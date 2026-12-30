@@ -1,0 +1,85 @@
+{
+  "file": "w1_crash_cushion.glb",
+  "source": "art/blender/models/w1_crash_cushion.py",
+  "dimensions_m_xyz": [
+    1.718,
+    1.295,
+    6.0
+  ],
+  "bytes": 84452,
+  "triangles": 1412,
+  "sha256": "7829584fb2633e5bc8a8769b2c4d9626a6833204e551c9b96274f20de13c39c8",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [
+      {
+        "top": "lid_1",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.23,
+          0.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "lid_2",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.39,
+          1.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "lid_3",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.37,
+          2.8
+        ],
+        "ok": true
+      },
+      {
+        "top": "lid_4",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.35,
+          3.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "lid_5",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.32,
+          4.2
+        ],
+        "ok": true
+      },
+      {
+        "top": "lid_6",
+        "worst_m": 0.0,
+        "at_xz": [
+          -0.3,
+          5.2
+        ],
+        "ok": true
+      }
+    ],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

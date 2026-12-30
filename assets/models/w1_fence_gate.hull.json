@@ -1,0 +1,164 @@
+{
+  "kind": "w1_fence_gate",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "security_wall",
+      "type": "box",
+      "center": [
+        0.205,
+        1.5,
+        3.0
+      ],
+      "size": [
+        0.14,
+        3.0,
+        6.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "track",
+      "type": "box",
+      "center": [
+        0.475,
+        0.039,
+        0.0
+      ],
+      "size": [
+        0.21,
+        0.078,
+        12.0
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "leaf",
+      "type": "box",
+      "center": [
+        0.51,
+        1.585,
+        -3.0
+      ],
+      "size": [
+        0.19,
+        2.71,
+        6.0
+      ],
+      "rot_x_deg": 0.0,
+      "part": "gate"
+    },
+    {
+      "name": "roller_0",
+      "type": "box",
+      "center": [
+        0.505,
+        0.207,
+        -5.28
+      ],
+      "size": [
+        0.16,
+        0.27,
+        0.27
+      ],
+      "rot_x_deg": 0.0,
+      "part": "gate"
+    },
+    {
+      "name": "roller_1",
+      "type": "box",
+      "center": [
+        0.505,
+        0.207,
+        -0.72
+      ],
+      "size": [
+        0.16,
+        0.27,
+        0.27
+      ],
+      "rot_x_deg": 0.0,
+      "part": "gate"
+    },
+    {
+      "name": "drive",
+      "type": "box",
+      "center": [
+        -0.25,
+        0.46,
+        0.66
+      ],
+      "size": [
+        0.48,
+        0.92,
+        0.72
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "spindle",
+      "type": "box",
+      "center": [
+        0.165,
+        0.745,
+        0.66
+      ],
+      "size": [
+        0.4,
+        0.19,
+        0.16
+      ],
+      "rot_x_deg": 0.0
+    },
+    {
+      "name": "flasher",
+      "type": "box",
+      "center": [
+        -0.25,
+        1.05,
+        0.66
+      ],
+      "size": [
+        0.24,
+        0.28,
+        0.24
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [],
+  "cargo": [],
+  "volumes": [],
+  "parts": {
+    "gate": {
+      "pivot": [
+        0.51,
+        0.0,
+        -6.0
+      ],
+      "motion": "translate",
+      "axis": [
+        0.0,
+        0.0,
+        1.0
+      ],
+      "range": [
+        0,
+        6
+      ],
+      "parent": null,
+      "note": "Slides into the six-metre fixed bay on the +z side."
+    }
+  },
+  "source": "art/blender/models/w1_fence_gate.py"
+}

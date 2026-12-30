@@ -1,0 +1,17 @@
+{
+  "file": "hz_cargo_crate.glb",
+  "source": "art/blender/models/hz_cargo_crate.py",
+  "dimensions_m_xyz": [
+    1.918,
+    1.536,
+    1.77
+  ],
+  "bytes": 88672,
+  "triangles": 1108,
+  "sha256": "5eb1a03ab28d63ca6a4fb2581ad68eaa9d5f51a5f9cfacf332412548e31f5a2e",
+  "date": "2026-12-09",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

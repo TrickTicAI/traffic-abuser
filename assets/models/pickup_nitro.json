@@ -1,0 +1,17 @@
+{
+  "file": "pickup_nitro.glb",
+  "source": "art/blender/models/pickup_nitro.py",
+  "dimensions_m_xyz": [
+    0.544,
+    1.082,
+    0.554
+  ],
+  "bytes": 159232,
+  "triangles": 2396,
+  "sha256": "cec025a5e6900effb9b3a12d87cae142f62d1fa106d370d82d3c92073aabbe1c",
+  "date": "2026-12-06",
+  "hull_check": {
+    "checked": false,
+    "reason": "no hull shapes"
+  }
+}

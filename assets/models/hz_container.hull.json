@@ -1,0 +1,61 @@
+{
+  "kind": "hz_container",
+  "mass_kg": 0,
+  "center_of_mass": [
+    0,
+    0,
+    0
+  ],
+  "wheels": {
+    "half_track": 0,
+    "front_z": 0,
+    "rear_z": 0
+  },
+  "shapes": [
+    {
+      "name": "cargo_body",
+      "type": "box",
+      "center": [
+        0.0,
+        1.3,
+        0.0
+      ],
+      "size": [
+        6.1,
+        2.6,
+        2.44
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "tops": [
+    {
+      "name": "roof",
+      "x0": -2.9699999999999998,
+      "x1": 2.9699999999999998,
+      "z0": -1.13,
+      "z1": 1.13,
+      "y0": 2.6,
+      "y1": 2.6
+    }
+  ],
+  "cargo": [],
+  "volumes": [
+    {
+      "name": "impact",
+      "kind": "kill",
+      "center": [
+        0.0,
+        -0.11,
+        0.0
+      ],
+      "size": [
+        6.1,
+        0.22,
+        2.44
+      ],
+      "rot_x_deg": 0.0
+    }
+  ],
+  "source": "art/blender/models/hz_container.py"
+}

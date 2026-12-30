@@ -1,0 +1,30 @@
+{
+  "file": "w2_rock_step.glb",
+  "source": "art/blender/models/w2_rock_step.py",
+  "dimensions_m_xyz": [
+    1.2,
+    8.2,
+    12.0
+  ],
+  "bytes": 60964,
+  "triangles": 684,
+  "sha256": "1f8c23d1c41bb1ea81d83d58c4189a26065b95f4ead1329682ac9bbf0b9f2f17",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}

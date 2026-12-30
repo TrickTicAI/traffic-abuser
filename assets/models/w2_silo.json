@@ -1,0 +1,17 @@
+{
+  "file": "w2_silo.glb",
+  "source": "art/blender/models/w2_silo.py",
+  "dimensions_m_xyz": [
+    14.98,
+    20.0,
+    7.105
+  ],
+  "bytes": 263276,
+  "triangles": 4028,
+  "sha256": "48005e453de63c31fc91f6dd108347a639c79a4d19be16c3f9d71d13f3f07f68",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Silos serve the loading apron off the road."
+  }
+}

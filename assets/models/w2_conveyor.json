@@ -1,0 +1,17 @@
+{
+  "file": "w2_conveyor.glb",
+  "source": "art/blender/models/w2_conveyor.py",
+  "dimensions_m_xyz": [
+    3.97,
+    10.328,
+    24.0
+  ],
+  "bytes": 113268,
+  "triangles": 1460,
+  "sha256": "45976995d8496d1e8cce83c4a14898ab7c736dab770b47e296a4061d8a97d33b",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": false,
+    "reason": "no collision: Covered conveyor outside the road envelope."
+  }
+}

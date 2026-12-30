@@ -1,0 +1,30 @@
+{
+  "file": "w2_windsock.glb",
+  "source": "art/blender/models/w2_windsock.py",
+  "dimensions_m_xyz": [
+    0.818,
+    6.442,
+    3.016
+  ],
+  "bytes": 68232,
+  "triangles": 996,
+  "sha256": "c784b422dd1daf6dc52222d7dd804971ecde22596c1fe4a5f9df9a0e4926b095",
+  "date": "2026-12-07",
+  "hull_check": {
+    "checked": true,
+    "ok": true,
+    "outside": [],
+    "thick": [],
+    "overreach": [],
+    "tops": [],
+    "hollow": {
+      "points": 0
+    },
+    "tolerances_m": {
+      "side": 0.15,
+      "top": 0.1,
+      "looks_only": 0.25,
+      "capsule_radius": 0.34
+    }
+  }
+}
